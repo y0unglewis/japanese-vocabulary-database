@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "id": "openjlpt",
+      "url": "https://github.com/evanclan/OpenJLPT",
+      "archive": "OpenJLPT-main.zip",
+      "sha256": "3c613c0ca0077fed15ed2ee5f59f53803827c437b66e6b7c92bcec0c122ecccd",
+      "path_pattern": "OpenJLPT-main/data/json/vocab/{level}.json",
+      "format": "json",
+      "counts": {
+        "n5": 674,
+        "n4": 630,
+        "n3": 1659,
+        "n2": 1778,
+        "n1": 3070
+      },
+      "upstream_family": "waller",
+      "license": "CC-BY-SA-4.0",
+      "status": "candidate",
+      "commit": null
+    },
+    {
+      "id": "open-anki-jlpt",
+      "url": "https://github.com/jamsinclair/open-anki-jlpt-decks",
+      "archive": "open-anki-jlpt-decks-main.zip",
+      "sha256": "7ea55d1a3ef603035a81721a1e5b0e08e3c4e77bd3cfd080a3216b0417a9655a",
+      "path_pattern": "open-anki-jlpt-decks-main/src/{level}.csv",
+      "format": "csv",
+      "counts": {
+        "n5": 718,
+        "n4": 668,
+        "n3": 2140,
+        "n2": 1906,
+        "n1": 2699
+      },
+      "upstream_family": "waller",
+      "license": "MIT (repository); upstream data rights pending",
+      "status": "candidate",
+      "commit": null
+    }
+  ]
+}
