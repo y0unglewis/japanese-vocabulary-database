@@ -12,3 +12,9 @@
 - [ ] P5: Implement Anki model, native Japanese TTS, optional kana/listening cards, stable GUIDs and exports.
 - [ ] P6: Run quality gates, human linguistic QA, clean profile import and reimport test; confirm no progress loss.
 - [ ] P7: Release eligible N5–N1 decks individually with attribution, version and reports; owner approval required.
+
+## Exam-first requirements (owner decision)
+- [ ] P1/P2: Obtain permitted word-level exam occurrence evidence, document source/coverage and limitations; investigate availability of Bebop per-word counts.
+- [ ] P2/P3: Resolve reading/sense matching; distinguish distinct documents from token occurrences and unknown from zero.
+- [ ] P5: Export priority tags and deterministic new-card ordering without affecting due reviews or GUIDs.
+- [ ] P6: Test ranking, missing evidence, conflicting levels and scheduling preservation; report priority counts per level.

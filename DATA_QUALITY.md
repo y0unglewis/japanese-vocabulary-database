@@ -8,3 +8,5 @@
 7. No claim of official JLPT completeness; coverage is defined against approved snapshots.
 
 Release gates are targets, not current achievements.
+
+8. Exam-priority labels must be traceable to actual evidence; unknown counts must not be converted to zero. Distinct exam documents and token counts are separate; a community recollection is never official. Ranking must not suppress any admitted vocabulary or alter existing review scheduling. Verify new-card order and tier totals before release.
