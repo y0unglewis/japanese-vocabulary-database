@@ -1,6 +1,6 @@
 # Exam-first vocabulary policy
 
-Owner decision: 2026-12-08. Apply to all N5–N1 levels, with initial N5–N3 release priority. Study ordering is separate from dataset admission and linguistic QA.
+Owner decision: 2026-12-08. Apply to all N5–N1 levels, with active release order N3 → N4 → N5 → N2; N1 deferred. Study ordering is separate from dataset admission and linguistic QA.
 
 ## Evidence and limitations
 Bebop v1.0: https://bebopjapanese.com/jlpt-word-list . Published 2026-09-26; official sample evidence from 2009 sample booklets and 2012 official workbooks. Reported distinct-word coverage N3 93.4%, N2 94.5%, N1 96.6%. Small sample, OCR uncertainty, AI level assignment, no individual human review. Public methodology does not establish access to complete per-word counts or per-document identities. No prediction of future exam recurrence is justified.

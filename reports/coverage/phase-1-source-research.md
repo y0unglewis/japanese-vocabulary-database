@@ -16,6 +16,9 @@ Status: preliminary evidence, not ingestion or legal approval. Phase 0 PR #1 mer
 2. Record original row identity and source family; reconcile counts, invalid rows, candidate overlaps and level disagreements.
 3. Report incremental and cumulative coverage per level against each eligible snapshot; separate exact expression/reading matches, sense/variant matches and unresolved cases.
 4. Keep N1+ and non-vocabulary material out of the release; do not use raw counts as proof of completeness.
-5. Prioritize N5–N3, then N2–N1; defer bilingual enrichment until normalized entries exist.
+5. Prioritize N3, N4, N5, then N2; defer N1 enrichment and export; defer bilingual enrichment until normalized entries exist.
 
 No new rows downloaded, admitted, translated, exported, or reviewed linguistically in this batch. No changes to main.
+
+## Deferred N1 reference (owner supplied cover)
+ASK, 松岡龍美, 日本語能力試験 徹底トレーニング N1 文字・語彙, ISBN 9784872178142: https://ask-books.com/book-details/?slug=9784872178142 . Retailer description https://www.honyaclub.com/shop/g/g16680988/ identifies an underlying database of approximately 18,000 words, not 18,000 verified entries printed in the book. Reference only; no dataset or reuse permission acquired.

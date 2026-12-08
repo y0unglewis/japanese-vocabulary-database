@@ -10,4 +10,4 @@
 | 6 | QA | Structural, linguistic and import/update checks |
 | 7 | Releases | Owner approval; separate releases by level |
 
-Prioritize a usable N5–N3 release before N2–N1. No arbitrary date or word count target.
+Active build/release order: N3 → N4 → N5 → N2. N1 is deferred, retained in the long-term scope. Cross-level source reconciliation may include N1 to prevent misclassification; do not enrich or export N1 during the active milestone. No arbitrary date or word count target.
