@@ -1,7 +1,11 @@
 # Task backlog
 
-- [ ] P0: Review governance PR, validate schema and audit script, confirm source licensing and CI.
+- [x] P0: Governance scaffold merged; PR and develop CI successful.
+- [ ] P0/P1 carryover: validate schema beyond scaffold tests, run exact archive audit and confirm upstream data licensing.
 - [ ] P1: Pin source snapshots, verify upstream rights and gather independent eligible sources. Include Minna, Mimikara, Soumatome and Tango as candidates only.
+  - [x] Initial source research and limitations report (reports/coverage/phase-1-source-research.md).
+  - [ ] Obtain eligible machine-readable snapshots and confirm source versions, hashes and counts.
+  - [ ] Verify textbook membership and reuse terms before any ingestion.
 - [ ] P2: Reconcile all source rows (accepted / matched / excluded with reason / unresolved). Produce coverage and duplicate candidate reports by level and source family.
 - [ ] P3: Normalize expressions/readings, maintain stable IDs, distinguish senses, adjudicate JLPT disagreements.
 - [ ] P4: Enrich EN/VI glosses and sense-aligned examples. Review in small batches, N5 then N4 then N3; N2 and N1 afterward.
