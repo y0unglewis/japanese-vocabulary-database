@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "active_levels": [
     "N3",
     "N4",
@@ -44,12 +44,56 @@
       "total": 13901
     }
   ],
+  "verification_input_audits": [
+    {
+      "source": "jmdict",
+      "version": "2026-12-09",
+      "name": "JMdict_e.gz",
+      "bytes": 10640002,
+      "sha256": "ac05e84acc04950a0ec45a737f7a0bc0312b35f3fb565beaa9279f0b62cf4c3a"
+    },
+    {
+      "source": "tatoeba",
+      "version": "2026-12-05",
+      "name": "jpn_sentences_detailed.tsv.bz2",
+      "bytes": 4464182,
+      "sha256": "cbf85d24159df371df975566771411425f84403b105bc38cc9be0f871a1aeb15"
+    },
+    {
+      "source": "tatoeba",
+      "version": "2026-12-05",
+      "name": "jpn_sentences_CC0.tsv.bz2",
+      "bytes": 228,
+      "sha256": "39e6768de61f901a0904d9e74e554772d4e12286121ec3e2c6bd5307ce543465"
+    },
+    {
+      "source": "tatoeba",
+      "version": "2026-12-05",
+      "name": "eng_sentences_detailed.tsv.bz2",
+      "bytes": 35032607,
+      "sha256": "ee9eda9177f28eae95eaa3c4a88f4ac57db02095c9061374c89c23054bbcfcb6"
+    },
+    {
+      "source": "tatoeba",
+      "version": "2026-12-05",
+      "name": "eng_sentences_CC0.tsv.bz2",
+      "bytes": 1288887,
+      "sha256": "5f618742ccf2485934b2f56573d6b4f61bc7a6ccc6e87e0c12ddb6a47f554cfa"
+    },
+    {
+      "source": "tatoeba",
+      "version": "2026-12-05",
+      "name": "jpn-eng_links.tsv.bz2",
+      "bytes": 1456814,
+      "sha256": "f2085e3efb49cf8b441da11435998e86725806bfba2868f6896ea8313e43ca2d"
+    }
+  ],
   "rows_reconciled": 29843,
   "row_dispositions": {
     "staged": 13395,
     "cross-level-comparison-only": 11016,
-    "comparison-only": 5430,
-    "unresolved": 2
+    "comparison-only": 5374,
+    "unresolved": 58
   },
   "source_families": {
     "openjlpt": "waller",
@@ -79,19 +123,35 @@
       "missing_paired_example_en": 35,
       "missing_jmdict": 0,
       "needs_manual_review": 1658,
-      "official_attested_keys_in_observations": null
+      "official_attested_keys_in_observations": null,
+      "official_evidence_by_kind": {
+        "official_exam": {
+          "status": "unknown",
+          "attested_pairs_in_observations": null,
+          "confirmed_positive_document_ids": [],
+          "confirmed_positive_document_count": null,
+          "scopes": []
+        },
+        "official_sample": {
+          "status": "unknown",
+          "attested_pairs_in_observations": null,
+          "confirmed_positive_document_ids": [],
+          "confirmed_positive_document_count": null,
+          "scopes": []
+        }
+      }
     },
     {
       "level": "N3",
       "source": "open-anki-jlpt",
       "input_rows": 2140,
-      "valid_rows": 2140,
-      "unresolved_rows": 0,
+      "valid_rows": 2136,
+      "unresolved_rows": 4,
       "distinct_source_ids": 2140,
-      "distinct_expression_reading_keys": 2140,
-      "rows_without_key": 0,
+      "distinct_expression_reading_keys": 2136,
+      "rows_without_key": 4,
       "candidate_duplicate_rows": 0,
-      "source_only_keys_at_level": 447,
+      "source_only_keys_at_level": 443,
       "shared_keys_at_level": 1693,
       "exact_level_conflict_keys": 830,
       "missing_expression": 0,
@@ -102,7 +162,23 @@
       "missing_paired_example_en": 2140,
       "missing_jmdict": 2140,
       "needs_manual_review": 2095,
-      "official_attested_keys_in_observations": null
+      "official_attested_keys_in_observations": null,
+      "official_evidence_by_kind": {
+        "official_exam": {
+          "status": "unknown",
+          "attested_pairs_in_observations": null,
+          "confirmed_positive_document_ids": [],
+          "confirmed_positive_document_count": null,
+          "scopes": []
+        },
+        "official_sample": {
+          "status": "unknown",
+          "attested_pairs_in_observations": null,
+          "confirmed_positive_document_ids": [],
+          "confirmed_positive_document_count": null,
+          "scopes": []
+        }
+      }
     },
     {
       "level": "N3",
@@ -124,8 +200,24 @@
       "missing_example_ja": 0,
       "missing_paired_example_en": 0,
       "missing_jmdict": 2,
-      "needs_manual_review": 1764,
-      "official_attested_keys_in_observations": null
+      "needs_manual_review": 2369,
+      "official_attested_keys_in_observations": null,
+      "official_evidence_by_kind": {
+        "official_exam": {
+          "status": "unknown",
+          "attested_pairs_in_observations": null,
+          "confirmed_positive_document_ids": [],
+          "confirmed_positive_document_count": null,
+          "scopes": []
+        },
+        "official_sample": {
+          "status": "unknown",
+          "attested_pairs_in_observations": null,
+          "confirmed_positive_document_ids": [],
+          "confirmed_positive_document_count": null,
+          "scopes": []
+        }
+      }
     },
     {
       "level": "N4",
@@ -147,20 +239,36 @@
       "missing_example_ja": 6,
       "missing_paired_example_en": 6,
       "missing_jmdict": 0,
-      "needs_manual_review": 629,
-      "official_attested_keys_in_observations": null
+      "needs_manual_review": 630,
+      "official_attested_keys_in_observations": null,
+      "official_evidence_by_kind": {
+        "official_exam": {
+          "status": "unknown",
+          "attested_pairs_in_observations": null,
+          "confirmed_positive_document_ids": [],
+          "confirmed_positive_document_count": null,
+          "scopes": []
+        },
+        "official_sample": {
+          "status": "unknown",
+          "attested_pairs_in_observations": null,
+          "confirmed_positive_document_ids": [],
+          "confirmed_positive_document_count": null,
+          "scopes": []
+        }
+      }
     },
     {
       "level": "N4",
       "source": "open-anki-jlpt",
       "input_rows": 668,
-      "valid_rows": 666,
-      "unresolved_rows": 2,
+      "valid_rows": 652,
+      "unresolved_rows": 16,
       "distinct_source_ids": 668,
-      "distinct_expression_reading_keys": 666,
-      "rows_without_key": 2,
+      "distinct_expression_reading_keys": 652,
+      "rows_without_key": 16,
       "candidate_duplicate_rows": 0,
-      "source_only_keys_at_level": 94,
+      "source_only_keys_at_level": 80,
       "shared_keys_at_level": 572,
       "exact_level_conflict_keys": 60,
       "missing_expression": 0,
@@ -171,7 +279,23 @@
       "missing_paired_example_en": 668,
       "missing_jmdict": 668,
       "needs_manual_review": 635,
-      "official_attested_keys_in_observations": null
+      "official_attested_keys_in_observations": null,
+      "official_evidence_by_kind": {
+        "official_exam": {
+          "status": "unknown",
+          "attested_pairs_in_observations": null,
+          "confirmed_positive_document_ids": [],
+          "confirmed_positive_document_count": null,
+          "scopes": []
+        },
+        "official_sample": {
+          "status": "unknown",
+          "attested_pairs_in_observations": null,
+          "confirmed_positive_document_ids": [],
+          "confirmed_positive_document_count": null,
+          "scopes": []
+        }
+      }
     },
     {
       "level": "N4",
@@ -193,8 +317,24 @@
       "missing_example_ja": 0,
       "missing_paired_example_en": 0,
       "missing_jmdict": 0,
-      "needs_manual_review": 772,
-      "official_attested_keys_in_observations": null
+      "needs_manual_review": 916,
+      "official_attested_keys_in_observations": null,
+      "official_evidence_by_kind": {
+        "official_exam": {
+          "status": "unknown",
+          "attested_pairs_in_observations": null,
+          "confirmed_positive_document_ids": [],
+          "confirmed_positive_document_count": null,
+          "scopes": []
+        },
+        "official_sample": {
+          "status": "unknown",
+          "attested_pairs_in_observations": null,
+          "confirmed_positive_document_ids": [],
+          "confirmed_positive_document_count": null,
+          "scopes": []
+        }
+      }
     },
     {
       "level": "N5",
@@ -216,20 +356,36 @@
       "missing_example_ja": 10,
       "missing_paired_example_en": 10,
       "missing_jmdict": 0,
-      "needs_manual_review": 671,
-      "official_attested_keys_in_observations": null
+      "needs_manual_review": 672,
+      "official_attested_keys_in_observations": null,
+      "official_evidence_by_kind": {
+        "official_exam": {
+          "status": "unknown",
+          "attested_pairs_in_observations": null,
+          "confirmed_positive_document_ids": [],
+          "confirmed_positive_document_count": null,
+          "scopes": []
+        },
+        "official_sample": {
+          "status": "unknown",
+          "attested_pairs_in_observations": null,
+          "confirmed_positive_document_ids": [],
+          "confirmed_positive_document_count": null,
+          "scopes": []
+        }
+      }
     },
     {
       "level": "N5",
       "source": "open-anki-jlpt",
       "input_rows": 718,
-      "valid_rows": 718,
-      "unresolved_rows": 0,
+      "valid_rows": 700,
+      "unresolved_rows": 18,
       "distinct_source_ids": 718,
-      "distinct_expression_reading_keys": 718,
-      "rows_without_key": 0,
+      "distinct_expression_reading_keys": 700,
+      "rows_without_key": 18,
       "candidate_duplicate_rows": 0,
-      "source_only_keys_at_level": 88,
+      "source_only_keys_at_level": 70,
       "shared_keys_at_level": 630,
       "exact_level_conflict_keys": 21,
       "missing_expression": 0,
@@ -240,7 +396,23 @@
       "missing_paired_example_en": 718,
       "missing_jmdict": 718,
       "needs_manual_review": 707,
-      "official_attested_keys_in_observations": null
+      "official_attested_keys_in_observations": null,
+      "official_evidence_by_kind": {
+        "official_exam": {
+          "status": "unknown",
+          "attested_pairs_in_observations": null,
+          "confirmed_positive_document_ids": [],
+          "confirmed_positive_document_count": null,
+          "scopes": []
+        },
+        "official_sample": {
+          "status": "unknown",
+          "attested_pairs_in_observations": null,
+          "confirmed_positive_document_ids": [],
+          "confirmed_positive_document_count": null,
+          "scopes": []
+        }
+      }
     },
     {
       "level": "N5",
@@ -262,8 +434,24 @@
       "missing_example_ja": 0,
       "missing_paired_example_en": 0,
       "missing_jmdict": 0,
-      "needs_manual_review": 777,
-      "official_attested_keys_in_observations": null
+      "needs_manual_review": 873,
+      "official_attested_keys_in_observations": null,
+      "official_evidence_by_kind": {
+        "official_exam": {
+          "status": "unknown",
+          "attested_pairs_in_observations": null,
+          "confirmed_positive_document_ids": [],
+          "confirmed_positive_document_count": null,
+          "scopes": []
+        },
+        "official_sample": {
+          "status": "unknown",
+          "attested_pairs_in_observations": null,
+          "confirmed_positive_document_ids": [],
+          "confirmed_positive_document_count": null,
+          "scopes": []
+        }
+      }
     },
     {
       "level": "N2",
@@ -286,19 +474,35 @@
       "missing_paired_example_en": 115,
       "missing_jmdict": 5,
       "needs_manual_review": 1775,
-      "official_attested_keys_in_observations": null
+      "official_attested_keys_in_observations": null,
+      "official_evidence_by_kind": {
+        "official_exam": {
+          "status": "unknown",
+          "attested_pairs_in_observations": null,
+          "confirmed_positive_document_ids": [],
+          "confirmed_positive_document_count": null,
+          "scopes": []
+        },
+        "official_sample": {
+          "status": "unknown",
+          "attested_pairs_in_observations": null,
+          "confirmed_positive_document_ids": [],
+          "confirmed_positive_document_count": null,
+          "scopes": []
+        }
+      }
     },
     {
       "level": "N2",
       "source": "open-anki-jlpt",
       "input_rows": 1906,
-      "valid_rows": 1906,
-      "unresolved_rows": 0,
+      "valid_rows": 1886,
+      "unresolved_rows": 20,
       "distinct_source_ids": 1905,
-      "distinct_expression_reading_keys": 1905,
-      "rows_without_key": 0,
+      "distinct_expression_reading_keys": 1885,
+      "rows_without_key": 20,
       "candidate_duplicate_rows": 1,
-      "source_only_keys_at_level": 309,
+      "source_only_keys_at_level": 289,
       "shared_keys_at_level": 1596,
       "exact_level_conflict_keys": 420,
       "missing_expression": 0,
@@ -309,7 +513,23 @@
       "missing_paired_example_en": 1906,
       "missing_jmdict": 1906,
       "needs_manual_review": 1852,
-      "official_attested_keys_in_observations": null
+      "official_attested_keys_in_observations": null,
+      "official_evidence_by_kind": {
+        "official_exam": {
+          "status": "unknown",
+          "attested_pairs_in_observations": null,
+          "confirmed_positive_document_ids": [],
+          "confirmed_positive_document_count": null,
+          "scopes": []
+        },
+        "official_sample": {
+          "status": "unknown",
+          "attested_pairs_in_observations": null,
+          "confirmed_positive_document_ids": [],
+          "confirmed_positive_document_count": null,
+          "scopes": []
+        }
+      }
     },
     {
       "level": "N2",
@@ -331,36 +551,52 @@
       "missing_example_ja": 0,
       "missing_paired_example_en": 0,
       "missing_jmdict": 8,
-      "needs_manual_review": 2124,
-      "official_attested_keys_in_observations": null
+      "needs_manual_review": 3669,
+      "official_attested_keys_in_observations": null,
+      "official_evidence_by_kind": {
+        "official_exam": {
+          "status": "unknown",
+          "attested_pairs_in_observations": null,
+          "confirmed_positive_document_ids": [],
+          "confirmed_positive_document_count": null,
+          "scopes": []
+        },
+        "official_sample": {
+          "status": "unknown",
+          "attested_pairs_in_observations": null,
+          "confirmed_positive_document_ids": [],
+          "confirmed_positive_document_count": null,
+          "scopes": []
+        }
+      }
     }
   ],
   "level_coverage": [
     {
       "level": "N3",
-      "baseline_union_keys": 2212,
-      "combined_union_keys": 3590,
+      "baseline_union_keys": 2208,
+      "combined_union_keys": 3586,
       "overlap_between_baselines": 1587,
       "keys_in_multiple_sources": 1711
     },
     {
       "level": "N4",
-      "baseline_union_keys": 748,
-      "combined_union_keys": 1225,
+      "baseline_union_keys": 734,
+      "combined_union_keys": 1211,
       "overlap_between_baselines": 548,
       "keys_in_multiple_sources": 624
     },
     {
       "level": "N5",
-      "baseline_union_keys": 788,
-      "combined_union_keys": 1118,
+      "baseline_union_keys": 770,
+      "combined_union_keys": 1100,
       "overlap_between_baselines": 604,
       "keys_in_multiple_sources": 677
     },
     {
       "level": "N2",
-      "baseline_union_keys": 2126,
-      "combined_union_keys": 4924,
+      "baseline_union_keys": 2106,
+      "combined_union_keys": 4904,
       "overlap_between_baselines": 1557,
       "keys_in_multiple_sources": 1674
     }
@@ -474,31 +710,343 @@
     "shared_jmdict_entry": 241,
     "repeated_source_id": 29
   },
+  "reading_validation_by_level_and_source": [
+    {
+      "level": "N3",
+      "source": "openjlpt",
+      "statuses": {
+        "valid": 1659
+      },
+      "affix_notation_rows": 0
+    },
+    {
+      "level": "N3",
+      "source": "open-anki-jlpt",
+      "statuses": {
+        "unverified": 4,
+        "valid": 2136
+      },
+      "affix_notation_rows": 1
+    },
+    {
+      "level": "N3",
+      "source": "bebop-extension",
+      "statuses": {
+        "valid": 2667
+      },
+      "affix_notation_rows": 0
+    },
+    {
+      "level": "N4",
+      "source": "openjlpt",
+      "statuses": {
+        "valid": 630
+      },
+      "affix_notation_rows": 0
+    },
+    {
+      "level": "N4",
+      "source": "open-anki-jlpt",
+      "statuses": {
+        "abnormal": 1,
+        "unverified": 15,
+        "valid": 652
+      },
+      "affix_notation_rows": 27
+    },
+    {
+      "level": "N4",
+      "source": "bebop-extension",
+      "statuses": {
+        "valid": 1031
+      },
+      "affix_notation_rows": 0
+    },
+    {
+      "level": "N5",
+      "source": "openjlpt",
+      "statuses": {
+        "valid": 674
+      },
+      "affix_notation_rows": 0
+    },
+    {
+      "level": "N5",
+      "source": "open-anki-jlpt",
+      "statuses": {
+        "unverified": 18,
+        "valid": 700
+      },
+      "affix_notation_rows": 39
+    },
+    {
+      "level": "N5",
+      "source": "bebop-extension",
+      "statuses": {
+        "valid": 978
+      },
+      "affix_notation_rows": 0
+    },
+    {
+      "level": "N2",
+      "source": "openjlpt",
+      "statuses": {
+        "valid": 1778
+      },
+      "affix_notation_rows": 0
+    },
+    {
+      "level": "N2",
+      "source": "open-anki-jlpt",
+      "statuses": {
+        "unverified": 20,
+        "valid": 1886
+      },
+      "affix_notation_rows": 159
+    },
+    {
+      "level": "N2",
+      "source": "bebop-extension",
+      "statuses": {
+        "valid": 3978
+      },
+      "affix_notation_rows": 0
+    },
+    {
+      "level": "N1",
+      "source": "openjlpt",
+      "statuses": {
+        "valid": 3070
+      },
+      "affix_notation_rows": 0
+    },
+    {
+      "level": "N1",
+      "source": "open-anki-jlpt",
+      "statuses": {
+        "abnormal": 1,
+        "unverified": 22,
+        "valid": 2676
+      },
+      "affix_notation_rows": 35
+    },
+    {
+      "level": "N1",
+      "source": "bebop-extension",
+      "statuses": {
+        "valid": 5247
+      },
+      "affix_notation_rows": 0
+    }
+  ],
+  "licensed_coverage": {
+    "by_level": [
+      {
+        "level": "N3",
+        "candidate_pairs": 3586,
+        "licensed_staging_pairs": 3143,
+        "comparison_only_source_pairs": 443,
+        "pairs_without_licensed_staging": 443,
+        "pairs_without_staging_with_jmdict_candidate": 433,
+        "comparison_only_pairs_with_jmdict_candidate": 433,
+        "rows_without_comparable_reading_pair": 4,
+        "pairs_pending_release": 3586,
+        "release_ready_pairs": 0,
+        "canonical_lexical_entries": null,
+        "canonical_senses": null
+      },
+      {
+        "level": "N4",
+        "candidate_pairs": 1211,
+        "licensed_staging_pairs": 1131,
+        "comparison_only_source_pairs": 80,
+        "pairs_without_licensed_staging": 80,
+        "pairs_without_staging_with_jmdict_candidate": 41,
+        "comparison_only_pairs_with_jmdict_candidate": 41,
+        "rows_without_comparable_reading_pair": 16,
+        "pairs_pending_release": 1211,
+        "release_ready_pairs": 0,
+        "canonical_lexical_entries": null,
+        "canonical_senses": null
+      },
+      {
+        "level": "N5",
+        "candidate_pairs": 1100,
+        "licensed_staging_pairs": 1030,
+        "comparison_only_source_pairs": 70,
+        "pairs_without_licensed_staging": 70,
+        "pairs_without_staging_with_jmdict_candidate": 55,
+        "comparison_only_pairs_with_jmdict_candidate": 55,
+        "rows_without_comparable_reading_pair": 18,
+        "pairs_pending_release": 1100,
+        "release_ready_pairs": 0,
+        "canonical_lexical_entries": null,
+        "canonical_senses": null
+      },
+      {
+        "level": "N2",
+        "candidate_pairs": 4904,
+        "licensed_staging_pairs": 4615,
+        "comparison_only_source_pairs": 289,
+        "pairs_without_licensed_staging": 289,
+        "pairs_without_staging_with_jmdict_candidate": 234,
+        "comparison_only_pairs_with_jmdict_candidate": 234,
+        "rows_without_comparable_reading_pair": 20,
+        "pairs_pending_release": 4904,
+        "release_ready_pairs": 0,
+        "canonical_lexical_entries": null,
+        "canonical_senses": null
+      }
+    ],
+    "unique_across_active_levels": {
+      "candidate_pairs": 9759,
+      "licensed_staging_pairs": 9174,
+      "comparison_only_source_pairs": 585,
+      "pairs_without_licensed_staging": 585,
+      "pairs_without_staging_with_jmdict_candidate": 471,
+      "comparison_only_pairs_with_jmdict_candidate": 471,
+      "rows_without_comparable_reading_pair": 58,
+      "pairs_pending_release": 9759,
+      "release_ready_pairs": 0,
+      "canonical_lexical_entries": null,
+      "canonical_senses": null
+    },
+    "unstaged_pair_levels_with_licensed_pair_at_other_active_level": 296,
+    "dictionary_audit": {
+      "snapshot_version": "2026-12-09",
+      "entries_scanned": 219482,
+      "distinct_pairs_searched": 881
+    }
+  },
+  "example_rights": [
+    {
+      "level": "N3",
+      "source": "openjlpt",
+      "input_pairs": 3218,
+      "verified_pairs": 846,
+      "held_pairs": 2372,
+      "reasons": {
+        "english_translation_or_link_unverified": 117,
+        "japanese_sentence_or_attribution_unverified": 2255,
+        "verified": 846
+      }
+    },
+    {
+      "level": "N4",
+      "source": "openjlpt",
+      "input_pairs": 1238,
+      "verified_pairs": 466,
+      "held_pairs": 772,
+      "reasons": {
+        "english_translation_or_link_unverified": 48,
+        "japanese_sentence_or_attribution_unverified": 724,
+        "verified": 466
+      }
+    },
+    {
+      "level": "N5",
+      "source": "openjlpt",
+      "input_pairs": 1320,
+      "verified_pairs": 584,
+      "held_pairs": 736,
+      "reasons": {
+        "english_translation_or_link_unverified": 52,
+        "japanese_sentence_or_attribution_unverified": 684,
+        "verified": 584
+      }
+    },
+    {
+      "level": "N2",
+      "source": "openjlpt",
+      "input_pairs": 3094,
+      "verified_pairs": 959,
+      "held_pairs": 2135,
+      "reasons": {
+        "english_translation_or_link_unverified": 146,
+        "japanese_sentence_or_attribution_unverified": 1989,
+        "verified": 959
+      }
+    },
+    {
+      "level": "N3",
+      "source": "bebop-extension",
+      "input_pairs": 8001,
+      "verified_pairs": 4017,
+      "held_pairs": 3984,
+      "reasons": {
+        "english_translation_or_link_unverified": 235,
+        "japanese_sentence_or_attribution_unverified": 3144,
+        "source_not_verified_tatoeba_text": 605,
+        "verified": 4017
+      }
+    },
+    {
+      "level": "N4",
+      "source": "bebop-extension",
+      "input_pairs": 3093,
+      "verified_pairs": 1896,
+      "held_pairs": 1197,
+      "reasons": {
+        "english_translation_or_link_unverified": 91,
+        "japanese_sentence_or_attribution_unverified": 978,
+        "source_not_verified_tatoeba_text": 128,
+        "verified": 1896
+      }
+    },
+    {
+      "level": "N5",
+      "source": "bebop-extension",
+      "input_pairs": 2934,
+      "verified_pairs": 2151,
+      "held_pairs": 783,
+      "reasons": {
+        "english_translation_or_link_unverified": 77,
+        "japanese_sentence_or_attribution_unverified": 630,
+        "japanese_text_differs_from_snapshot": 1,
+        "source_not_verified_tatoeba_text": 75,
+        "verified": 2151
+      }
+    },
+    {
+      "level": "N2",
+      "source": "bebop-extension",
+      "input_pairs": 11934,
+      "verified_pairs": 4700,
+      "held_pairs": 7234,
+      "reasons": {
+        "english_translation_or_link_unverified": 378,
+        "japanese_sentence_or_attribution_unverified": 4666,
+        "japanese_text_differs_from_snapshot": 1,
+        "source_not_verified_tatoeba_text": 2189,
+        "verified": 4700
+      }
+    }
+  ],
   "attested_exam_evidence_status": "word-level-observations-unavailable",
   "staging": [
     {
       "level": "N3",
       "local_rows": 6466,
       "written_rows": 4326,
-      "example_pairs_in_staging": 7406
+      "example_pairs_in_staging": 4863
     },
     {
       "level": "N4",
       "local_rows": 2329,
       "written_rows": 1661,
-      "example_pairs_in_staging": 2871
+      "example_pairs_in_staging": 2362
     },
     {
       "level": "N5",
       "local_rows": 2370,
       "written_rows": 1652,
-      "example_pairs_in_staging": 3154
+      "example_pairs_in_staging": 2735
     },
     {
       "level": "N2",
       "local_rows": 7662,
       "written_rows": 5756,
-      "example_pairs_in_staging": 8991
+      "example_pairs_in_staging": 5659
     }
   ],
   "shareable_projection": true

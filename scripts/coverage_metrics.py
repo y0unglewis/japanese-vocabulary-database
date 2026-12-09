@@ -4,8 +4,8 @@ from collections import Counter, defaultdict
 import json
 
 from scripts.collect_bebop import ACTIVE_LEVELS
-from scripts.exam_evidence import official_attestations
-from scripts.vocabulary_rows import fold_reading, KANA_ONLY, normalize_text, stable_id
+from scripts.exam_evidence import bucket_exam_metrics
+from scripts.vocabulary_rows import fold_reading, is_kana_reading, normalize_text, stable_id
 
 
 BEBOP = "bebop-extension"
@@ -14,12 +14,24 @@ SOURCES = (*BASELINES, BEBOP)
 SHAREABLE = {"openjlpt", BEBOP}
 
 
-def has_licensed_projection(row: dict) -> bool:
+def staging_disposition(row: dict) -> tuple[str, str]:
     reference = row["provenance"]
     source_id = reference["source_id"]
-    return (source_id in SHAREABLE and row["level"] in ACTIVE_LEVELS and row["status"] == "valid"
-            and reference.get("admission_status") == "staging"
-            and (source_id != BEBOP or bool(reference.get("website_urls"))))
+    if row["level"] not in ACTIVE_LEVELS:
+        return "cross-level-comparison-only", "level_outside_active_staging"
+    if row["status"] != "valid":
+        return "unresolved", "source_row_requires_validation"
+    if reference.get("admission_status") == "comparison-only":
+        return "comparison-only", "source_licensed_for_comparison_only"
+    if reference.get("admission_status") != "staging" or source_id not in SHAREABLE:
+        return "admission-blocked", "source_not_approved_for_staging"
+    if source_id == BEBOP and not reference.get("website_urls"):
+        return "corroboration-pending", "bebop_website_corroboration_missing"
+    return "staged", "eligible_for_licensed_projection"
+
+
+def has_licensed_projection(row: dict) -> bool:
+    return staging_disposition(row)[0] == "staged"
 
 
 def missing_fields(row: dict) -> list[str]:
@@ -78,7 +90,7 @@ def candidate_reports(index: dict) -> tuple[list[dict], list[dict]]:
     for key, rows in exact.items():
         expression, reading = key
         folded_expression = fold_reading(expression)
-        if KANA_ONLY.fullmatch(folded_expression):
+        if is_kana_reading(folded_expression):
             kana_spellings[(folded_expression, reading)].extend(rows)
         for row in rows:
             for form in row["other_forms"] or []:
@@ -115,17 +127,9 @@ def candidate_reports(index: dict) -> tuple[list[dict], list[dict]]:
 def row_audit(rows: list[dict], index: dict) -> tuple[list[dict], list[dict]]:
     reconciliation, missing = [], []
     for row in rows:
-        source_id = row["provenance"]["source_id"]
-        status = row["status"]
-        if row["level"] not in ACTIVE_LEVELS:
-            disposition = "cross-level-comparison-only"
-        elif status == "unresolved":
-            disposition = "unresolved"
-        elif source_id not in SHAREABLE:
-            disposition = "comparison-only"
-        else:
-            disposition = "staged"
-        entry = {**report_row_ref(row), "status": status, "disposition": disposition,
+        disposition, reason = staging_disposition(row)
+        entry = {**report_row_ref(row), "status": row["status"], "disposition": disposition,
+                 "disposition_reason": reason, "reading_validation": row["reading_validation"],
                  "issues": row["issues"], "review_status": row["review_status"]}
         reconciliation.append(entry)
         if row["level"] in ACTIVE_LEVELS and (fields := missing_fields(row)):
@@ -138,7 +142,7 @@ def row_audit(rows: list[dict], index: dict) -> tuple[list[dict], list[dict]]:
     return reconciliation, missing
 
 
-def bucket_metrics(index: dict, source: str, level: str, evidence_available: bool) -> dict:
+def bucket_metrics(index: dict, source: str, level: str) -> dict:
     rows = index["by_bucket"][(source, level)]
     keys = {row["comparison_key"] for row in rows if row["comparison_key"]}
     other_sources = set(SOURCES) - {source}
@@ -146,8 +150,7 @@ def bucket_metrics(index: dict, source: str, level: str, evidence_available: boo
                      for peer in index["by_key"][key]) for key in keys)
     conflicts = sum(len({peer["level"] for peer in index["by_key"][key]}) > 1 for key in keys)
     missing = Counter(field for row in rows for field in missing_fields(row))
-    official_keys = {row["comparison_key"] for row in rows if row["comparison_key"]
-                     and official_attestations(level, row["exam_evidence"] or [])}
+    attested_keys, evidence = bucket_exam_metrics(rows, level)
     matched_rows = sum(row["comparison_key"] is not None for row in rows)
     return {
         "level": level, "source": source, "input_rows": len(rows),
@@ -161,7 +164,7 @@ def bucket_metrics(index: dict, source: str, level: str, evidence_available: boo
         "missing_en_glosses": missing["en_glosses"], "missing_pos": missing["pos"],
         "missing_example_ja": missing["example_ja"], "missing_paired_example_en": missing["paired_example_en"],
         "missing_jmdict": missing["jmdict"], "needs_manual_review": sum(row["review_status"] == "needs_review" for row in rows),
-        "official_attested_keys_in_observations": len(official_keys) if evidence_available else None,
+        "official_attested_keys_in_observations": attested_keys, "official_evidence_by_kind": evidence,
     }
 
 

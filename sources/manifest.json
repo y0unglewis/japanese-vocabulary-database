@@ -1,5 +1,5 @@
 {
-  "schema_version": 2,
+  "schema_version": 3,
   "sources": [
     {
       "id": "openjlpt",
@@ -28,7 +28,7 @@
         "Electronic Dictionary Research and Development Group / JMdict",
         "Tatoeba contributors / Tanaka Corpus"
       ],
-      "redistribution_scope": "Normalized vocabulary and attributable examples under the upstream license. Row-level QA remains pending."
+      "redistribution_scope": "Normalized vocabulary and separately verified attributable Japanese/English examples."
     },
     {
       "id": "open-anki-jlpt",
@@ -165,7 +165,7 @@
       "Robyn Speer / wordfreq",
       "Tatoeba contributors / Tanaka Corpus"
     ],
-    "redistribution_scope": "Web-corroborated lexical fields and attributable Tatoeba example pairs with both original links.",
+    "redistribution_scope": "Web-corroborated lexical fields and independently matched Tatoeba example pairs with licensed metadata for both sentences.",
     "n1_scope": "cross-level comparison only",
     "n1_plus_scope": "outside the milestone"
   },
@@ -261,5 +261,64 @@
       "N1+": 8086
     },
     "note": "Published methodology and aggregates. Full research edition and per-word and per-document observations were unavailable."
+  },
+  "verification_sources": {
+    "jmdict": {
+      "status": "dictionary-candidate-lookup",
+      "version": "2026-12-09",
+      "archive": "JMdict_e.gz",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://www.edrdg.org/edrdg/licence.html",
+      "attribution": "James William BREEN and the Electronic Dictionary Research and Development Group",
+      "scope": "Supplemental dictionary pointers for active unstaged candidates. No sense or JLPT-level assignment.",
+      "files": {
+        "JMdict_e.gz": {
+          "url": "https://www.edrdg.org/pub/Nihongo/JMdict_e.gz",
+          "bytes": 10640002,
+          "sha256": "ac05e84acc04950a0ec45a737f7a0bc0312b35f3fb565beaa9279f0b62cf4c3a",
+          "last_modified": "Wed, 09 Dec 2026 03:30:25 GMT"
+        }
+      }
+    },
+    "tatoeba": {
+      "status": "example-verification",
+      "version": "2026-12-05",
+      "license": "CC-BY-2.0-FR text terms; CC0-1.0 for exact matching CC0 snapshot entries",
+      "license_url": "https://tatoeba.org/en/terms_of_use",
+      "attribution": "Tatoeba and the individual sentence contributors",
+      "scope": "Original JP and EN text, contributor attribution, direct links and per-language CC0 metadata.",
+      "files": {
+        "jpn_sentences_detailed.tsv.bz2": {
+          "url": "https://downloads.tatoeba.org/exports/per_language/jpn/jpn_sentences_detailed.tsv.bz2",
+          "bytes": 4464182,
+          "sha256": "cbf85d24159df371df975566771411425f84403b105bc38cc9be0f871a1aeb15",
+          "last_modified": "Sat, 05 Dec 2026 06:29:05 GMT"
+        },
+        "jpn_sentences_CC0.tsv.bz2": {
+          "url": "https://downloads.tatoeba.org/exports/per_language/jpn/jpn_sentences_CC0.tsv.bz2",
+          "bytes": 228,
+          "sha256": "39e6768de61f901a0904d9e74e554772d4e12286121ec3e2c6bd5307ce543465",
+          "last_modified": "Sat, 05 Dec 2026 06:30:30 GMT"
+        },
+        "eng_sentences_detailed.tsv.bz2": {
+          "url": "https://downloads.tatoeba.org/exports/per_language/eng/eng_sentences_detailed.tsv.bz2",
+          "bytes": 35032607,
+          "sha256": "ee9eda9177f28eae95eaa3c4a88f4ac57db02095c9061374c89c23054bbcfcb6",
+          "last_modified": "Sat, 05 Dec 2026 06:29:05 GMT"
+        },
+        "eng_sentences_CC0.tsv.bz2": {
+          "url": "https://downloads.tatoeba.org/exports/per_language/eng/eng_sentences_CC0.tsv.bz2",
+          "bytes": 1288887,
+          "sha256": "5f618742ccf2485934b2f56573d6b4f61bc7a6ccc6e87e0c12ddb6a47f554cfa",
+          "last_modified": "Sat, 05 Dec 2026 06:30:30 GMT"
+        },
+        "jpn-eng_links.tsv.bz2": {
+          "url": "https://downloads.tatoeba.org/exports/per_language/jpn/jpn-eng_links.tsv.bz2",
+          "bytes": 1456814,
+          "sha256": "f2085e3efb49cf8b441da11435998e86725806bfba2868f6896ea8313e43ca2d",
+          "last_modified": "Sat, 05 Dec 2026 06:40:54 GMT"
+        }
+      }
+    }
   }
 }

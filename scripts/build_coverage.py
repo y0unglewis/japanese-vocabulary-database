@@ -5,7 +5,6 @@ from collections import Counter
 import csv
 import json
 from pathlib import Path
-import re
 from tempfile import TemporaryDirectory
 from zipfile import BadZipFile
 
@@ -17,10 +16,10 @@ from scripts.coverage_metrics import (
     candidate_reports, has_licensed_projection, input_index, row_audit,
 )
 from scripts.exam_evidence import attach_exam_evidence
+from scripts.example_evidence import audit_examples, shareable_example
+from scripts.licensed_coverage import audit_licensed_coverage
+from scripts.support_inputs import verify_inputs
 from scripts.vocabulary_rows import corroborate_website, normalized_row
-
-
-TATOEBA_URL = re.compile(r"https://tatoeba\.org/(?:en/)?sentences/show/[0-9]+")
 
 
 def read_json(path: Path):
@@ -39,14 +38,14 @@ def load_rows(manifest: dict, raw_dir: Path, extension_path: Path, web_dir: Path
                     "source_id": source["id"], "source_version": source["version"], "level": level,
                     "commit": source["commit"], "snapshot_sha256": source["sha256"], "row_number": number,
                     "path": path, "url": f"{source['url']}/blob/{source['commit']}/{path.split('/', 1)[1]}",
-                    "admission_status": source["status"],
+                    "admission_status": source.get("status"),
                 }
                 rows.append(normalized_row(raw, reference))
     extension = manifest["bebop_extension"]
     packs, notices = read_extension(extension_path, extension)
     web_audit, website = inspect_cached(web_dir)
-    if any(web_audit[key] != manifest["bebop_web"][key] for key in ("vocabulary_projection_sha256", "counts")):
-        raise ValueError("Bebop website vocabulary differs from the pinned snapshot")
+    if any(web_audit[key] != manifest["bebop_web"][key] for key in ("files", "vocabulary_projection_sha256", "counts")):
+        raise ValueError("Bebop website cache differs from the pinned snapshot")
     website_comparisons, urls = corroborate_website(packs, website)
     for level, pack_rows in packs.items():
         pack = extension["packs"][level]
@@ -55,7 +54,7 @@ def load_rows(manifest: dict, raw_dir: Path, extension_path: Path, web_dir: Path
                 "source_id": BEBOP, "source_version": extension["version"], "pack_version": pack["version"],
                 "level": level, "snapshot_sha256": extension["sha256"], "member_sha256": pack["sha256"],
                 "row_number": number, "path": "content/" + pack["path"], "url": extension["url"],
-                "website_urls": urls.get((level, raw["id"]), []), "admission_status": extension["status"],
+                "website_urls": urls.get((level, raw["id"]), []), "admission_status": extension.get("status"),
             }
             rows.append(normalized_row(raw, reference))
     inputs.append({"source": BEBOP, "sha256": extension["sha256"],
@@ -66,35 +65,13 @@ def load_rows(manifest: dict, raw_dir: Path, extension_path: Path, web_dir: Path
     return rows, inputs, website_comparisons, notices
 
 
-def shareable_example(example: dict, source_id: str, notices: dict) -> dict | None:
-    source = example["source"] or {}
-    if not example["ja"] or not example["en"]:
-        return None
-    if source_id == "openjlpt":
-        return example if TATOEBA_URL.fullmatch(source.get("url") or "") else None
-    notice = notices.get(source.get("sourceId"), {})
-    japanese_url, english_url = source.get("japaneseUrl"), source.get("englishUrl")
-    if (source.get("attributionStatus") != "complete-per-tatoeba-text-guidance"
-            or not notice.get("license", "").startswith("CC-BY-2.0-FR")
-            or not TATOEBA_URL.fullmatch(japanese_url or "")
-            or not TATOEBA_URL.fullmatch(english_url or "")):
-        return None
-    return {**example, "source": {
-        "source_id": source["sourceId"], "japanese_url": japanese_url, "english_url": english_url,
-        "license": "CC-BY-2.0-FR", "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
-        "attribution": source.get("attribution") or notice["attribution"], "changes": source.get("changes"),
-    }}
-
-
-def shareable_row(row: dict, notices: dict) -> dict | None:
-    reference = row["provenance"]
-    source_id = reference["source_id"]
+def shareable_row(row: dict) -> dict | None:
     if not has_licensed_projection(row):
         return None
     shareable = {key: value for key, value in row.items() if key != "raw"}
-    shareable["examples"] = [item for example in row["examples"] or []
-                             if (item := shareable_example(example, source_id, notices))] or None
+    shareable["examples"] = [item for example in row["examples"] or [] if (item := shareable_example(example))] or None
     shareable["source_example_count"] = len(row["examples"] or [])
+    shareable["held_example_count"] = shareable["source_example_count"] - len(shareable["examples"] or [])
     if row["classification"]:
         classification = row["classification"]
         fields = ("level", "sourceId", "sourceEntryId", "method")
@@ -128,6 +105,7 @@ def evidence_report(inventory: dict, rows: list[dict], buckets: list[dict], atta
         "by_level_and_source": [
             {"level": bucket["level"], "source": bucket["source"],
              "official_attested_keys_in_observations": bucket["official_attested_keys_in_observations"],
+             "official_evidence_by_kind": bucket["official_evidence_by_kind"],
              "priority_counts": dict(sorted(Counter(row["exam_priority"] for row in rows
                 if row["level"] == bucket["level"] and row["provenance"]["source_id"] == bucket["source"]
                 and row["exam_priority"]).items()))}
@@ -153,17 +131,22 @@ def write_report(out_dir: Path, name: str, records: list[dict], fields: tuple = 
 
 
 def build(manifest: dict, inventory: dict, raw_dir: Path, extension_path: Path,
-          web_dir: Path, out_dir: Path, shareable: bool) -> dict:
+          web_dir: Path, out_dir: Path, shareable: bool, support_dir: Path | None = None) -> dict:
+    support_dir = support_dir or raw_dir / "support"
+    verification_sources = manifest.get("verification_sources", {})
+    input_verification = verify_inputs(support_dir, verification_sources)
     rows, inputs, website_comparisons, notices = load_rows(manifest, raw_dir, extension_path, web_dir)
-    observations = attach_exam_evidence([row for row in rows if row["level"] in ACTIVE_LEVELS], inventory)
+    active_rows = [row for row in rows if row["level"] in ACTIVE_LEVELS]
+    observations = attach_exam_evidence(active_rows, inventory)
+    example_rights, example_summary = audit_examples(active_rows, support_dir, verification_sources.get("tatoeba"), notices)
     index = input_index(rows)
     candidates, conflicts = candidate_reports(index)
     reconciliation, missing = row_audit(rows, index)
-    buckets = [bucket_metrics(index, source, level, bool(observations))
-               for level in ACTIVE_LEVELS for source in SOURCES]
+    buckets = [bucket_metrics(index, source, level) for level in ACTIVE_LEVELS for source in SOURCES]
     additions, leads, unique_additions = bebop_additions(index, candidates)
+    licensed_coverage, unstaged = audit_licensed_coverage(index, support_dir, verification_sources.get("jmdict"))
+    licensed_ids = {row["row_id"] for row in rows if has_licensed_projection(row)}
     if shareable:
-        licensed_ids = {row["row_id"] for row in rows if has_licensed_projection(row)}
         for lead in leads:
             if not licensed_ids.intersection(lead["bebop_row_ids"]):
                 lead["expression"] = lead["reading"] = None
@@ -173,18 +156,26 @@ def build(manifest: dict, inventory: dict, raw_dir: Path, extension_path: Path,
         for level in ACTIVE_LEVELS
     }
     stage_counts = []
+    exported_ids = []
     staging = out_dir / "staging"
     staging.mkdir()
     for level in ACTIVE_LEVELS:
         level_rows = [row for row in rows if row["level"] == level]
-        to_write = ([item for row in level_rows if (item := shareable_row(row, notices))]
+        to_write = ([item for row in level_rows if (item := shareable_row(row))]
                     if shareable else level_rows)
+        exported_ids.extend(row["row_id"] for row in to_write)
         write_json(staging / f"{level.lower()}.json", to_write)
         stage_counts.append({"level": level, "local_rows": len(level_rows), "written_rows": len(to_write),
                              "example_pairs_in_staging": sum(len(row["examples"] or []) for row in to_write)})
+    expected_ids = {row["row_id"] for row in reconciliation if row["disposition"] == "staged"} if shareable else {
+        row["row_id"] for row in active_rows
+    }
+    if set(exported_ids) != expected_ids or len(exported_ids) != len(expected_ids):
+        raise ValueError("Staging export does not reconcile to the expected source rows")
     report = evidence_report(inventory, rows, buckets, observations)
     summary = {
-        "schema_version": 1, "active_levels": ACTIVE_LEVELS, "input_audits": inputs,
+        "schema_version": 2, "active_levels": ACTIVE_LEVELS, "input_audits": inputs,
+        "verification_input_audits": input_verification,
         "rows_reconciled": len(reconciliation), "row_dispositions": dict(Counter(row["disposition"] for row in reconciliation)),
         "source_families": {"openjlpt": "waller", "open-anki-jlpt": "waller",
                             "bebop-extension": "bebop (with Waller and JMdict input)", "bebop-web": "bebop"},
@@ -194,6 +185,15 @@ def build(manifest: dict, inventory: dict, raw_dir: Path, extension_path: Path,
         "bebop_classification_source_counts": classification_counts,
         "duplicate_candidate_groups_by_method": dict(Counter(group["method"] for group in candidates)),
         "level_conflict_groups_by_method": dict(Counter(group["method"] for group in conflicts)),
+        "reading_validation_by_level_and_source": [
+            {"level": level, "source": source,
+             "statuses": dict(sorted(Counter(row["reading_validation"]["status"]
+                                             for row in index["by_bucket"][(source, level)]).items())),
+             "affix_notation_rows": sum(row["reading_validation"]["reason"] == "affix_placeholder"
+                                        for row in index["by_bucket"][(source, level)])}
+            for level in LEVELS for source in SOURCES
+        ],
+        "licensed_coverage": licensed_coverage, "example_rights": example_summary,
         "attested_exam_evidence_status": report["status"], "staging": stage_counts, "shareable_projection": shareable,
     }
     write_json(out_dir / "summary.json", summary)
@@ -208,6 +208,14 @@ def build(manifest: dict, inventory: dict, raw_dir: Path, extension_path: Path,
     write_report(out_dir, "level-conflicts", conflicts, group_fields)
     write_report(out_dir, "missing-fields", missing, ("row_id", "source_id", "level", "path", "row_number", "missing_fields"))
     write_report(out_dir, "row-reconciliation", reconciliation)
+    write_report(out_dir, "licensed-coverage-by-level", licensed_coverage["by_level"])
+    write_json(out_dir / "licensed-coverage.json", licensed_coverage)
+    write_report(out_dir, "unstaged-candidate-pairs", unstaged,
+                 ("level", "pair_id", "comparison_only", "dispositions", "row_refs",
+                  "licensed_at_other_active_levels", "jmdict_candidates"))
+    write_report(out_dir, "example-rights", example_rights,
+                 ("row_id", "source_id", "level", "path", "row_number", "source_example_position",
+                  "source_example_id", "status", "reason", "japanese_id", "english_id"))
     write_report(out_dir, "exam-evidence-by-level", report["by_level_and_source"])
     write_json(out_dir / "exam-evidence.json", report)
     return summary
@@ -218,6 +226,7 @@ def main() -> None:
     parser.add_argument("--raw-dir", type=Path, default=ROOT / "data" / "raw")
     parser.add_argument("--bebop-extension", type=Path)
     parser.add_argument("--bebop-web-dir", type=Path)
+    parser.add_argument("--support-dir", type=Path, help="directory containing pinned JMdict and Tatoeba files")
     parser.add_argument("--out-dir", type=Path, required=True)
     parser.add_argument("--shareable", action="store_true", help="write the rights-reviewed vocabulary projection")
     args = parser.parse_args()
@@ -231,7 +240,8 @@ def main() -> None:
     try:
         with TemporaryDirectory(dir=args.out_dir.parent) as directory:
             temp = Path(directory)
-            result = build(manifest, inventory, args.raw_dir, extension, web_dir, temp, args.shareable)
+            result = build(manifest, inventory, args.raw_dir, extension, web_dir, temp, args.shareable,
+                           args.support_dir)
             temp.rename(args.out_dir)
     except (BadZipFile, OSError, ValueError, KeyError, csv.Error) as error:
         parser.exit(1, f"Coverage build failed: {error}\n")

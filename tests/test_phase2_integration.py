@@ -1,4 +1,6 @@
+import bz2
 import csv
+import gzip
 import hashlib
 import io
 import json
@@ -28,7 +30,9 @@ def fixture_archives(raw_dir):
                 expression, reading = ("語彙", "ごい") if level in {"N3", "N4"} else ("資料", "しりょう")
                 if file_format == "json":
                     rows = json.dumps([{"id": level, "word": expression, "reading": reading,
-                                        "meanings": ["fixture"], "level": level}])
+                                        "meanings": ["fixture"], "level": level,
+                                        "examples": [{"ja": "例", "en": "example", "tatoeba_id": 1},
+                                                     {"ja": "例", "en": "uncleared", "tatoeba_id": 1}]}])
                 else:
                     contents = io.StringIO(newline="")
                     writer = csv.writer(contents)
@@ -56,7 +60,8 @@ def fixture_bebop(raw_dir):
     cache.mkdir()
     (cache / "robots.txt").write_text("User-agent: *\nAllow: /\n", encoding="utf-8")
     (cache / "jlpt-word-list.html").write_text("The list is licensed CC BY-SA 4.0", encoding="utf-8")
-    source = {"sourceId": "tatoeba", "japaneseUrl": "https://tatoeba.org/sentences/show/1",
+    source = {"sourceId": "tatoeba", "japaneseId": "1", "englishId": "2",
+              "japaneseUrl": "https://tatoeba.org/sentences/show/1",
               "englishUrl": "https://tatoeba.org/sentences/show/2",
               "attributionStatus": "complete-per-tatoeba-text-guidance"}
     notices = json.dumps({"sources": [{"id": "tatoeba", "license": "CC-BY-2.0-FR",
@@ -89,6 +94,29 @@ def fixture_bebop(raw_dir):
                             "collections_version": "fixture", "packs": packs, "notices": notices_pin}
 
 
+def fixture_verification_files(directory):
+    directory.mkdir()
+    tatoeba = {
+        "jpn_sentences_detailed.tsv.bz2": "1\tjpn\t例\tJapanese fixture author\tfixture\tfixture\n",
+        "eng_sentences_detailed.tsv.bz2": "2\teng\texample\tEnglish fixture author\tfixture\tfixture\n",
+        "jpn_sentences_CC0.tsv.bz2": "",
+        "eng_sentences_CC0.tsv.bz2": "2\teng\texample\tfixture\n",
+        "jpn-eng_links.tsv.bz2": "1\t2\n",
+    }
+    pins = {}
+    for name, values in tatoeba.items():
+        contents = bz2.compress(values.encode())
+        (directory / name).write_bytes(contents)
+        pins[name] = {"bytes": len(contents), "sha256": digest(contents)}
+    jmdict = gzip.compress('''<JMdict><entry><ent_seq>101</ent_seq><k_ele><keb>例</keb></k_ele>
+    <r_ele><reb>れい</reb></r_ele></entry></JMdict>'''.encode(), mtime=0)
+    (directory / "fixture.xml.gz").write_bytes(jmdict)
+    return {"tatoeba": {"version": "fixture", "files": pins},
+            "jmdict": {"version": "fixture", "archive": "fixture.xml.gz", "files": {
+                "fixture.xml.gz": {"bytes": len(jmdict), "sha256": digest(jmdict)}
+            }}}
+
+
 class PipelineIntegrationTests(unittest.TestCase):
     def test_fixture_audit_reconciles_and_filters_for_sharing(self):
         with TemporaryDirectory() as directory:
@@ -96,7 +124,8 @@ class PipelineIntegrationTests(unittest.TestCase):
             archives = fixture_archives(root)
             extension, cache, pin = fixture_bebop(root)
             web_audit, _ = inspect_cached(cache)
-            manifest = {"sources": archives, "bebop_extension": pin, "bebop_web": web_audit}
+            manifest = {"sources": archives, "bebop_extension": pin, "bebop_web": web_audit,
+                        "verification_sources": fixture_verification_files(root / "support")}
             inventory = {"status": "word-level-observations-unavailable", "sources": [], "observations": []}
             public_out, local_out = root / "shareable", root / "local"
             public_out.mkdir()
@@ -116,10 +145,24 @@ class PipelineIntegrationTests(unittest.TestCase):
             bebop = next(row for row in public_rows if row["provenance"]["source_id"] == "bebop-extension")
             self.assertEqual(bebop["source_example_count"], 2)
             self.assertEqual([example["en"] for example in bebop["examples"]], ["example"])
+            self.assertEqual(bebop["held_example_count"], 1)
             self.assertNotIn("sourceMeaning", bebop["classification"])
+            openjlpt = next(row for row in public_rows if row["provenance"]["source_id"] == "openjlpt")
+            self.assertEqual([example["en"] for example in openjlpt["examples"]], ["example"])
+            proof = openjlpt["examples"][0]["source"]
+            self.assertEqual(proof["japanese"]["license"], "CC-BY-2.0-FR")
+            self.assertEqual(proof["english"]["license"], "CC0-1.0")
+            self.assertEqual(proof["english"]["id"], 2)
+            self.assertEqual(openjlpt["held_example_count"], 1)
+            self.assertEqual(public_summary["licensed_coverage"]["unique_across_active_levels"]["licensed_staging_pairs"], 3)
             self.assertEqual(len(read_json(local_out / "staging" / "n3.json")), 3)
             self.assertIsNone(read_json(public_out / "exam-evidence.json")["official_sample_token_total"])
             self.assertTrue(any(row["levels"] == ["N3", "N4"] for row in read_json(public_out / "level-conflicts.json")))
+
+            pinned_web_page = cache / "n3.html"
+            pinned_web_page.write_bytes(pinned_web_page.read_bytes() + b"\n")
+            with self.assertRaisesRegex(ValueError, "website cache differs"):
+                build(manifest, inventory, root, extension, cache, root / "should-not-exist", True)
 
     def test_bebop_collection_checks_declared_counts_and_robots(self):
         html = fixture_web_page("N3")

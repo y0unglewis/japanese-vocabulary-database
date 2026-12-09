@@ -1,11 +1,13 @@
 import unittest
 
-from scripts.coverage_metrics import bebop_additions, candidate_reports, input_index
+from scripts.coverage_metrics import bebop_additions, candidate_reports, has_licensed_projection, input_index, row_audit
 from scripts.vocabulary_rows import corroborate_website, fold_reading, normalized_row
 
 
 def source_row(expression, reading, source="openjlpt", level="N3", number=1, identifier="identifier"):
-    reference = {"source_id": source, "level": level, "row_number": number, "path": f"{level}.json"}
+    reference = {"source_id": source, "level": level, "row_number": number, "path": f"{level}.json",
+                 "admission_status": "comparison-only" if source == "open-anki-jlpt" else "staging",
+                 "website_urls": ["https://bebopjapanese.com/words/fixture"]}
     if source == "openjlpt":
         raw = {"id": identifier, "word": expression, "reading": reading, "meanings": ["fixture"], "level": level}
     elif source == "bebop-extension":
@@ -52,6 +54,43 @@ class VocabularyRowTests(unittest.TestCase):
         self.assertIsNone(row["reading"])
         self.assertIsNone(row["comparison_key"])
         self.assertEqual(row["raw"]["reading"], "")
+        self.assertEqual(row["reading_validation"]["status"], "unverified")
+
+    def test_abnormal_and_unverified_readings_never_produce_match_keys(self):
+        for raw, expected in (("頂く", "abnormal"), ("あく; ひらく", "unverified"), ("ー・", "abnormal")):
+            with self.subTest(raw=raw):
+                row = source_row("例", raw)
+                self.assertEqual(row["reading_validation"]["status"], expected)
+                self.assertEqual(row["status"], "unresolved")
+                self.assertIsNone(row["comparison_key"])
+                self.assertFalse(has_licensed_projection(row))
+                self.assertEqual(row["raw"]["reading"], raw)
+
+    def test_preserve_affix_and_phonetic_extension_notation(self):
+        suffix = source_row("～円", "～えん")
+        prefix = source_row("来", "らい～")
+        extended = source_row("カㇰ", "カㇰ")
+        self.assertEqual(suffix["reading_validation"]["kind"], "suffix_notation")
+        self.assertEqual(suffix["comparison_key"], ("～円", "〜えん"))
+        self.assertEqual(prefix["reading_validation"]["kind"], "prefix_notation")
+        self.assertEqual(prefix["comparison_key"], ("来", "らい〜"))
+        self.assertEqual(extended["reading_validation"]["status"], "valid")
+
+    def test_staging_disposition_equals_projection_admission(self):
+        staged = source_row("例", "れい", source="bebop-extension", identifier="staged")
+        missing_web = source_row("例", "れい", source="bebop-extension", number=2, identifier="unconfirmed")
+        missing_web["provenance"]["website_urls"] = []
+        bad_admission = source_row("例", "れい", number=3)
+        bad_admission["provenance"]["admission_status"] = "reference-only"
+        comparison = source_row("例", "れい", source="open-anki-jlpt", number=4)
+        deferred = source_row("例", "れい", level="N1")
+        rows = [staged, missing_web, bad_admission, comparison, deferred]
+        reconciliation, _ = row_audit(rows, input_index(rows))
+        self.assertEqual([row["disposition"] for row in reconciliation], [
+            "staged", "corroboration-pending", "admission-blocked", "comparison-only", "cross-level-comparison-only",
+        ])
+        self.assertEqual({row["row_id"] for row in rows if has_licensed_projection(row)},
+                         {row["row_id"] for row in reconciliation if row["disposition"] == "staged"})
 
     def test_bebop_additions_consider_n1_and_surface_variant_candidates(self):
         n1 = source_row("読む", "よむ", level="N1")

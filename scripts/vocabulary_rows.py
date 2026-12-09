@@ -9,12 +9,14 @@ from urllib.parse import urlsplit
 
 
 HALFWIDTH_KANA = re.compile(r"[\uff61-\uff9f]+")
-KANA_ONLY = re.compile(r"[ぁ-ゖゝゞー・\u3099\u309a ]+")
 KATAKANA_TO_HIRAGANA = str.maketrans({
     **{chr(code): chr(code - 0x60) for code in range(0x30A1, 0x30F7)},
     "ヽ": "ゝ", "ヾ": "ゞ",
 })
 WEB_TYPOGRAPHY = str.maketrans({"’": "'", "‘": "'", "“": '"', "”": '"'})
+KANA_MARKS = frozenset("ゝゞヽヾー・\u3099\u309a ")
+AFFIX_MARKS = frozenset("〜～~")
+READING_ANNOTATION = frozenset("〜～~;；/／、,，()（）[]［］")
 
 
 def normalize_text(value) -> str | None:
@@ -27,6 +29,35 @@ def normalize_text(value) -> str | None:
 def fold_reading(value) -> str | None:
     value = normalize_text(value)
     return value.translate(KATAKANA_TO_HIRAGANA) if value else None
+
+
+def is_kana_letter(character: str) -> bool:
+    return character in "ゟヿ" or unicodedata.name(character, "").startswith(
+        ("HIRAGANA LETTER ", "KATAKANA LETTER ", "HENTAIGANA LETTER ")
+    )
+
+
+def is_kana_reading(text: str | None) -> bool:
+    return bool(text and any(map(is_kana_letter, text))
+                and all(character in KANA_MARKS or is_kana_letter(character) for character in text))
+
+
+def validate_reading(display: str | None) -> tuple[dict, str | None]:
+    folded = fold_reading(display)
+    if folded is None:
+        return {"status": "unverified", "kind": None, "reason": "missing_reading"}, None
+    if is_kana_reading(folded):
+        return {"status": "valid", "kind": "kana", "reason": None}, folded
+    if sum(character in AFFIX_MARKS for character in folded) == 1:
+        if folded[0] in AFFIX_MARKS and is_kana_reading(folded[1:].strip()):
+            return {"status": "valid", "kind": "suffix_notation", "reason": "affix_placeholder"}, "〜" + folded[1:].strip()
+        if folded[-1] in AFFIX_MARKS and is_kana_reading(folded[:-1].strip()):
+            return {"status": "valid", "kind": "prefix_notation", "reason": "affix_placeholder"}, folded[:-1].strip() + "〜"
+    if (any(character in READING_ANNOTATION for character in folded) and any(map(is_kana_letter, folded))
+            and all(character in KANA_MARKS or character in READING_ANNOTATION or is_kana_letter(character)
+                    for character in folded)):
+        return {"status": "unverified", "kind": None, "reason": "reading_annotation_needs_review"}, None
+    return {"status": "abnormal", "kind": None, "reason": "reading_contains_non_kana"}, None
 
 
 def normalize_list(values) -> list[str] | None:
@@ -42,7 +73,7 @@ def stable_id(source_id: str, original_id: str) -> str:
 
 def website_signature(expression: str, reading: str | None, meaning: str) -> tuple:
     folded = fold_reading(reading or expression)
-    if not reading and (not folded or not KANA_ONLY.fullmatch(folded)):
+    if not reading and not is_kana_reading(folded):
         raise ValueError("Bebop web omitted the reading of a non-kana expression")
     return normalize_text(expression), folded, normalize_text(meaning).translate(WEB_TYPOGRAPHY).casefold()
 
@@ -80,21 +111,22 @@ def corroborate_website(packs: dict, website: dict) -> tuple[dict, dict]:
 
 def examples_for(row: dict, source_id: str) -> list[dict] | None:
     examples = []
-    for example in row.get("examples") or []:
+    for position, example in enumerate(row.get("examples") or [], 1):
         if not isinstance(example, dict):
             continue
         if source_id == "openjlpt":
             japanese_id = example.get("tatoeba_id")
             examples.append({
                 "ja": example.get("ja"), "en": example.get("en"), "vi": None,
-                "furigana": example.get("furigana"), "sense_id": None,
-                "source": {"tatoeba_id": japanese_id, "license": "CC-BY-2.0-FR",
+                "furigana": example.get("furigana"), "sense_id": None, "source_position": position,
+                "source": {"tatoeba_id": japanese_id,
                            "url": f"https://tatoeba.org/sentences/show/{japanese_id}" if japanese_id else None},
             })
         elif source_id == "bebop-extension":
             examples.append({
                 "ja": example.get("japanese"), "en": example.get("english"), "vi": None,
-                "source_example_id": example.get("id"), "sense_id": None, "source": example.get("source"),
+                "source_example_id": example.get("id"), "sense_id": None, "source_position": position,
+                "source": example.get("source"),
             })
     return examples or None
 
@@ -127,7 +159,7 @@ def normalized_row(raw, reference: dict) -> dict:
         raise ValueError(f"No adapter for {source_id}")
     expression = normalize_text(expression)
     reading_display = normalize_text(reading)
-    reading_key = fold_reading(reading_display)
+    reading_validation, reading_key = validate_reading(reading_display)
     english, pos = normalize_list(english), normalize_list(pos)
     original_id = original_id if isinstance(original_id, str) and original_id.strip() else None
     issues = []
@@ -139,19 +171,21 @@ def normalized_row(raw, reference: dict) -> dict:
     if any(value and any(unicodedata.category(character) == "Cc" for character in value)
            for value in (expression, reading_display)):
         issues.append("control_character_in_lexical_fields")
-    missing_required = any(value is None for value in (original_id, expression, reading_key, english))
-    status = "unresolved" if missing_required or issues else "valid"
-    if missing_required:
+    if any(value is None for value in (original_id, expression, english)):
         issues.append("missing_required_field")
-    if reading_key and not KANA_ONLY.fullmatch(reading_key):
-        issues.append("reading_contains_non_kana")
-    key = (expression, reading_key) if expression and reading_key and status == "valid" else None
+    if reading_validation["status"] != "valid":
+        issues.append(reading_validation["reason"])
+    status = "unresolved" if issues else "valid"
+    if reading_validation["reason"] == "affix_placeholder":
+        issues.append("reading_affix_notation")
+    key = (expression, reading_key) if status == "valid" else None
     row_ref = {**reference, "original_id": original_id, "declared_level": declared_level}
     return {
         "row_id": f"{source_id}:{reference['level']}:{reference['row_number']}",
         "source_record_id": stable_id(source_id, original_id) if original_id else None,
         "entry_id": None, "anki_guid": None, "level": reference["level"], "status": status,
-        "expression": expression, "reading": reading_display, "comparison_key": key,
+        "expression": expression, "reading": reading_display, "reading_validation": reading_validation,
+        "comparison_key": key,
         "en_glosses": english, "vi_glosses": None, "pos": pos, "verb_group": None, "transitivity": None,
         "other_forms": normalize_list(row.get("other_forms")),
         "other_readings": normalize_list(row.get("other_readings")), "jmdict": dictionary,

@@ -13,6 +13,10 @@ Anki export will flatten selected senses into cards/notes with stable GUID mappi
 
 The comparison key uses NFC, halfwidth kana folding and whitespace normalization. Only its reading component is folded from ordinary katakana to hiragana. Display forms, readings and source-provided alternatives remain available. Exact pairs, known alternate spellings, kana script variants and common JMdict entry IDs produce review groups. Each group preserves all member rows and any conflicting levels. Bebop classifications retain the original method and previous-level references where provided.
 
+`reading_validation` distinguishes structurally valid kana or single-boundary affix notation, abnormal text and unverified annotations or gaps. The reading key preserves recognized prefix and suffix placeholders. Unresolved readings remain in local staging with the original value and reason. The same disposition drives reconciliation and licensed export.
+
 `entry_id` and `anki_guid` are reserved until reviewed lexical identities have been assigned. `vi_glosses`, verb group, transitivity, frequency, textbook membership and example sense IDs remain nullable in staging. Imported example pairs retain their source and current review status. A later reviewed sense record must link each retained example to one meaning. Kana recognition, kanji recognition and listening cards can then share the same stable identity.
+
+Every distributed example includes a Tatoeba snapshot version and separate Japanese and English sentence IDs, URLs, contributors and licenses. Local example rows with uncertain rights retain a review reason and source position. The shareable vocabulary reports total and held examples per row, including words whose examples all need review.
 
 Exam evidence uses [the exam priority policy](EXAM_PRIORITY.md). The schema keeps document identities, explicit token and document counts, matching status, source and scope alongside a nullable priority. Future frequency values must carry their units and corpus scope.
