@@ -1,4 +1,4 @@
 # Testing
-Run python -m unittest discover -s tests and python scripts/audit_sources.py --raw-dir data/raw with both local archives. The scaffold audit checks SHA-256, ZIP integrity, expected files, parseable rows and counts. It does not verify translation, legal eligibility, or completeness.
+Run `python -m unittest discover -s tests -v`. The suite includes fixture checks for ZIP audit, reading normalization, stable IDs, variants, level conflicts, evidence tiers, source checks and the end-to-end staging projection. See the README for separate validation with the real inputs.
 
-Future tests: candidate matches (homophones, variants, Unicode, multi-sense), coverage reconciliation, JSON schema, sense QA, GUID stability, deterministic exports, clean Anki profile import/reimport and TTS. Record real results and environment; mark tests not run explicitly.
+Keep sense QA, canonical GUID stability, production Anki import/reimport and TTS checks for their release phases. The Phase 2 report records which commands ran on the pinned real snapshots.

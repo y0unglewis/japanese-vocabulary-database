@@ -19,4 +19,4 @@ Within a level, sort P1, P2, P3, P4; within a tier use verified distinct-documen
 ## Anki behavior (planned)
 Tags Priority::P1 through Priority::P4, Evidence::OfficialSample / OfficialExam / CommunityUnverified only where supported; no unsupported labels. Use deterministic new-card position ordering, not a scheduling reset. Reviews due remain governed by FSRS. Keep stable GUIDs; do not duplicate cards for priority. Optional filtered study by tags must not disrupt scheduling. Report counts and unresolved evidence per tier and level.
 
-No implementation, data acquisition or actual per-word priority assigned in this document.
+Phase 2 implements the tier checks and reads [the evidence inventory](sources/exam-evidence.json). Approving a future metadata source requires verified rights, evidence kind and canonical document IDs for document-level promotion. Keep individual word, reading and sense attribution traceable. Current Bebop packs provide classification methods, dictionary links and example provenance. Word-level exam counts and document IDs remain unavailable, so the current staging priorities are null.

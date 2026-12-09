@@ -12,10 +12,11 @@ class SourceAuditTests(unittest.TestCase):
     def test_manifest(self):
         manifest = json.loads((ROOT / "sources/manifest.json").read_text(encoding="utf-8"))
         self.assertEqual(len(manifest["sources"]), 2)
-        for source in manifest["sources"]:
+        for source, status in zip(manifest["sources"], ("staging", "comparison-only"), strict=True):
             self.assertEqual(set(source["counts"]), {"n1", "n2", "n3", "n4", "n5"})
             self.assertEqual(len(source["sha256"]), 64)
-            self.assertEqual(source["status"], "candidate")
+            self.assertEqual(source["status"], status)
+            self.assertEqual(len(source["commit"]), 40)
 
     def test_archive(self):
         with tempfile.TemporaryDirectory() as directory:

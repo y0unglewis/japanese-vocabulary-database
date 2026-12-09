@@ -1,8 +1,8 @@
 # Sources and admission policy
-See sources/manifest.json for the two uploaded archive hashes and row counts. The main-branch ZIP filenames do not establish commit SHA; resolve and pin provenance before release.
+See [the source manifest](sources/manifest.json) for exact archive hashes, versions, commit IDs and row counts. Both ZIP commit IDs came from embedded archive comments and resolved against the upstream repositories. The Bebop pin covers the Chrome package, collections index, attribution notices, each level pack, and the website snapshot.
 
-OpenJLPT is the primary candidate (CC BY-SA 4.0; Waller, JMdict, Tatoeba); Open Anki JLPT is a secondary candidate (repository MIT; underlying Waller terms need verification). These share upstream ancestry; do not count them as independent evidence.
- 
-Candidates not yet admitted: EDRDG JMdict (sense/reading/POS), Tatoeba (sentence IDs, contributor and license), independent JLPT lists, official public JLPT sample vocabulary observations; Minna no Nihongo, Mimikara Oboeru, Soumatome, Hajimete Tango. Verify permission and edition before ingesting textbook-derived collections. Do not import textbook examples or reproduce protected compilations without rights.
+OpenJLPT and Bebop core vocabulary are admitted to staging. Open Anki JLPT contributes comparison rows. OpenJLPT and Open Anki JLPT share Waller ancestry. Bebop uses Waller, JMdict and additional classification evidence. Bebop web and extension are two representations of the same captured inventory.
 
-For each source record URL, upstream family, version, SHA-256, acquisition date if known, license, attribution, scope, permitted use and approval status. Report level coverage against each approved source, not an invented official JLPT vocabulary list.
+JMdict, Tatoeba, Tanos and wordfreq have upstream roles in the admitted data. Standalone corpus and dictionary imports remain optional for an enrichment pass. Commercial textbook editions, VDRJ and BCCWJ are listed with their evidence and terms in the [licensing inventory](reports/coverage/phase-2-source-inventory.md).
+
+For each source record its URL, upstream family, version, SHA-256, acquisition date if known, license, attribution, scope, permitted use and admission status. Coverage denominators come from the pinned source rows. The [exam evidence inventory](sources/exam-evidence.json) records access and attribution separately from vocabulary admission.

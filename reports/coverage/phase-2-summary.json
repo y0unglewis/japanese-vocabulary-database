@@ -1,0 +1,505 @@
+{
+  "schema_version": 1,
+  "active_levels": [
+    "N3",
+    "N4",
+    "N5",
+    "N2"
+  ],
+  "input_audits": [
+    {
+      "source": "openjlpt",
+      "sha256": "3c613c0ca0077fed15ed2ee5f59f53803827c437b66e6b7c92bcec0c122ecccd",
+      "counts": {
+        "n5": 674,
+        "n4": 630,
+        "n3": 1659,
+        "n2": 1778,
+        "n1": 3070
+      },
+      "total": 7811
+    },
+    {
+      "source": "open-anki-jlpt",
+      "sha256": "7ea55d1a3ef603035a81721a1e5b0e08e3c4e77bd3cfd080a3216b0417a9655a",
+      "counts": {
+        "n5": 718,
+        "n4": 668,
+        "n3": 2140,
+        "n2": 1906,
+        "n1": 2699
+      },
+      "total": 8131
+    },
+    {
+      "source": "bebop-extension",
+      "sha256": "e35853c61fde21dd08d9396ec8d28bf90e9e338670862405cefdef251feb25eb",
+      "counts": {
+        "n3": 2667,
+        "n4": 1031,
+        "n5": 978,
+        "n2": 3978,
+        "n1": 5247
+      },
+      "total": 13901
+    }
+  ],
+  "rows_reconciled": 29843,
+  "row_dispositions": {
+    "staged": 13395,
+    "cross-level-comparison-only": 11016,
+    "comparison-only": 5430,
+    "unresolved": 2
+  },
+  "source_families": {
+    "openjlpt": "waller",
+    "open-anki-jlpt": "waller",
+    "bebop-extension": "bebop (with Waller and JMdict input)",
+    "bebop-web": "bebop"
+  },
+  "coverage": [
+    {
+      "level": "N3",
+      "source": "openjlpt",
+      "input_rows": 1659,
+      "valid_rows": 1659,
+      "unresolved_rows": 0,
+      "distinct_source_ids": 1659,
+      "distinct_expression_reading_keys": 1659,
+      "rows_without_key": 0,
+      "candidate_duplicate_rows": 0,
+      "source_only_keys_at_level": 54,
+      "shared_keys_at_level": 1605,
+      "exact_level_conflict_keys": 399,
+      "missing_expression": 0,
+      "missing_reading": 0,
+      "missing_en_glosses": 0,
+      "missing_pos": 0,
+      "missing_example_ja": 35,
+      "missing_paired_example_en": 35,
+      "missing_jmdict": 0,
+      "needs_manual_review": 1658,
+      "official_attested_keys_in_observations": null
+    },
+    {
+      "level": "N3",
+      "source": "open-anki-jlpt",
+      "input_rows": 2140,
+      "valid_rows": 2140,
+      "unresolved_rows": 0,
+      "distinct_source_ids": 2140,
+      "distinct_expression_reading_keys": 2140,
+      "rows_without_key": 0,
+      "candidate_duplicate_rows": 0,
+      "source_only_keys_at_level": 447,
+      "shared_keys_at_level": 1693,
+      "exact_level_conflict_keys": 830,
+      "missing_expression": 0,
+      "missing_reading": 0,
+      "missing_en_glosses": 0,
+      "missing_pos": 2140,
+      "missing_example_ja": 2140,
+      "missing_paired_example_en": 2140,
+      "missing_jmdict": 2140,
+      "needs_manual_review": 2095,
+      "official_attested_keys_in_observations": null
+    },
+    {
+      "level": "N3",
+      "source": "bebop-extension",
+      "input_rows": 2667,
+      "valid_rows": 2667,
+      "unresolved_rows": 0,
+      "distinct_source_ids": 2667,
+      "distinct_expression_reading_keys": 2665,
+      "rows_without_key": 0,
+      "candidate_duplicate_rows": 2,
+      "source_only_keys_at_level": 1378,
+      "shared_keys_at_level": 1287,
+      "exact_level_conflict_keys": 461,
+      "missing_expression": 0,
+      "missing_reading": 0,
+      "missing_en_glosses": 0,
+      "missing_pos": 0,
+      "missing_example_ja": 0,
+      "missing_paired_example_en": 0,
+      "missing_jmdict": 2,
+      "needs_manual_review": 1764,
+      "official_attested_keys_in_observations": null
+    },
+    {
+      "level": "N4",
+      "source": "openjlpt",
+      "input_rows": 630,
+      "valid_rows": 630,
+      "unresolved_rows": 0,
+      "distinct_source_ids": 630,
+      "distinct_expression_reading_keys": 630,
+      "rows_without_key": 0,
+      "candidate_duplicate_rows": 0,
+      "source_only_keys_at_level": 30,
+      "shared_keys_at_level": 600,
+      "exact_level_conflict_keys": 67,
+      "missing_expression": 0,
+      "missing_reading": 0,
+      "missing_en_glosses": 0,
+      "missing_pos": 0,
+      "missing_example_ja": 6,
+      "missing_paired_example_en": 6,
+      "missing_jmdict": 0,
+      "needs_manual_review": 629,
+      "official_attested_keys_in_observations": null
+    },
+    {
+      "level": "N4",
+      "source": "open-anki-jlpt",
+      "input_rows": 668,
+      "valid_rows": 666,
+      "unresolved_rows": 2,
+      "distinct_source_ids": 668,
+      "distinct_expression_reading_keys": 666,
+      "rows_without_key": 2,
+      "candidate_duplicate_rows": 0,
+      "source_only_keys_at_level": 94,
+      "shared_keys_at_level": 572,
+      "exact_level_conflict_keys": 60,
+      "missing_expression": 0,
+      "missing_reading": 2,
+      "missing_en_glosses": 0,
+      "missing_pos": 668,
+      "missing_example_ja": 668,
+      "missing_paired_example_en": 668,
+      "missing_jmdict": 668,
+      "needs_manual_review": 635,
+      "official_attested_keys_in_observations": null
+    },
+    {
+      "level": "N4",
+      "source": "bebop-extension",
+      "input_rows": 1031,
+      "valid_rows": 1031,
+      "unresolved_rows": 0,
+      "distinct_source_ids": 1031,
+      "distinct_expression_reading_keys": 1030,
+      "rows_without_key": 0,
+      "candidate_duplicate_rows": 1,
+      "source_only_keys_at_level": 477,
+      "shared_keys_at_level": 553,
+      "exact_level_conflict_keys": 193,
+      "missing_expression": 0,
+      "missing_reading": 0,
+      "missing_en_glosses": 0,
+      "missing_pos": 0,
+      "missing_example_ja": 0,
+      "missing_paired_example_en": 0,
+      "missing_jmdict": 0,
+      "needs_manual_review": 772,
+      "official_attested_keys_in_observations": null
+    },
+    {
+      "level": "N5",
+      "source": "openjlpt",
+      "input_rows": 674,
+      "valid_rows": 674,
+      "unresolved_rows": 0,
+      "distinct_source_ids": 674,
+      "distinct_expression_reading_keys": 674,
+      "rows_without_key": 0,
+      "candidate_duplicate_rows": 0,
+      "source_only_keys_at_level": 23,
+      "shared_keys_at_level": 651,
+      "exact_level_conflict_keys": 27,
+      "missing_expression": 0,
+      "missing_reading": 0,
+      "missing_en_glosses": 0,
+      "missing_pos": 0,
+      "missing_example_ja": 10,
+      "missing_paired_example_en": 10,
+      "missing_jmdict": 0,
+      "needs_manual_review": 671,
+      "official_attested_keys_in_observations": null
+    },
+    {
+      "level": "N5",
+      "source": "open-anki-jlpt",
+      "input_rows": 718,
+      "valid_rows": 718,
+      "unresolved_rows": 0,
+      "distinct_source_ids": 718,
+      "distinct_expression_reading_keys": 718,
+      "rows_without_key": 0,
+      "candidate_duplicate_rows": 0,
+      "source_only_keys_at_level": 88,
+      "shared_keys_at_level": 630,
+      "exact_level_conflict_keys": 21,
+      "missing_expression": 0,
+      "missing_reading": 0,
+      "missing_en_glosses": 0,
+      "missing_pos": 718,
+      "missing_example_ja": 718,
+      "missing_paired_example_en": 718,
+      "missing_jmdict": 718,
+      "needs_manual_review": 707,
+      "official_attested_keys_in_observations": null
+    },
+    {
+      "level": "N5",
+      "source": "bebop-extension",
+      "input_rows": 978,
+      "valid_rows": 978,
+      "unresolved_rows": 0,
+      "distinct_source_ids": 978,
+      "distinct_expression_reading_keys": 976,
+      "rows_without_key": 0,
+      "candidate_duplicate_rows": 2,
+      "source_only_keys_at_level": 330,
+      "shared_keys_at_level": 646,
+      "exact_level_conflict_keys": 116,
+      "missing_expression": 0,
+      "missing_reading": 0,
+      "missing_en_glosses": 0,
+      "missing_pos": 0,
+      "missing_example_ja": 0,
+      "missing_paired_example_en": 0,
+      "missing_jmdict": 0,
+      "needs_manual_review": 777,
+      "official_attested_keys_in_observations": null
+    },
+    {
+      "level": "N2",
+      "source": "openjlpt",
+      "input_rows": 1778,
+      "valid_rows": 1778,
+      "unresolved_rows": 0,
+      "distinct_source_ids": 1778,
+      "distinct_expression_reading_keys": 1778,
+      "rows_without_key": 0,
+      "candidate_duplicate_rows": 0,
+      "source_only_keys_at_level": 143,
+      "shared_keys_at_level": 1635,
+      "exact_level_conflict_keys": 529,
+      "missing_expression": 0,
+      "missing_reading": 0,
+      "missing_en_glosses": 0,
+      "missing_pos": 5,
+      "missing_example_ja": 115,
+      "missing_paired_example_en": 115,
+      "missing_jmdict": 5,
+      "needs_manual_review": 1775,
+      "official_attested_keys_in_observations": null
+    },
+    {
+      "level": "N2",
+      "source": "open-anki-jlpt",
+      "input_rows": 1906,
+      "valid_rows": 1906,
+      "unresolved_rows": 0,
+      "distinct_source_ids": 1905,
+      "distinct_expression_reading_keys": 1905,
+      "rows_without_key": 0,
+      "candidate_duplicate_rows": 1,
+      "source_only_keys_at_level": 309,
+      "shared_keys_at_level": 1596,
+      "exact_level_conflict_keys": 420,
+      "missing_expression": 0,
+      "missing_reading": 0,
+      "missing_en_glosses": 0,
+      "missing_pos": 1906,
+      "missing_example_ja": 1906,
+      "missing_paired_example_en": 1906,
+      "missing_jmdict": 1906,
+      "needs_manual_review": 1852,
+      "official_attested_keys_in_observations": null
+    },
+    {
+      "level": "N2",
+      "source": "bebop-extension",
+      "input_rows": 3978,
+      "valid_rows": 3978,
+      "unresolved_rows": 0,
+      "distinct_source_ids": 3978,
+      "distinct_expression_reading_keys": 3976,
+      "rows_without_key": 0,
+      "candidate_duplicate_rows": 2,
+      "source_only_keys_at_level": 2798,
+      "shared_keys_at_level": 1178,
+      "exact_level_conflict_keys": 932,
+      "missing_expression": 0,
+      "missing_reading": 0,
+      "missing_en_glosses": 0,
+      "missing_pos": 0,
+      "missing_example_ja": 0,
+      "missing_paired_example_en": 0,
+      "missing_jmdict": 8,
+      "needs_manual_review": 2124,
+      "official_attested_keys_in_observations": null
+    }
+  ],
+  "level_coverage": [
+    {
+      "level": "N3",
+      "baseline_union_keys": 2212,
+      "combined_union_keys": 3590,
+      "overlap_between_baselines": 1587,
+      "keys_in_multiple_sources": 1711
+    },
+    {
+      "level": "N4",
+      "baseline_union_keys": 748,
+      "combined_union_keys": 1225,
+      "overlap_between_baselines": 548,
+      "keys_in_multiple_sources": 624
+    },
+    {
+      "level": "N5",
+      "baseline_union_keys": 788,
+      "combined_union_keys": 1118,
+      "overlap_between_baselines": 604,
+      "keys_in_multiple_sources": 677
+    },
+    {
+      "level": "N2",
+      "baseline_union_keys": 2126,
+      "combined_union_keys": 4924,
+      "overlap_between_baselines": 1557,
+      "keys_in_multiple_sources": 1674
+    }
+  ],
+  "bebop_additions": [
+    {
+      "level": "N3",
+      "bebop_distinct_keys": 2665,
+      "absent_from_both_at_same_level": 1378,
+      "absent_from_both_across_n5_to_n1": 1014,
+      "present_at_other_baseline_levels_only": 364,
+      "possible_baseline_relations_among_candidates": 100
+    },
+    {
+      "level": "N4",
+      "bebop_distinct_keys": 1030,
+      "absent_from_both_at_same_level": 477,
+      "absent_from_both_across_n5_to_n1": 294,
+      "present_at_other_baseline_levels_only": 183,
+      "possible_baseline_relations_among_candidates": 30
+    },
+    {
+      "level": "N5",
+      "bebop_distinct_keys": 976,
+      "absent_from_both_at_same_level": 330,
+      "absent_from_both_across_n5_to_n1": 233,
+      "present_at_other_baseline_levels_only": 97,
+      "possible_baseline_relations_among_candidates": 31
+    },
+    {
+      "level": "N2",
+      "bebop_distinct_keys": 3976,
+      "absent_from_both_at_same_level": 2798,
+      "absent_from_both_across_n5_to_n1": 1980,
+      "present_at_other_baseline_levels_only": 818,
+      "possible_baseline_relations_among_candidates": 113
+    }
+  ],
+  "bebop_distinct_new_keys_across_active_levels": 3520,
+  "bebop_web_corroboration": {
+    "N3": {
+      "extension_rows": 2667,
+      "web_rows": 2667,
+      "matching_rows": 2667,
+      "extension_only_rows": 0,
+      "web_only_rows": 0,
+      "web_reading_omitted_for_kana": 675
+    },
+    "N4": {
+      "extension_rows": 1031,
+      "web_rows": 1031,
+      "matching_rows": 1031,
+      "extension_only_rows": 0,
+      "web_only_rows": 0,
+      "web_reading_omitted_for_kana": 282
+    },
+    "N5": {
+      "extension_rows": 978,
+      "web_rows": 978,
+      "matching_rows": 978,
+      "extension_only_rows": 0,
+      "web_only_rows": 0,
+      "web_reading_omitted_for_kana": 257
+    },
+    "N2": {
+      "extension_rows": 3978,
+      "web_rows": 3978,
+      "matching_rows": 3978,
+      "extension_only_rows": 0,
+      "web_only_rows": 0,
+      "web_reading_omitted_for_kana": 818
+    },
+    "N1": {
+      "extension_rows": 5247,
+      "web_rows": 5247,
+      "matching_rows": 5247,
+      "extension_only_rows": 0,
+      "web_only_rows": 0,
+      "web_reading_omitted_for_kana": 704
+    }
+  },
+  "bebop_classification_source_counts": {
+    "N3": {
+      "bebop-jlpt-v1.0": 1437,
+      "tanos-n3": 1230
+    },
+    "N4": {
+      "bebop-jlpt-v1.0": 467,
+      "tanos-n4": 564
+    },
+    "N5": {
+      "bebop-jlpt-v1.0": 333,
+      "tanos-n5": 645
+    },
+    "N2": {
+      "bebop-jlpt-v1.0": 2729,
+      "tanos-n2": 1249
+    }
+  },
+  "duplicate_candidate_groups_by_method": {
+    "same_expression_and_reading": 5706,
+    "source_alternate_spelling": 170,
+    "kana_script_variant": 16,
+    "shared_jmdict_entry": 480,
+    "repeated_source_id": 30
+  },
+  "level_conflict_groups_by_method": {
+    "same_expression_and_reading": 1985,
+    "source_alternate_spelling": 38,
+    "kana_script_variant": 14,
+    "shared_jmdict_entry": 241,
+    "repeated_source_id": 29
+  },
+  "attested_exam_evidence_status": "word-level-observations-unavailable",
+  "staging": [
+    {
+      "level": "N3",
+      "local_rows": 6466,
+      "written_rows": 4326,
+      "example_pairs_in_staging": 7406
+    },
+    {
+      "level": "N4",
+      "local_rows": 2329,
+      "written_rows": 1661,
+      "example_pairs_in_staging": 2871
+    },
+    {
+      "level": "N5",
+      "local_rows": 2370,
+      "written_rows": 1652,
+      "example_pairs_in_staging": 3154
+    },
+    {
+      "level": "N2",
+      "local_rows": 7662,
+      "written_rows": 5756,
+      "example_pairs_in_staging": 8991
+    }
+  ],
+  "shareable_projection": true
+}

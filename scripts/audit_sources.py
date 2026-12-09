@@ -10,16 +10,22 @@ import zipfile
 ROOT = Path(__file__).resolve().parents[1]
 
 
-def audit_source(source, raw_dir):
+def read_audited_archive(source, raw_dir):
+    """Return snapshot metadata and its rows, preserving logical CSV row order."""
     archive = raw_dir / source["archive"]
     with archive.open("rb") as stream:
         digest = hashlib.file_digest(stream, "sha256").hexdigest()
     if digest != source["sha256"]:
         raise ValueError(f"{archive.name}: unexpected SHA-256")
     counts = {}
+    rows_by_level = {}
     with zipfile.ZipFile(archive) as snapshot:
-        if snapshot.testzip() is not None:
-            raise ValueError(f"{archive.name}: corrupt ZIP")
+        corrupt_member = snapshot.testzip()
+        if corrupt_member is not None:
+            raise ValueError(f"{archive.name}: corrupt member {corrupt_member}")
+        commit = source.get("commit")
+        if commit and snapshot.comment != commit.encode("ascii"):
+            raise ValueError(f"{archive.name}: ZIP commit comment differs from the manifest")
         for level, expected in source["counts"].items():
             path = source["path_pattern"].format(level=level)
             contents = snapshot.read(path).decode("utf-8-sig")
@@ -28,13 +34,22 @@ def audit_source(source, raw_dir):
                 if not isinstance(rows, list):
                     raise ValueError(f"{path}: expected JSON array")
             elif source["format"] == "csv":
-                rows = list(csv.DictReader(io.StringIO(contents)))
+                reader = csv.DictReader(io.StringIO(contents, newline=""), strict=True)
+                if not reader.fieldnames or len(set(reader.fieldnames)) != len(reader.fieldnames):
+                    raise ValueError(f"{path}: expected unique CSV headers")
+                rows = list(reader)
             else:
                 raise ValueError("Unsupported source format")
             if len(rows) != expected:
                 raise ValueError(f"{path}: expected {expected}, got {len(rows)}")
             counts[level] = len(rows)
-    return {"source": source["id"], "sha256": digest, "counts": counts, "total": sum(counts.values())}
+            rows_by_level[level.upper()] = rows
+    metadata = {"source": source["id"], "sha256": digest, "counts": counts, "total": sum(counts.values())}
+    return metadata, rows_by_level
+
+
+def audit_source(source, raw_dir):
+    return read_audited_archive(source, raw_dir)[0]
 
 
 def main():

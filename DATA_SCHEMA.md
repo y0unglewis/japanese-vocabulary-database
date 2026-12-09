@@ -7,4 +7,12 @@ Retain original source level and original row IDs in source_refs; source levels 
 
 Anki export will flatten selected senses into cards/notes with stable GUID mapping stored separately. Default front: Japanese expression. Back: reading, EN/VI meaning, POS, verb information when applicable and JP/EN/VI example. Kana and listening variants optional. TTS playback via native Anki template, not packaged MP3.
 
-Exam priority extension (proposal): see EXAM_PRIORITY.md for separate evidence records, attestation tiers and missing-data semantics. Priority is not part of the stable lexical ID. Do not infer per-document counts from aggregate token counts. Schema implementation pending.
+## Phase 2 staging
+
+[The staging row schema](schemas/staging-row.schema.json) defines the output of `python -m scripts.build_coverage`. The source ID and original ID produce `source_record_id`, which follows the upstream identity through reordering and spelling edits. `row_id` identifies the exact occurrence in the pinned snapshot, including repeated upstream IDs. Provenance records the version, archive digest, source path and 1-based logical data-row number. Local staging also retains the raw row.
+
+The comparison key uses NFC, halfwidth kana folding and whitespace normalization. Only its reading component is folded from ordinary katakana to hiragana. Display forms, readings and source-provided alternatives remain available. Exact pairs, known alternate spellings, kana script variants and common JMdict entry IDs produce review groups. Each group preserves all member rows and any conflicting levels. Bebop classifications retain the original method and previous-level references where provided.
+
+`entry_id` and `anki_guid` are reserved until reviewed lexical identities have been assigned. `vi_glosses`, verb group, transitivity, frequency, textbook membership and example sense IDs remain nullable in staging. Imported example pairs retain their source and current review status. A later reviewed sense record must link each retained example to one meaning. Kana recognition, kanji recognition and listening cards can then share the same stable identity.
+
+Exam evidence uses [the exam priority policy](EXAM_PRIORITY.md). The schema keeps document identities, explicit token and document counts, matching status, source and scope alongside a nullable priority. Future frequency values must carry their units and corpus scope.
