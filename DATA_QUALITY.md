@@ -8,3 +8,9 @@
 7. No claim of official JLPT completeness; coverage is defined against approved snapshots.
 
 Release gates are targets, not current achievements.
+
+8. Exam-priority labels must be traceable to actual evidence; unknown counts must not be converted to zero. Distinct exam documents and token counts are separate; a community recollection is never official. Ranking must not suppress any admitted vocabulary or alter existing review scheduling. Verify new-card order and tier totals before release.
+
+Phase 2 applies the archived row totals, provenance, candidate and evidence checks. A flagged review row has a structural concern or a candidate relationship to inspect. All staging rows still await linguistic review, including rows with zero automated flags.
+
+The licensed projection requires an approved source disposition for every included vocabulary row and two independently verified sentence records for each included example. Raw source values and unresolved or held records remain traceable through local staging and text-free review reports. Publication eligibility and example verification are separate from canonical lexical and sense review.

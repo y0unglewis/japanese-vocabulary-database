@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 3,
   "sources": [
     {
       "id": "openjlpt",
@@ -17,8 +17,18 @@
       },
       "upstream_family": "waller",
       "license": "CC-BY-SA-4.0",
-      "status": "candidate",
-      "commit": null
+      "status": "staging",
+      "commit": "0d1d3410bec90bd4098a7c72de820543cb4f707c",
+      "version": "0.3.0",
+      "archive_bytes": 11527829,
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": [
+        "OpenJLPT (Evan Clan)",
+        "Jonathan Waller / Tanos",
+        "Electronic Dictionary Research and Development Group / JMdict",
+        "Tatoeba contributors / Tanaka Corpus"
+      ],
+      "redistribution_scope": "Normalized vocabulary and separately verified attributable Japanese/English examples."
     },
     {
       "id": "open-anki-jlpt",
@@ -36,8 +46,279 @@
       },
       "upstream_family": "waller",
       "license": "MIT (repository); upstream data rights pending",
-      "status": "candidate",
-      "commit": null
+      "status": "comparison-only",
+      "commit": "1ad66734417aca9dbcca6b2d5ee440cb13ab3ba0",
+      "version": "0.1.1",
+      "archive_bytes": 322428,
+      "license_url": "https://github.com/jamsinclair/open-anki-jlpt-decks/blob/1ad66734417aca9dbcca6b2d5ee440cb13ab3ba0/LICENSE",
+      "attribution": [
+        "Jamie Sinclair / Open Anki JLPT Decks",
+        "chyyran/jlpt-anki-decks",
+        "Jonathan Waller / Tanos"
+      ],
+      "redistribution_scope": "Aggregate statistics and row locators pending lineage review for deck text and imported textbook tags."
     }
-  ]
+  ],
+  "bebop_extension": {
+    "id": "bebop-extension",
+    "archive": "bebop-official.crx",
+    "url": "https://chromewebstore.google.com/detail/bebop-learn-japanese-in-e/glamllcbkkgkcakmokkjhieodfgmbgic",
+    "version": "0.1.39",
+    "acquired_on": "2026-12-09",
+    "bytes": 24193151,
+    "sha256": "e35853c61fde21dd08d9396ec8d28bf90e9e338670862405cefdef251feb25eb",
+    "collections_version": "0.1.2",
+    "collections_sha256": "7ee8d3aa1d352a6b1928fa1c836f8bed2e10d3ec51086de5bf9efb21bfac6917",
+    "packs": {
+      "N1": {
+        "id": "n1",
+        "label": "N1",
+        "level": "N1",
+        "kind": "curated",
+        "version": "0.1.2",
+        "path": "packs/n1.324ca755c5415c68.json",
+        "sha256": "324ca755c5415c68db48834288660fff68774b3b6e323ef83e230ac072f0a2f8",
+        "bytes": 20087275,
+        "count": 5247,
+        "artwork": "remote",
+        "status": "preview"
+      },
+      "N1+": {
+        "id": "n1plus",
+        "label": "N1+",
+        "level": "N1+",
+        "kind": "curated",
+        "version": "0.1.0",
+        "path": "packs/n1plus.a6baebc0ae02d161.json",
+        "sha256": "a6baebc0ae02d1617c6691925b582b546e29d97f68e810ec229927af40bdcd10",
+        "bytes": 1327119,
+        "count": 320,
+        "artwork": "remote",
+        "status": "preview"
+      },
+      "N2": {
+        "id": "n2",
+        "label": "N2",
+        "level": "N2",
+        "kind": "curated",
+        "version": "0.1.2",
+        "path": "packs/n2.c0f7853ea977960c.json",
+        "sha256": "c0f7853ea977960c3f3cab4ae359d75a54d27dbcdbcd10d71de56c5eb87de331",
+        "bytes": 14067304,
+        "count": 3978,
+        "artwork": "remote",
+        "status": "preview"
+      },
+      "N3": {
+        "id": "n3",
+        "label": "N3",
+        "level": "N3",
+        "kind": "curated",
+        "version": "0.1.2",
+        "path": "packs/n3.74189e087eababb9.json",
+        "sha256": "74189e087eababb93cab19685c65a9d60010f3ac2b6398553c79e5818db465e8",
+        "bytes": 8658506,
+        "count": 2667,
+        "artwork": "remote",
+        "status": "preview"
+      },
+      "N4": {
+        "id": "n4",
+        "label": "N4",
+        "level": "N4",
+        "kind": "curated",
+        "version": "0.1.1",
+        "path": "packs/n4.b36cfa7adea6eee4.json",
+        "sha256": "b36cfa7adea6eee49ff4cdb30798341cc3b326ca3a14b5957085242478139b09",
+        "bytes": 3190256,
+        "count": 1031,
+        "artwork": "remote",
+        "status": "preview"
+      },
+      "N5": {
+        "id": "n5",
+        "label": "N5",
+        "level": "N5",
+        "kind": "curated",
+        "version": "0.1.3",
+        "path": "packs/n5.1e28a5c160bf2aab.json",
+        "sha256": "1e28a5c160bf2aab4361d69c8562cbc262554e7e3dd743fce0b53d1082e34c34",
+        "bytes": 2944542,
+        "count": 978,
+        "artwork": "remote",
+        "status": "preview"
+      }
+    },
+    "notices": {
+      "path": "notices.0eeb4f94c9283724.json",
+      "sha256": "0eeb4f94c92837244926b85627fab45c907cf89a7f0350249ba71a6741ea2738",
+      "bytes": 42433
+    },
+    "upstream_family": "bebop (with Waller and JMdict input)",
+    "status": "staging",
+    "license": "CC-BY-SA-4.0 for covered word-list fields. Each example retains its own terms.",
+    "license_url": "https://bebopjapanese.com/jlpt-word-list",
+    "attribution": [
+      "Bebop / Heygentic",
+      "Jonathan Waller / Tanos",
+      "James William BREEN and the Electronic Dictionary Research and Development Group / JMdict and KANJIDIC2",
+      "Robyn Speer / wordfreq",
+      "Tatoeba contributors / Tanaka Corpus"
+    ],
+    "redistribution_scope": "Web-corroborated lexical fields and independently matched Tatoeba example pairs with licensed metadata for both sentences.",
+    "n1_scope": "cross-level comparison only",
+    "n1_plus_scope": "outside the milestone"
+  },
+  "bebop_web": {
+    "id": "bebop-web",
+    "url": "https://bebopjapanese.com/words",
+    "version": "web snapshot 2026-12-09",
+    "acquired_on": "2026-12-09",
+    "status": "corroboration-only",
+    "upstream_family": "bebop",
+    "license": "CC-BY-SA-4.0 for meanings and level-list data",
+    "license_url": "https://bebopjapanese.com/jlpt-word-list",
+    "attribution": [
+      "Bebop / Heygentic",
+      "Jonathan Waller / Tanos",
+      "JMdict and KANJIDIC2 / EDRDG",
+      "Robyn Speer / wordfreq"
+    ],
+    "files": {
+      "robots.txt": {
+        "url": "https://bebopjapanese.com/robots.txt",
+        "sha256": "19816443ff4c97da006cb28f8470e94710ef6c626a6b21895707df7e2f9504f6",
+        "bytes": 71
+      },
+      "jlpt-word-list.html": {
+        "url": "https://bebopjapanese.com/jlpt-word-list",
+        "sha256": "91b26aff61b53ec52c2f8f4b78378d321eb4ceeb9ba7f85bdc0d652bcc2af4e3",
+        "bytes": 68987
+      },
+      "n3.html": {
+        "url": "https://bebopjapanese.com/words/n3",
+        "sha256": "43d973fa7e507f8f47aac5e34f2390239e527a9a6c28528971f6293f9992df30",
+        "bytes": 466120
+      },
+      "n4.html": {
+        "url": "https://bebopjapanese.com/words/n4",
+        "sha256": "6e61fb666184b754d70ec8d98233fce33806a35555dce3fda8ddb14a0fd12f6d",
+        "bytes": 184343
+      },
+      "n5.html": {
+        "url": "https://bebopjapanese.com/words/n5",
+        "sha256": "7d939af77e9505aee0ac56977dae39c87397ba1a3a17b33492c42882473c0084",
+        "bytes": 171997
+      },
+      "n2.html": {
+        "url": "https://bebopjapanese.com/words/n2",
+        "sha256": "ffff27a7506488547e45dfbae1c550372b15ba71cb057c77a3ff59822a506be5",
+        "bytes": 711049
+      },
+      "n1.html": {
+        "url": "https://bebopjapanese.com/words/n1",
+        "sha256": "5f93a51b2824a0b66cd10535b3ca8f9aca7b9ac3dda4250bb3485ed24dff3eaf",
+        "bytes": 959126
+      }
+    },
+    "counts": {
+      "N3": 2667,
+      "N4": 1031,
+      "N5": 978,
+      "N2": 3978,
+      "N1": 5247
+    },
+    "vocabulary_projection_sha256": {
+      "N3": "9efb62e81d322e45e35b91c1bce606b1b6c78f54590bc2111125e08eefbfc4ab",
+      "N4": "88620e8bc7f917589620f3038f5ac968b185e69295f5b6318bcb340beb7d34e1",
+      "N5": "5c835845a635627aa1d19e1a55e7ae7530bd82f412a50c22b9ea9310a07439d0",
+      "N2": "e4ba6076c213cc339f00ee3e3494cf720b93fcaea12396e02b1eadee48042345",
+      "N1": "25202d789a0f1f3625706b230734f4f92e5aa9df0a99897eae035ceab20a7b20"
+    }
+  },
+  "bebop_research": {
+    "id": "bebop-research-v1",
+    "url": "https://bebopjapanese.com/jlpt-word-list",
+    "version": "1.0",
+    "released_on": "2026-09-26",
+    "status": "reference-only",
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sha256": null,
+    "attribution": [
+      "Bebop",
+      "EDRDG / JMdict",
+      "Jonathan Waller / Tanos",
+      "Robyn Speer / wordfreq",
+      "Japan Foundation and JEES / official sample occurrence counts"
+    ],
+    "reported_counts": {
+      "N3": 2657,
+      "N4": 1033,
+      "N5": 969,
+      "N2": 3971,
+      "N1": 5251,
+      "N1+": 8086
+    },
+    "note": "Published methodology and aggregates. Full research edition and per-word and per-document observations were unavailable."
+  },
+  "verification_sources": {
+    "jmdict": {
+      "status": "dictionary-candidate-lookup",
+      "version": "2026-12-09",
+      "archive": "JMdict_e.gz",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://www.edrdg.org/edrdg/licence.html",
+      "attribution": "James William BREEN and the Electronic Dictionary Research and Development Group",
+      "scope": "Supplemental dictionary pointers for active unstaged candidates. No sense or JLPT-level assignment.",
+      "files": {
+        "JMdict_e.gz": {
+          "url": "https://www.edrdg.org/pub/Nihongo/JMdict_e.gz",
+          "bytes": 10640002,
+          "sha256": "ac05e84acc04950a0ec45a737f7a0bc0312b35f3fb565beaa9279f0b62cf4c3a",
+          "last_modified": "Wed, 09 Dec 2026 03:30:25 GMT"
+        }
+      }
+    },
+    "tatoeba": {
+      "status": "example-verification",
+      "version": "2026-12-05",
+      "license": "CC-BY-2.0-FR text terms; CC0-1.0 for exact matching CC0 snapshot entries",
+      "license_url": "https://tatoeba.org/en/terms_of_use",
+      "attribution": "Tatoeba and the individual sentence contributors",
+      "scope": "Original JP and EN text, contributor attribution, direct links and per-language CC0 metadata.",
+      "files": {
+        "jpn_sentences_detailed.tsv.bz2": {
+          "url": "https://downloads.tatoeba.org/exports/per_language/jpn/jpn_sentences_detailed.tsv.bz2",
+          "bytes": 4464182,
+          "sha256": "cbf85d24159df371df975566771411425f84403b105bc38cc9be0f871a1aeb15",
+          "last_modified": "Sat, 05 Dec 2026 06:29:05 GMT"
+        },
+        "jpn_sentences_CC0.tsv.bz2": {
+          "url": "https://downloads.tatoeba.org/exports/per_language/jpn/jpn_sentences_CC0.tsv.bz2",
+          "bytes": 228,
+          "sha256": "39e6768de61f901a0904d9e74e554772d4e12286121ec3e2c6bd5307ce543465",
+          "last_modified": "Sat, 05 Dec 2026 06:30:30 GMT"
+        },
+        "eng_sentences_detailed.tsv.bz2": {
+          "url": "https://downloads.tatoeba.org/exports/per_language/eng/eng_sentences_detailed.tsv.bz2",
+          "bytes": 35032607,
+          "sha256": "ee9eda9177f28eae95eaa3c4a88f4ac57db02095c9061374c89c23054bbcfcb6",
+          "last_modified": "Sat, 05 Dec 2026 06:29:05 GMT"
+        },
+        "eng_sentences_CC0.tsv.bz2": {
+          "url": "https://downloads.tatoeba.org/exports/per_language/eng/eng_sentences_CC0.tsv.bz2",
+          "bytes": 1288887,
+          "sha256": "5f618742ccf2485934b2f56573d6b4f61bc7a6ccc6e87e0c12ddb6a47f554cfa",
+          "last_modified": "Sat, 05 Dec 2026 06:30:30 GMT"
+        },
+        "jpn-eng_links.tsv.bz2": {
+          "url": "https://downloads.tatoeba.org/exports/per_language/jpn/jpn-eng_links.tsv.bz2",
+          "bytes": 1456814,
+          "sha256": "f2085e3efb49cf8b441da11435998e86725806bfba2868f6896ea8313e43ca2d",
+          "last_modified": "Sat, 05 Dec 2026 06:40:54 GMT"
+        }
+      }
+    }
+  }
 }
