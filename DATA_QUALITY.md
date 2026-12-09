@@ -14,3 +14,5 @@ Release gates are targets, not current achievements.
 Phase 2 applies the archived row totals, provenance, candidate and evidence checks. A flagged review row has a structural concern or a candidate relationship to inspect. All staging rows still await linguistic review, including rows with zero automated flags.
 
 The licensed projection requires an approved source disposition for every included vocabulary row and two independently verified sentence records for each included example. Raw source values and unresolved or held records remain traceable through local staging and text-free review reports. Publication eligibility and example verification are separate from canonical lexical and sense review.
+
+Phase 3 checks one disposition per staged N3 row, recovery pair, flagged annotation and rights-verified example. Retained examples pass a heuristic sense-alignment screen and await human review. The prototype is AI-reviewed and has disposable Anki backend import and scheduling checks. The production release gate still requires human review and desktop TTS playback checks.

@@ -1,0 +1,188 @@
+{
+  "bebop-extension:N3:1045": {
+    "expected_glosses": [
+      "to reduce"
+    ],
+    "reason": "Reducing an amount, with a direct object.",
+    "sense": [
+      1263110,
+      1
+    ]
+  },
+  "bebop-extension:N3:1262": {
+    "expected_glosses": [
+      "to withdraw money"
+    ],
+    "reason": "The selected use concerns money withdrawn from an ATM.",
+    "sense": [
+      1601660,
+      3
+    ]
+  },
+  "bebop-extension:N3:1305": {
+    "expected_glosses": [
+      "to calm down, to feel at ease"
+    ],
+    "reason": "The selected context is emotional composure. The gloss is shared with the situation-stabilization sense.",
+    "sense": [
+      1589220,
+      1
+    ]
+  },
+  "bebop-extension:N3:1435": {
+    "expected_glosses": [
+      "to travel (of sound or light)"
+    ],
+    "reason": "Physical transmission of sound rather than news, tradition or emotion.",
+    "sense": [
+      1441900,
+      5
+    ]
+  },
+  "bebop-extension:N3:1528": {
+    "expected_glosses": [
+      "to see someone off"
+    ],
+    "reason": "Seeing a traveler off at departure.",
+    "sense": [
+      1259830,
+      1
+    ]
+  },
+  "bebop-extension:N3:155": {
+    "expected_glosses": [
+      "to drop off a passenger"
+    ],
+    "reason": "Letting a passenger out of a vehicle, distinct from physically lowering an object.",
+    "sense": [
+      1589580,
+      2
+    ]
+  },
+  "bebop-extension:N3:166": {
+    "expected_glosses": [
+      "recovery from illness"
+    ],
+    "reason": "Recovery from illness, with health as the intransitive subject.",
+    "sense": [
+      1199720,
+      2
+    ]
+  },
+  "bebop-extension:N3:2113": {
+    "expected_glosses": [
+      "while you're at it, on the way"
+    ],
+    "reason": "Doing a second errand while already making the trip.",
+    "sense": [
+      1008050,
+      1
+    ]
+  },
+  "bebop-extension:N3:420": {
+    "expected_glosses": [
+      "to be crowded, to be congested"
+    ],
+    "reason": "Physical crowding at the stop, with intransitive suru.",
+    "sense": [
+      1290390,
+      1
+    ]
+  },
+  "bebop-extension:N3:430": {
+    "expected_glosses": [
+      "to misunderstand"
+    ],
+    "reason": "Mistaken interpretation with the to-clause construction.",
+    "sense": [
+      1271310,
+      1
+    ]
+  },
+  "bebop-extension:N3:437": {
+    "expected_glosses": [
+      "in the middle of"
+    ],
+    "reason": "In the middle of a meeting, using saitachuu rather than the confection reading.",
+    "sense": [
+      1579210,
+      1
+    ]
+  },
+  "bebop-extension:N3:590": {
+    "expected_glosses": [
+      "to improve at a skill"
+    ],
+    "reason": "Improvement of skill, with an intransitive example.",
+    "sense": [
+      1353850,
+      1
+    ]
+  },
+  "bebop-extension:N3:655": {
+    "expected_glosses": [
+      "to save money, time or resources"
+    ],
+    "reason": "Saving money or resources, using the transitive suru construction.",
+    "sense": [
+      1386350,
+      1
+    ]
+  },
+  "bebop-extension:N3:769": {
+    "expected_glosses": [
+      "to cancel a planned event"
+    ],
+    "reason": "Cancellation of a planned event, with a direct object.",
+    "sense": [
+      1424410,
+      2
+    ]
+  },
+  "bebop-extension:N3:890": {
+    "expected_glosses": [
+      "to be convinced"
+    ],
+    "reason": "Being convinced by an explanation. The example uses ni with the accepted decision.",
+    "sense": [
+      1470080,
+      2
+    ]
+  },
+  "bebop-extension:N3:958": {
+    "expected_glosses": [
+      "to leave, to go away"
+    ],
+    "reason": "Leaving a physical location. The wo phrase is a departure point.",
+    "sense": [
+      1550840,
+      2
+    ]
+  },
+  "openjlpt:N3:205": {
+    "expected_glosses": [
+      "to take down",
+      "to launch",
+      "to drop"
+    ],
+    "held_glosses": [
+      "to launch",
+      "to drop"
+    ],
+    "reason": "The take-down claim matches the lowering sense for the licensed writing and reading. The broader launch and drop claims remain unassigned.",
+    "sense": [
+      1589580,
+      1
+    ]
+  },
+  "openjlpt:N3:840": {
+    "expected_glosses": [
+      "to be finished"
+    ],
+    "reason": "The pinned sense of 済ませる is an ichidan transitive verb. Use the active meaning to finish something. Preserve the upstream gloss as a source claim for review.",
+    "sense": [
+      1295040,
+      1
+    ]
+  }
+}

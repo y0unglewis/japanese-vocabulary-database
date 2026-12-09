@@ -96,11 +96,12 @@ def verify_bundle(path: Path) -> dict:
     return {"file": path.name, "bytes": path.stat().st_size, "members": len(names), "sha256": digest}
 
 
-def write_bundle(audit_dir: Path, output: Path, repository: Path = ROOT) -> dict:
+def write_verified_zip(files: dict[str, bytes], output: Path) -> dict:
     if output.exists():
         raise FileExistsError(output)
-    files = bundle_entries(audit_dir, repository)
-    files[FILE_MANIFEST] = (json.dumps(member_manifest(files), indent=2) + "\n").encode("utf-8")
+    if FILE_MANIFEST in files:
+        raise ValueError("The file manifest is produced by the ZIP writer")
+    files = {**files, FILE_MANIFEST: (json.dumps(member_manifest(files), indent=2) + "\n").encode("utf-8")}
     output.parent.mkdir(parents=True, exist_ok=True)
     with NamedTemporaryFile(dir=output.parent, delete=False) as stream:
         temporary = Path(stream.name)
@@ -116,6 +117,10 @@ def write_bundle(audit_dir: Path, output: Path, repository: Path = ROOT) -> dict
         return {**report, "file": output.name}
     finally:
         temporary.unlink()
+
+
+def write_bundle(audit_dir: Path, output: Path, repository: Path = ROOT) -> dict:
+    return write_verified_zip(bundle_entries(audit_dir, repository), output)
 
 
 def main() -> None:

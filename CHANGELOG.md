@@ -10,3 +10,6 @@
 - Added automated checks for source provenance, normalization, candidate matching, evidence tiers and the licensed handoff projection.
 - Fixed JVD-001–006 with explicit reading validation, one staging admission rule, per-sentence Tatoeba verification, scoped exam observations, licensed coverage and JMdict recovery candidates.
 - Added schema validation, reproducible packaging and a SHA-256 inventory of the files in the licensed handoff.
+- Added N3 canonical staging, recovery and sense-adjudication reports, dictionary restriction checks, an explicit correction log and persistent Anki identities.
+- Recorded the owner's cancellation of third-party outreach. Added a pinned wordfreq Japanese surface ranking for provisional new-card tiers and preserved official word-level evidence as unknown.
+- Added a versioned Phase 3 handoff and 50-note Ocean & Ember TSV prototype with native Japanese TTS templates and optional Kana recognition. Verified a GUID-keyed backend update preserves review scheduling and FSRS state.

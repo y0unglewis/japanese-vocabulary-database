@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "handoff_version": "0.1.0",
+  "remediation_zip": {
+    "checkpoint": "9d0dd17357190a39557655690445961290d5044f",
+    "merged_develop": "4ab7319bea4e7bc29d857513081f62699586eba7",
+    "sha256": "7828021d89cb9106d55a743f2cec945b77002ae6398e1cb4a83fc2d8e6a89ad1",
+    "license": "Phase 2 licensed staging and attribution"
+  },
+  "wordfreq": {
+    "version": "3.1.1",
+    "archive": "wordfreq-3.1.1-py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/24/61/62835c475d69872d30689f284497853fe33fe1d6dd18f57346d13305861d/wordfreq-3.1.1-py3-none-any.whl",
+    "wheel_sha256": "4b1c6ecffc6198be3396d5cf871c4423ca71c907c231348d352dd54d62b97473",
+    "wheel_bytes": 56834549,
+    "member": "wordfreq/data/large_ja.msgpack.gz",
+    "sha256": "e6ab743b939c1802fc03791f1d58dee2861e822ceecdcdee3f0e05b863ef26d8",
+    "bytes": 1217884,
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "Robyn Speer and wordfreq contributors",
+    "format": "wordfreq cBpack v1 Japanese large list"
+  }
+}

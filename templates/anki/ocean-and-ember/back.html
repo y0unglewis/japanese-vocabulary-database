@@ -1,0 +1,16 @@
+<main class="card-body">
+  <div class="headword" lang="ja">{{Expression}}</div>
+  <div class="reading" lang="ja">{{Reading}} {{tts ja_JP:Reading}}</div>
+  <div class="meanings">
+    <div lang="vi">{{Vietnamese}}</div>
+    <div class="english" lang="en">{{English}}</div>
+  </div>
+  <div class="grammar">{{POS}}{{#VerbGroup}} · {{VerbGroup}}{{/VerbGroup}}{{#Transitivity}} · {{Transitivity}}{{/Transitivity}}</div>
+  <section class="example">
+    <div class="sentence" lang="ja">{{ExampleJA}} {{tts ja_JP:ExampleJA}}</div>
+    <div lang="vi">{{ExampleVI}}</div>
+    <div class="english" lang="en">{{ExampleEN}}</div>
+  </section>
+  {{#Usage}}<div class="usage" lang="vi">{{Usage}}</div>{{/Usage}}
+  <details class="source"><summary>Nguồn</summary>{{Source}}</details>
+</main>

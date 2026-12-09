@@ -10,4 +10,8 @@
 | 6 | QA | Structural, linguistic and import/update checks |
 | 7 | Releases | Owner approval; separate releases by level |
 
-Active build/release order: N3 → N4 → N5 → N2. N1 is deferred, retained in the long-term scope. Cross-level source reconciliation may include N1 to prevent misclassification; do not enrich or export N1 during the active milestone. No arbitrary date or word count target.
+Active build and release order is N3 → N4 → N5 → N2. N1 is deferred and available for cross-level comparison.
+
+Phase 3 v0.1.0 delivers N3 canonical staging, traceable review queues and a 50-note Anki prototype. Human linguistic review, bulk Vietnamese enrichment and production export follow their own phase gates. [N3 work report](reports/coverage/phase-3-n3-normalization.md)
+
+The owner cancelled third-party outreach on 2026-12-09. Independently available official evidence can be added when its scope and reuse rights are verified. A licensed corpus supports provisional new-card ordering while normalization continues. [Evidence report](reports/coverage/phase-3-n3-evidence.md)

@@ -20,3 +20,9 @@ The comparison key uses NFC, halfwidth kana folding and whitespace normalization
 Every distributed example includes a Tatoeba snapshot version and separate Japanese and English sentence IDs, URLs, contributors and licenses. Local example rows with uncertain rights retain a review reason and source position. The shareable vocabulary reports total and held examples per row, including words whose examples all need review.
 
 Exam evidence uses [the exam priority policy](EXAM_PRIORITY.md). The schema keeps document identities, explicit token and document counts, matching status, source and scope alongside a nullable priority. Future frequency values must carry their units and corpus scope.
+
+## Phase 3 canonical N3 staging
+
+Each canonical entry owns one or more senses. A sense has stable IDs, a list of written and reading pairs with admission status, dictionary form and reading evidence, POS and verb metadata, license-aware source claims, level estimates, nullable corpus frequency, and example candidates. A JMdict English sense pointer couples an entry sequence and ordinal to the pinned edition. N3 membership is only a licensed source estimate. Recovered forms can share a dictionary sense with a licensed form while their own N3 status remains pending.
+
+The persistent registry maps entry anchors, sense anchors and source IDs and stores an immutable Anki GUID per sense. Entry or sense aliasing requires a direct existing target. ID collisions and implicit rebinding fail validation. Source glosses and historical estimates remain visible alongside corrections. Vietnamese glosses remain nullable in canonical staging. The 50-note prototype owns its AI-reviewed, original example triples. [Canonical N3 schema](schemas/n3-canonical.schema.json) · [Registry replay and migration](N3_REPRODUCING.md)

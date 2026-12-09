@@ -2,7 +2,7 @@
 
 Japanese-only vocabulary for JLPT N5–N1, with English and Vietnamese meanings, sense-aligned examples and Anki exports. This is an unofficial study resource, not an official JLPT syllabus.
 
-**Status** — Phase 1–2 source audit, staging and independent review remediation. Active build priority is N3 → N4 → N5 → N2. N1 is deferred to a later release.
+**Status** — Phase 3 N3 staging and a 50-note Ocean & Ember prototype are available for review. The active build order is N3 → N4 → N5 → N2. N1 is deferred and used for comparison only.
 
 ## Workflow
 Read AGENTS.md, TASKS.md, DATA_SOURCES.md, DATA_SCHEMA.md and DATA_QUALITY.md before changing data. Place the two ZIPs named in `sources/manifest.json` under `data/raw/`. Verify the ZIPs, acquire the pinned Bebop snapshots, and build local staging with Python 3.11 or newer.
@@ -20,7 +20,7 @@ The build uses local files and the pinned hashes in the manifest. Use `--shareab
 
 ## Outputs
 
-Phase 2 produces staging JSON and CSV/JSON reports for coverage, additions, duplicate candidates, level conflicts, missing fields, row reconciliation and exam evidence. Later phases cover canonical senses, bilingual enrichment, SQLite and Anki exports with native Japanese TTS.
+Phase 2 produces per-level staging JSON and coverage reports. Phase 3 adds canonical N3 entries and senses, an identity registry, six review reports and a 50-note TSV with native Japanese Anki TTS templates. The versioned ZIP contains licensed outputs, manifests and import instructions. The repository tracks the build, the pins and aggregate reports. [Reproduce Phase 3](N3_REPRODUCING.md) · [Normalization report](reports/coverage/phase-3-n3-normalization.md) · [Anki import guide](prototypes/n3/IMPORT.md)
 
 ## Licensing
 See NOTICE.md. Upstream data terms apply. Code licensing is pending owner approval. No textbook scans or unapproved datasets are redistributed.

@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "handoff_version": "0.1.0",
+  "scope": "N3",
+  "input_sha256": "7828021d89cb9106d55a743f2cec945b77002ae6398e1cb4a83fc2d8e6a89ad1",
+  "input_counts": {
+    "input_rows_reconciled": 29843,
+    "n3_licensed_rows": 4326,
+    "n3_licensed_pairs": 3143,
+    "n3_comparable_pairs": 3586,
+    "n3_unstaged_pairs": 443,
+    "n3_with_jmdict_pointers": 433,
+    "n3_unresolved_source_rows": 4,
+    "rights_verified_examples": 4863,
+    "pairs_without_rights_verified_example": 737
+  },
+  "comparison_snapshot": {
+    "source": "open-anki-jlpt",
+    "sha256": "7ea55d1a3ef603035a81721a1e5b0e08e3c4e77bd3cfd080a3216b0417a9655a",
+    "counts": {
+      "n5": 718,
+      "n4": 668,
+      "n3": 2140,
+      "n2": 1906,
+      "n1": 2699
+    },
+    "total": 8131
+  },
+  "dictionary_snapshot": {
+    "url": "https://www.edrdg.org/pub/Nihongo/JMdict_e.gz",
+    "bytes": 10640002,
+    "sha256": "ac05e84acc04950a0ec45a737f7a0bc0312b35f3fb565beaa9279f0b62cf4c3a",
+    "last_modified": "Wed, 09 Dec 2026 03:30:25 GMT",
+    "version": "2026-12-09",
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://www.edrdg.org/edrdg/licence.html",
+    "attribution": "James William BREEN and the Electronic Dictionary Research and Development Group"
+  },
+  "dictionary_entries_scanned": 219482,
+  "frequency_snapshot": {
+    "source": "wordfreq",
+    "source_version": "3.1.1",
+    "sha256": "e6ab743b939c1802fc03791f1d58dee2861e822ceecdcdee3f0e05b863ef26d8",
+    "scope": "large_ja surface tokens, competition rank across the Japanese list",
+    "unit": "Zipf",
+    "ranking_method": "wordfreq-exact-ja-surface-competition-rank",
+    "ranking_version": "1.0.0",
+    "core_min_zipf": 4.0,
+    "status": "verified",
+    "bytes": 1217884,
+    "corpus_surfaces": 214960
+  },
+  "official_exam_attestation": null,
+  "official_sample_attestation": null,
+  "canonical_entries": 3982,
+  "canonical_senses": 4679,
+  "licensed_n3_entries": 3580,
+  "licensed_n3_senses": 3619,
+  "recovery_only_senses_pending_level": 1060,
+  "source_rows_by_disposition": {
+    "dictionary_sense_attached": 3199,
+    "source_sense_pending": 1127
+  },
+  "example_screen_by_disposition": {
+    "alignment_candidate": 2113,
+    "held": 2750
+  },
+  "recovery_pairs_by_disposition": {
+    "held": 3,
+    "licensed_elsewhere": 7,
+    "recovered_lexical_evidence": 433
+  },
+  "annotation_rows_by_disposition": {
+    "already_represented": 3,
+    "recovered_lexical_evidence": 1
+  },
+  "duplicate_pairs_by_disposition": {
+    "combined_corroborated_sense": 675,
+    "preserved_distinct_senses": 32,
+    "review_unresolved_source_sense": 476
+  },
+  "level_conflict_senses": 1502,
+  "licensed_senses_with_frequency": 2304,
+  "licensed_senses_by_priority": {
+    "P3": 1390,
+    "P4": 914,
+    "unknown": 1315
+  },
+  "release_ready": false,
+  "prototype_notes": 50,
+  "prototype_by_priority": {
+    "P3": 19,
+    "P4": 20,
+    "unknown": 11
+  }
+}
