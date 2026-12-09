@@ -9,11 +9,15 @@ from tempfile import TemporaryDirectory
 from scripts.build_coverage import write_json, write_report
 from scripts.collect_bebop import ROOT
 from scripts.n3_canonical import build_canonical
+from scripts.n3_collisions import inventory_collisions, prototype_fronts
 from scripts.n3_dictionary import audit_dictionary
 from scripts.n3_frequency import frequencies
+from scripts.n3_identity import Registry
 from scripts.n3_inputs import pair_key, read_comparison_rows, read_handoff, verify_jmdict
 from scripts.n3_prototype import export_tsv, make_prototype
 from scripts.n3_recovery import recover_pairs, recovery_targets
+from scripts.n3_transitions import identity_report, read_baseline
+from scripts.vocabulary_rows import fold_reading
 
 
 def load_json(path: Path):
@@ -29,7 +33,7 @@ def duplicate_report(source_rows: list[dict]) -> list[dict]:
         if len(rows) < 2:
             continue
         senses = sorted({row["sense_id"] for row in rows})
-        if any(row["disposition"] == "source_sense_pending" for row in rows):
+        if any(row["disposition"] != "dictionary_sense_attached" for row in rows):
             action = "review_unresolved_source_sense"
         elif len(senses) == 1:
             action = "combined_corroborated_sense"
@@ -81,11 +85,22 @@ def project(inputs: dict, comparison_dir: Path | None, dictionary_path: Path | N
                         "duplicate-adjudication": duplicates, "level-conflicts": conflicts}}
 
 
-def write_build(output: Path, result: dict, seed: Path) -> None:
+def write_build(output: Path, result: dict, seed: Path, review: Path, baseline: dict | None) -> None:
     canonical, reports, prototype = (output / name for name in ("canonical", "reports", "prototype"))
     for directory in (canonical, reports, prototype):
         directory.mkdir()
-    cards = make_prototype(seed, result["entries"], result["source_rows"])
+    cards = make_prototype(seed, review, result["entries"], result["source_rows"])
+    inventory = inventory_collisions(result["entries"])
+    ambiguous_writings = {group["key"] for group in inventory["ambiguous_expressions"]}
+    ambiguous_readings = {group["key"] for group in inventory["ambiguous_readings"]}
+    for card in cards:
+        if (card["Expression"] in ambiguous_writings or fold_reading(card["Reading"]) in ambiguous_readings) and not card["ContextCue"]:
+            raise ValueError(f"A prototype note with multiple licensed sense candidates needs a cue: {card['Expression']}")
+    fronts = prototype_fronts(cards)
+    write_json(reports / "front-collisions.json", {"inventory": inventory, "prototype": fronts})
+    if baseline:
+        write_json(reports / "identity-transitions.json", identity_report(baseline, result["registry"], cards))
+        (canonical / "identity-registry-v0.1.0.json").write_bytes(baseline["registry_bytes"])
     write_json(canonical / "n3.json", result["entries"])
     write_json(canonical / "identity-registry.json", result["registry"])
     for name, rows in result["reports"].items():
@@ -95,7 +110,16 @@ def write_build(output: Path, result: dict, seed: Path) -> None:
         write_report(reports, name, uniform, tuple(fields))
     write_json(prototype / "n3-prototype.json", cards)
     export_tsv(prototype / "Ocean_Ember_N3_Prototype.tsv", cards)
+    gloss_parts = Counter()
+    for row in result["source_rows"]:
+        gloss_parts.update(row["gloss_parts"])
     write_json(output / "summary.json", {**result["summary"], "prototype_notes": len(cards),
+                                         "original_gloss_part_counts": dict(sorted(gloss_parts.items())),
+                                         "inventory_collision_counts": {key: len(groups) for key, groups in inventory.items()},
+                                         "prototype_front_collision_counts": {key: len(groups) for key, groups in
+                                                                              fronts["surface_groups_requiring_cues"].items()},
+                                         "prototype_redundant_kana_suppressed": len(fronts["redundant_kana_suppressed"]),
+                                         "previous_handoff": baseline["pin"] if baseline else None,
                                          "prototype_by_priority": dict(sorted(Counter(card["priority"] or "unknown" for card in cards).items()))})
 
 
@@ -107,18 +131,29 @@ def main() -> None:
     parser.add_argument("--jmdict", type=Path, default=ROOT / "data/raw/support/JMdict_e.gz")
     parser.add_argument("--wordfreq", type=Path, default=ROOT / "data/raw/support/large_ja.msgpack.gz")
     parser.add_argument("--previous-identity", type=Path)
+    parser.add_argument("--previous-handoff", type=Path)
+    parser.add_argument("--migration-plan", type=Path)
     args = parser.parse_args()
     if args.out_dir.exists():
         parser.exit(1, f"Choose an unused output directory: {args.out_dir}\n")
     config = load_json(ROOT / "sources/phase3-n3.json")
     inputs = read_handoff(args.input, config["remediation_zip"])
+    baseline = read_baseline(args.previous_handoff, config["previous_handoff"]) if args.previous_handoff else None
+    previous = load_json(args.previous_identity) if args.previous_identity else baseline["registry"] if baseline else None
+    if args.migration_plan:
+        if previous is None:
+            parser.error("an identity migration requires a previous registry")
+        registry = Registry(previous)
+        for decision in load_json(args.migration_plan):
+            registry.migrate(decision)
+        previous = registry.data
     result = project(inputs, args.comparison_dir, args.jmdict, args.wordfreq, config,
-                     load_json(ROOT / "sources/n3-corrections.json"),
-                     load_json(args.previous_identity) if args.previous_identity else None)
+                     load_json(ROOT / "sources/n3-corrections.json"), previous)
     args.out_dir.parent.mkdir(parents=True, exist_ok=True)
     with TemporaryDirectory(dir=args.out_dir.parent) as directory:
         output = Path(directory)
-        write_build(output, result, ROOT / "prototypes/n3/ai-reviewed-seed.tsv")
+        write_build(output, result, ROOT / "prototypes/n3/ai-reviewed-seed.tsv",
+                    ROOT / "prototypes/n3/sense-review.tsv", baseline)
         output.rename(args.out_dir)
     print(json.dumps(load_json(args.out_dir / "summary.json"), ensure_ascii=False, indent=2))
 

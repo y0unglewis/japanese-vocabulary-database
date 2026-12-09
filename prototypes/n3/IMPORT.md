@@ -1,20 +1,23 @@
-# Import Ocean & Ember N3 into Anki
+# Ocean & Ember N3 v0.1.1 · Anki import
 
-The v0.1.0 handoff contains `prototype/Ocean_Ember_N3_Prototype.tsv` and the templates in `templates/anki/ocean-and-ember/`. The 50 notes contain AI-reviewed meanings and original examples with Japanese, English and Vietnamese fields.
+The prototype contains 50 AI-reviewed notes with JP, EN and VI examples. Fresh imports start with 50 Kanji Recognition cards. Kana Recognition and Listening Recognition are opt-in.
 
-1. In Anki Desktop, use a new profile for the prototype. Open **Tools → Manage Note Types** and add a type based on **Basic**. Name it `Ocean & Ember N3 Prototype`.
-2. In **Fields**, rename and add fields in this order. Keep `Expression` first.
+## Fresh profile
 
-   `Expression`, `Reading`, `English`, `Vietnamese`, `POS`, `VerbGroup`, `Transitivity`, `ExampleJA`, `ExampleEN`, `ExampleVI`, `Usage`, `Source`, `KanaOptIn`
+1. In Anki Desktop, create a disposable profile with **File → Switch Profile → Add**. Import `Ocean_Ember_N3_v0.1.1.apkg` with **File → Import**. The package includes the deck, note type, templates, stable note GUIDs and 50 default cards.
+2. Open **Browse** and check the deck `JLPT N3 Ocean & Ember Prototype`. Use the native Japanese voice installed in the operating system to test playback.
+3. For a note whose written expression differs from its reading, set `KanaOptIn` to `yes` to create its Kana card. The three notes わざわざ, あいにく and ついでに already display their readings on the default front. For a Listening card, set `ListeningOptIn` to `yes`. The Listening front plays the isolated reading with native `ja_JP` TTS. An optional Vietnamese context cue distinguishes homophones and the written form and reading are displayed on the back.
 
-3. In **Cards**, rename the first type **Kanji Recognition**. Paste `kanji-front.html` into Front Template, `back.html` into Back Template and `style.css` into Styling. Add **Kana Recognition** as the second card type and paste `kana-front.html` into its front. Use the same back and styling.
-4. Create or select the deck `JLPT N3 Ocean & Ember Prototype`. Open **File → Import** and select the TSV. Keep tab separation and HTML enabled. Confirm the named note type and deck. The file headers map the first column as the Anki GUID and the last column as Tags. Map the content fields by name. Leave `KanaOptIn` unmapped.
-5. On a fresh import, expect **50 notes and 50 Kanji Recognition cards**. For automatic corpus order, set new card insertion to sequential and gathering to ascending position. Keep display order by order gathered. Use the Browser to edit a note and set `KanaOptIn` to `yes` to add its second recognition card.
+## Update a v0.1.0 prototype using the TSV
 
-## Update and playback
+Work on a backup copy of the profile first. Use the existing `Ocean & Ember N3 Prototype` note type and deck. The existing Kanji and Kana card types must retain positions 1 and 2.
 
-Back up your collection before the first update on a study profile. Import a future TSV with the same note type and **Update** for existing notes. Keep the GUID mapping and leave `KanaOptIn` unmapped. Edits to the gloss, example or priority can reuse the same identity. Existing review scheduling and the local Kana choice are retained. Anki's documentation describes GUID-based updates. [Text import manual](https://docs.ankiweb.net/manual/importing/text-files)
+1. In **Tools → Manage Note Types → Fields**, add `ContextCue` and `KanaEligible` before `KanaOptIn`. Append `LegacyKanaKeep` and `ListeningOptIn` after `KanaOptIn`. Use this field order.
 
-The back of each card has native `ja_JP` TTS for the isolated reading and example sentence. Install or enable a Japanese voice in the operating system if Anki has no Japanese voice available. Playback comes from the local voice. The prototype ships no recordings. [Anki TTS manual](https://docs.ankiweb.net/manual/templates/fields)
+   `Expression`, `Reading`, `English`, `Vietnamese`, `POS`, `VerbGroup`, `Transitivity`, `ExampleJA`, `ExampleEN`, `ExampleVI`, `Usage`, `Source`, `ContextCue`, `KanaEligible`, `KanaOptIn`, `LegacyKanaKeep`, `ListeningOptIn`.
 
-The Anki 25.09.2 backend test confirmed the import, GUID-keyed field update, unchanged due dates and FSRS state, and Kana preference preservation. Desktop appearance and TTS playback still require hands-on verification.
+2. In the Browser's **Cards** view, check whether any of わざわざ, あいにく or ついでに already has a **Kana Recognition** card. For those existing cards only, set the note's `LegacyKanaKeep` to `yes` before replacing templates. This preserves the existing card and its schedule. Leave the note's own `KanaOptIn` preference as it was.
+3. Import `prototype/Ocean_Ember_N3_Prototype.tsv` from the ZIP or the separately delivered TSV. Choose **Update** for existing notes, the original note type and the original deck. Keep tab separation and HTML enabled. Confirm the first column maps to the Anki GUID and the last to Tags. Check `ContextCue` and `KanaEligible` map to their namesake fields. Leave `KanaOptIn`, `LegacyKanaKeep` and `ListeningOptIn` unmapped.
+4. In **Cards**, paste the new `kanji-front.html` and `kana-front.html` into the two existing Front Templates. Add **Listening Recognition** as card type 3 and use `listening-front.html` for its front. All three use `back.html` and `style.css` from `templates/anki/ocean-and-ember/`. Verify card identities, review dates and playback in the backup profile.
+
+The TSV is the update mechanism. The APKG is a fresh-profile export. Anki 25.9.2 backend tests cover fresh imports, GUID-keyed updates, review logs and FSRS preservation, eligible and legacy Kana cards, and audio-tag generation. Desktop rendering and actual Japanese TTS playback still require hands-on verification. [Anki text import](https://docs.ankiweb.net/manual/importing/text-files) · [Native TTS](https://docs.ankiweb.net/manual/templates/fields)

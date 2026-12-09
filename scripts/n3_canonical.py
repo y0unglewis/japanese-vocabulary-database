@@ -7,7 +7,7 @@ from scripts.n3_frequency import apply_frequency
 from scripts.n3_identity import Registry
 from scripts.n3_inputs import pair_identifier, pair_key
 from scripts.n3_recovery import source_refs
-from scripts.n3_semantics import gloss_phrases, screen_example, select_sense
+from scripts.n3_semantics import adjudicate_glosses, screen_example, select_sense
 
 
 def compact_form(pair: tuple[str, str], display: str | None = None, *, evidence: str = "licensed_source") -> dict:
@@ -79,19 +79,13 @@ def collect_historical(handoff: dict, primary_keys: set) -> dict:
     return result
 
 
-def licensed_groups(rows: list[dict], dictionary: dict, corrections: dict, version: str) -> dict:
-    groups, fallback = defaultdict(list), defaultdict(list)
+def licensed_groups(rows: list[dict], dictionary: dict, corrections: dict, version: str, registry: Registry) -> dict:
+    groups = defaultdict(list)
     for row in sorted(rows, key=lambda item: item["source_record_id"]):
-        override = corrections.get(row["row_id"])
-        match, reason = select_sense(row, dictionary.get(pair_key(row), []), override)
-        if match:
-            groups[dictionary_anchor(match, version)].append((row, match, reason, override))
-        else:
-            signature = (pair_key(row), tuple(sorted(gloss_phrases(row["en_glosses"]))), tuple(sorted(row["pos"] or [])))
-            fallback[signature].append((row, None, reason, None))
-    for members in fallback.values():
-        anchor = "source:" + members[0][0]["source_record_id"]
-        groups[(anchor, anchor + ":source-sense")].extend(members)
+        correction = corrections.get(row["row_id"])
+        match, reason = select_sense(row, dictionary.get(pair_key(row), []), correction)
+        anchors = dictionary_anchor(match, version) if match else registry.source_anchors(row["source_record_id"])
+        groups[registry.canonical_anchors(*anchors)].append((row, match, reason, correction))
     return groups
 
 
@@ -109,10 +103,19 @@ def make_licensed_senses(groups: dict, registry: Registry, dictionary: dict, lev
                                 "source_record_id": row["source_record_id"]} for row in rows]
         sense["level_evidence"] = n3_level_evidence({pair_key(row) for row in rows}, level_rows, historical)
         for row, matched, reason, correction in members:
+            alternatives = dictionary.get(pair_key(row), [])
+            gloss_claims, candidate_senses = adjudicate_glosses(row, alternatives, matched, correction)
+            counts = Counter(part["status"] for gloss in gloss_claims for part in gloss["parts"])
+            disposition = "source_sense_pending"
+            if matched:
+                disposition = ("dictionary_sense_provisional" if counts["conflicting"] or counts["unassigned"]
+                               else "dictionary_sense_attached")
             claim = {"row_id": row["row_id"], "pair": list(pair_key(row)), "original_expression": row["expression"],
                      "original_reading": row["reading"], "source_glosses": row["en_glosses"], "source_pos": row["pos"],
                      "source_dictionary_claim": row["jmdict"], "alternate_spellings": row["other_forms"],
-                     "alternate_readings": row["other_readings"], "classification": row["classification"], "reason": reason}
+                     "alternate_readings": row["other_readings"], "classification": row["classification"], "reason": reason,
+                     "gloss_claims": gloss_claims, "candidate_dictionary_senses": candidate_senses,
+                     "disposition": disposition}
             if matched:
                 claim["matched_form_basis"] = matched["form_basis"]
             if correction:
@@ -120,11 +123,12 @@ def make_licensed_senses(groups: dict, registry: Registry, dictionary: dict, lev
                 claim["held_source_glosses"] = correction.get("held_glosses", [])
             sense["source_claims"].append(claim)
             row_report.append({"row_id": row["row_id"], "entry_id": sense["entry_id"], "sense_id": sense["sense_id"],
-                               "disposition": "dictionary_sense_attached" if matched else "source_sense_pending",
+                               "disposition": disposition, "gloss_parts": {status: counts[status] for status in
+                                                                          ("matched", "conflicting", "unassigned")},
                                "reason": reason, "comparison_pair_id": pair_identifier(pair_key(row)),
                                "source_claims_combined": len(members)})
             for example in row["examples"] or []:
-                status, explanation = screen_example(example, row, sense, dictionary.get(pair_key(row), []))
+                status, explanation = screen_example(example, row, sense, alternatives)
                 example_report.append({"row_id": row["row_id"], "source_example_position": example["source_position"],
                                        "sense_id": sense["sense_id"], "status": status, "reason": explanation,
                                        "ja_id": example["source"]["japanese"]["id"], "en_id": example["source"]["english"]["id"]})
@@ -146,9 +150,9 @@ def add_recovered_senses(senses: dict, recovered: list[dict], registry: Registry
                     anchors = dictionary_anchor(match, version)
                     english, parts = list(match["glosses"]), list(match["pos"])
                 else:
-                    anchor = "other-level:" + fallback["source_record_id"]
-                    anchors = anchor, anchor + ":source-sense"
+                    anchors = registry.source_anchors(fallback["source_record_id"], recovery=True)
                     english, parts = fallback["en_glosses"], fallback["pos"] or []
+                anchors = registry.canonical_anchors(*anchors)
                 if anchors[1] not in senses:
                     senses[anchors[1]] = new_sense(registry, anchors, [], [], match, english, parts, "needs_n3_evidence")
                 sense = senses[anchors[1]]
@@ -198,7 +202,7 @@ def build_canonical(handoff: dict, dictionary: dict, recovered: list[dict], corr
         for row in staged_rows:
             all_levels[pair_key(row)].append(row)
     primary_pairs = {pair_key(row) for row in rows}
-    groups = licensed_groups(rows, dictionary, corrections, version)
+    groups = licensed_groups(rows, dictionary, corrections, version, registry)
     senses, row_report, example_report = make_licensed_senses(
         groups, registry, dictionary, all_levels, collect_historical(handoff, primary_pairs)
     )

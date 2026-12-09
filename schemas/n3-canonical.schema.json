@@ -12,6 +12,38 @@
   "$defs": {
     "nonempty": {"type": "string", "minLength": 1},
     "status": {"enum": ["licensed_source", "needs_n3_evidence"]},
+    "claim": {
+      "type": "object",
+      "required": ["row_id", "source_glosses", "gloss_claims", "candidate_dictionary_senses", "disposition"],
+      "properties": {
+        "row_id": {"$ref": "#/$defs/nonempty"},
+        "disposition": {"enum": ["dictionary_sense_attached", "dictionary_sense_provisional", "source_sense_pending"]},
+        "candidate_dictionary_senses": {"type": "array", "items": {"$ref": "#/$defs/dictionary_pointer"}},
+        "source_glosses": {"type": "array", "items": {"$ref": "#/$defs/nonempty"}},
+        "gloss_claims": {"type": "array", "items": {"$ref": "#/$defs/gloss_claim"}}
+      }
+    },
+    "dictionary_pointer": {
+      "type": "array", "minItems": 2, "maxItems": 2, "items": {"type": "integer", "minimum": 1}
+    },
+    "gloss_claim": {
+      "type": "object",
+      "required": ["position", "original", "parts"],
+      "properties": {
+        "position": {"type": "integer", "minimum": 1},
+        "original": {"$ref": "#/$defs/nonempty"},
+        "parts": {"type": "array", "minItems": 1, "items": {
+          "type": "object", "required": ["text", "status", "basis", "dictionary_senses"],
+          "properties": {
+            "text": {"$ref": "#/$defs/nonempty"},
+            "status": {"enum": ["matched", "conflicting", "unassigned"]},
+            "basis": {"enum": ["exact_qualified_gloss", "ai_reviewed_rejection", "compatible_alternative_sense",
+                              "no_unique_supported_assignment"]},
+            "dictionary_senses": {"type": "array", "items": {"$ref": "#/$defs/dictionary_pointer"}}
+          }
+        }}
+      }
+    },
     "form": {
       "type": "object",
       "required": ["expression", "reading", "reading_key", "affix_role", "n3_evidence_status"],
@@ -46,7 +78,7 @@
           "properties": {"entry_id": {"type": "integer", "minimum": 1}, "ordinal": {"type": "integer", "minimum": 1}}
         },
         "source_refs": {"type": "array", "items": {"type": "object"}},
-        "source_claims": {"type": "array", "items": {"type": "object"}},
+        "source_claims": {"type": "array", "items": {"$ref": "#/$defs/claim"}},
         "level_evidence": {"type": "array", "items": {"type": "object"}},
         "example_candidates": {
           "type": "array", "items": {

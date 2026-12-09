@@ -93,7 +93,7 @@
     "expected_glosses": [
       "to misunderstand"
     ],
-    "reason": "Mistaken interpretation with the to-clause construction.",
+    "reason": "Mistaken interpretation. The prototype illustrates the direct-object construction.",
     "sense": [
       1271310,
       1
@@ -183,6 +183,9 @@
     "sense": [
       1295040,
       1
+    ],
+    "held_glosses": [
+      "to be finished"
     ]
   }
 }

@@ -20,6 +20,7 @@
 }
 
 .headword { color: #fff6ed; font-size: clamp(2rem, 7vw, 3.6rem); font-weight: 700; }
+.context { margin: .85rem 0 0; color: #bbcfda; font-size: .95rem; }
 .reading { color: #ffb788; font-size: 1.25rem; }
 .meanings { margin: 1.05rem 0 .35rem; font-size: 1.15rem; }
 .english, .grammar, .source { color: #bbcfda; }

@@ -1,6 +1,12 @@
 {
   "schema_version": 1,
-  "handoff_version": "0.1.0",
+  "handoff_version": "0.1.1",
+  "previous_handoff": {
+    "version": "0.1.0",
+    "checkpoint": "b09c2ad822f202d4042fa4b85eee874c16a80e4d",
+    "sha256": "6d823ded76958bbe5b695ecfd1462b5598012859eef4b0552b7a55ee74801216",
+    "registry_sha256": "d060f459bcc235d071af4ef401144049e5367dc16c6c54bf25bd04b8e9ce45c8"
+  },
   "remediation_zip": {
     "checkpoint": "9d0dd17357190a39557655690445961290d5044f",
     "merged_develop": "4ab7319bea4e7bc29d857513081f62699586eba7",

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "handoff_version": "0.1.0",
+  "handoff_version": "0.1.1",
   "scope": "N3",
   "input_sha256": "7828021d89cb9106d55a743f2cec945b77002ae6398e1cb4a83fc2d8e6a89ad1",
   "input_counts": {
@@ -58,7 +58,8 @@
   "licensed_n3_senses": 3619,
   "recovery_only_senses_pending_level": 1060,
   "source_rows_by_disposition": {
-    "dictionary_sense_attached": 3199,
+    "dictionary_sense_attached": 2439,
+    "dictionary_sense_provisional": 760,
     "source_sense_pending": 1127
   },
   "example_screen_by_disposition": {
@@ -75,9 +76,9 @@
     "recovered_lexical_evidence": 1
   },
   "duplicate_pairs_by_disposition": {
-    "combined_corroborated_sense": 675,
-    "preserved_distinct_senses": 32,
-    "review_unresolved_source_sense": 476
+    "combined_corroborated_sense": 421,
+    "preserved_distinct_senses": 14,
+    "review_unresolved_source_sense": 748
   },
   "level_conflict_senses": 1502,
   "licensed_senses_with_frequency": 2304,
@@ -88,6 +89,31 @@
   },
   "release_ready": false,
   "prototype_notes": 50,
+  "original_gloss_part_counts": {
+    "conflicting": 8,
+    "matched": 4878,
+    "unassigned": 3219
+  },
+  "inventory_collision_counts": {
+    "ambiguous_expressions": 517,
+    "ambiguous_readings": 580,
+    "ambiguous_expression_reading_pairs": 508,
+    "identical_faces": 412,
+    "cross_mode_faces": 107
+  },
+  "prototype_front_collision_counts": {
+    "kanji": 0,
+    "kana": 1,
+    "listening": 1,
+    "mixed_visual": 0
+  },
+  "prototype_redundant_kana_suppressed": 3,
+  "previous_handoff": {
+    "version": "0.1.0",
+    "checkpoint": "b09c2ad822f202d4042fa4b85eee874c16a80e4d",
+    "sha256": "6d823ded76958bbe5b695ecfd1462b5598012859eef4b0552b7a55ee74801216",
+    "registry_sha256": "d060f459bcc235d071af4ef401144049e5367dc16c6c54bf25bd04b8e9ce45c8"
+  },
   "prototype_by_priority": {
     "P3": 19,
     "P4": 20,

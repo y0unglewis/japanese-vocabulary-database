@@ -9,6 +9,27 @@ GODAN_FORMS = {"う": "わいっ", "く": "かきい", "ぐ": "がぎい", "す"
                "ぬ": "なにん", "ぶ": "ばびん", "む": "まみん", "る": "らりっ"}
 
 
+def gloss_parts(value: str) -> list[str]:
+    parts, start, depth = [], 0, 0
+    for end, char in enumerate(value):
+        if char in "(（":
+            depth += 1
+        elif char in ")）":
+            depth = max(0, depth - 1)
+        elif char in ",;|，；" and depth == 0:
+            if fragment := value[start:end].strip():
+                parts.append(fragment)
+            start = end + 1
+    if fragment := value[start:].strip():
+        parts.append(fragment)
+    return parts or [value]
+
+
+def strict_gloss(value: str) -> str:
+    value = unicodedata.normalize("NFKC", value).casefold().replace("’", "'")
+    return " ".join(value.strip(" .").split()).removeprefix("to ")
+
+
 def gloss_phrases(values) -> frozenset[str]:
     phrases = set()
     for value in values or ():
@@ -41,6 +62,41 @@ def select_sense(row: dict, matches: list[dict], override: dict | None = None) -
             return None, "dictionary_sense_index_disagrees"
         return match, "dictionary_restrictions_and_gloss_agreement"
     return None, "ambiguous_dictionary_senses" if confirmed else "no_clear_dictionary_gloss_match"
+
+
+def adjudicate_glosses(row: dict, matches: list[dict], selected: dict | None, override: dict | None) -> tuple[list, list]:
+    """Keep original fields, with stricter evidence for each constituent claim."""
+    by_phrase = {}
+    links = []
+    selected_key = (selected["entry_id"], selected["ordinal"]) if selected else None
+    loose_source = gloss_phrases(row["en_glosses"])
+    for match in matches:
+        key = match["entry_id"], match["ordinal"]
+        if key == selected_key or loose_source.intersection(gloss_phrases(match["glosses"])):
+            links.append(list(key))
+        for gloss in match["glosses"]:
+            for part in gloss_parts(gloss):
+                if label := strict_gloss(part):
+                    by_phrase.setdefault(label, set()).add(key)
+    held = {strict_gloss(gloss) for gloss in (override or {}).get("held_glosses", [])}
+    claims = []
+    for position, original in enumerate(row["en_glosses"], 1):
+        parts = []
+        for fragment in gloss_parts(original):
+            label = strict_gloss(fragment)
+            sources = by_phrase.get(label, set())
+            if label in held:
+                status, basis = "conflicting", "ai_reviewed_rejection"
+            elif selected_key in sources:
+                status, basis = "matched", "exact_qualified_gloss"
+            elif selected_key and sources:
+                status, basis = "conflicting", "compatible_alternative_sense"
+            else:
+                status, basis = "unassigned", "no_unique_supported_assignment"
+            parts.append({"text": fragment, "status": status, "basis": basis,
+                          "dictionary_senses": [list(key) for key in sorted(sources)]})
+        claims.append({"position": position, "original": original, "parts": parts})
+    return claims, sorted(links)
 
 
 def content_words(value: str) -> set[str]:

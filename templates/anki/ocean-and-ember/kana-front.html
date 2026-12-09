@@ -1,5 +1,16 @@
 {{#KanaOptIn}}
+{{#KanaEligible}}
 <main class="card-body">
   <div class="headword" lang="ja">{{Reading}}</div>
+  {{#ContextCue}}<div class="context" lang="vi">{{ContextCue}}</div>{{/ContextCue}}
 </main>
+{{/KanaEligible}}
 {{/KanaOptIn}}
+{{^KanaEligible}}
+{{#LegacyKanaKeep}}
+<main class="card-body">
+  <div class="headword" lang="ja">{{Reading}}</div>
+  <div class="context" lang="vi">Thẻ Kana đã tạo ở bản trước.</div>
+</main>
+{{/LegacyKanaKeep}}
+{{/KanaEligible}}

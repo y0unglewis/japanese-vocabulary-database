@@ -1,5 +1,7 @@
 # Changelog
 ## Unreleased
+- Remediated JVD-007–009 in the Phase 3 N3 v0.1.1 handoff. Added per-gloss source adjudication, reviewed merges and splits, baseline identity reports and export collision validation.
+- Updated the 50-note prototype with AI-reviewed sense-specific examples, Vietnamese grammar labels, distinct おろす cues, optional Listening and an APKG for fresh profiles. The TSV update path preserves registered GUIDs, review history and existing Kana preferences.
 - Phase 0 governance, source manifest, proposed lexical schema, reproducible archive audit scaffold and initial tests.
 - Phase 1 preliminary source research and explicit admission gates; no additional data ingested.
 - No validated or released vocabulary decks yet.

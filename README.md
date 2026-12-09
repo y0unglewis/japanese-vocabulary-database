@@ -20,7 +20,7 @@ The build uses local files and the pinned hashes in the manifest. Use `--shareab
 
 ## Outputs
 
-Phase 2 produces per-level staging JSON and coverage reports. Phase 3 adds canonical N3 entries and senses, an identity registry, six review reports and a 50-note TSV with native Japanese Anki TTS templates. The versioned ZIP contains licensed outputs, manifests and import instructions. The repository tracks the build, the pins and aggregate reports. [Reproduce Phase 3](N3_REPRODUCING.md) · [Normalization report](reports/coverage/phase-3-n3-normalization.md) · [Anki import guide](prototypes/n3/IMPORT.md)
+Phase 2 produces per-level staging JSON and coverage reports. The Phase 3 v0.1.1 handoff adds canonical N3 entries and senses, two registry copies, review reports and the 50-note TSV with native Japanese Anki TTS templates. A separate APKG supports fresh-profile import. [Reproduce Phase 3](N3_REPRODUCING.md) · [Independent review report](reports/coverage/phase-3-n3-remediation.md) · [Anki import guide](prototypes/n3/IMPORT.md)
 
 ## Licensing
 See NOTICE.md. Upstream data terms apply. Code licensing is pending owner approval. No textbook scans or unapproved datasets are redistributed.
