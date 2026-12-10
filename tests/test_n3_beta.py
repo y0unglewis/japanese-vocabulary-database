@@ -1,13 +1,16 @@
 import copy
+import json
 from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
 
 from scripts.build_n3_beta import export_update_tsv, verify_export, verify_resume
 from scripts.n3_beta_enrichment import compile_new_card
-from scripts.n3_beta_inputs import verify_recovery
+from scripts.n3_beta_inputs import read_predecessor, verify_recovery
 from scripts.n3_beta_reports import compare_level_fronts, decision_for
+from scripts.n3_beta_tags import TagSpec, additions
 from scripts.n3_prototype import review_digest
+from scripts.package_audit import write_verified_zip
 
 
 def fixture():
@@ -63,6 +66,17 @@ class Phase4BetaTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "POS"):
             compile_new_card(changed_pos, review_for(changed_pos), sense, staging, "batch-01")
 
+    def test_review_can_admit_i_adjective_inflection_without_a_context_cue(self):
+        sense, draft, staging = fixture()
+        sense["dictionary"]["pos"] = ["adjective (keiyoushi)"]
+        sense["source_claims"][0].update(original_expression="辛い", original_reading="からい")
+        draft.update(Expression="辛い", Reading="からい", POS="i-adjective", English="spicy", Vietnamese="cay",
+                     ExampleJA="そのカレーは辛かった。", ExampleEN="That curry was spicy.",
+                     ExampleVI="Món cà ri đó cay.", ContextCue="")
+        note = compile_new_card(draft, review_for(draft), sense, staging, "batch-03")
+        self.assertEqual(note["ContextCue"], "")
+        self.assertEqual(note["VerbGroup"], "")
+
     def test_recovery_elsewhere_reconciles_source_level_and_pair(self):
         reference = {"row_id": "N2:1", "level": "N2", "source_id": "openjlpt"}
         recovery = [{"pair_id": "pair", "disposition": "licensed_elsewhere",
@@ -93,6 +107,40 @@ class Phase4BetaTests(unittest.TestCase):
             verify_resume(previous, {**previous, "batches": [{"batch": "a", "sha256": "edit"}]})
         with self.assertRaisesRegex(ValueError, "different canonical"):
             verify_resume(previous, {**previous, "input_sha256": "other"})
+
+    def test_resume_accepts_version_transition_only_from_pinned_beta(self):
+        earlier = {"version": "0.2.0-beta.1", "input_sha256": "pin", "batches": [{"batch": "batch-01"}]}
+        current = {**earlier, "version": "0.2.0-beta.2", "predecessor_beta": {"version": earlier["version"],
+                   "sha256": "beta.1 digest"}, "batches": [*earlier["batches"], {"batch": "batch-02"}]}
+        verify_resume(earlier, current)
+        with self.assertRaisesRegex(ValueError, "version"):
+            verify_resume({**earlier, "version": "0.1.1"}, current)
+        with self.assertRaisesRegex(ValueError, "predecessor"):
+            verify_resume({**current, "predecessor_beta": {"version": earlier["version"], "sha256": "other"}}, current)
+
+    def test_predecessor_checks_zip_pin_and_exact_identity_registry(self):
+        with TemporaryDirectory() as directory:
+            path = Path(directory) / "predecessor.zip"
+            checkpoint = {"version": "0.2.0-beta.1", "input_sha256": "phase3"}
+            archive = write_verified_zip({"reports/checkpoint.json": json.dumps(checkpoint).encode(),
+                                          "summary.json": b'{"beta_notes": 1}',
+                                          "canonical/identity-registry.json": b"registry bytes",
+                                          "anki/Ocean_Ember_N3_Beta.tsv": b"pinned update"}, path)
+            pin = {**archive, "filename": path.name, "version": checkpoint["version"], "commit": "approved"}
+            baseline = {"registry_bytes": b"registry bytes", "bundle": {"sha256": "phase3"}}
+            result = read_predecessor(path, pin, baseline)
+            self.assertEqual((result["notes"], result["update_tsv"]), (1, b"pinned update"))
+            with self.assertRaisesRegex(ValueError, "exact accepted"):
+                read_predecessor(path, {**pin, "sha256": "untrusted"}, baseline)
+            with self.assertRaisesRegex(ValueError, "registry differs"):
+                read_predecessor(path, pin, {**baseline, "registry_bytes": b"untrusted"})
+
+    def test_managed_tags_are_additive_and_priority_conflicts_use_casefold(self):
+        spec = TagSpec("例", "れい", frozenset({"JLPT::N3", "Review::AIReviewed", "Priority::P3"}))
+        tags = ["Personal::Vocabulary", "jlpt::n3"]
+        self.assertEqual(additions(spec, tags), ({"Review::AIReviewed", "Priority::P3"}, False))
+        self.assertEqual(additions(spec, tags + ["priority::p3"]), ({"Review::AIReviewed"}, False))
+        self.assertEqual(additions(spec, tags + ["Priority::Personal"]), ({"Review::AIReviewed"}, True))
 
     def test_export_rejects_prototype_field_changes_and_duplicates(self):
         with TemporaryDirectory() as directory:

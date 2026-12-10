@@ -1,5 +1,7 @@
 # Changelog
 ## Unreleased
+- Continued Phase 4 with cumulative N3 private beta v0.2.0-beta.2. Reviewed 964 queued senses and admitted 958, bringing the beta to 1,215 notes. The append-only checkpoint preserves all 257 Beta.1 note rows.
+- Verified repeatable updates from v0.1.1 and Beta.1, including the original card IDs, due dates, FSRS memory, review logs, personal tags and opt-in fields. Added an optional preview-first command to add managed JLPT, priority and review tags after the TSV import.
 - Added the partial N3 Phase 4 private beta v0.2.0-beta.1 with 207 new bilingual senses, 50 preserved prototype notes and a resumable audit queue.
 - Preserved the owner-approved Ocean & Ember model. The GUID-keyed update TSV leaves local tags and preferences unmapped. The fresh-profile APKG retains project priority tags.
 - Recorded the owner's Phase 3 merge and Desktop prototype experience approval. Desktop TTS playback and human linguistic QA remain on the Phase 6 checklist.

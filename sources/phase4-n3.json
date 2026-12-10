@@ -1,5 +1,15 @@
 {
-  "version": "0.2.0-beta.1",
+  "version": "0.2.0-beta.2",
+  "previous_beta": {
+    "version": "0.2.0-beta.1",
+    "filename": "JLPT_Phase_4_N3_v0.2.0-beta.1.zip",
+    "commit": "c1adea14c3eb1651849b99850376080bb74705b0",
+    "sha256": "076038212191b55bcf83a8d6019c5405c6be5101166597ce071c6338dc11fec5",
+    "apkg": {
+      "bytes": 123819,
+      "sha256": "eebb8ea94c7c9b264e6c554f573981a3f6c052e20460cc579d599bb9a28704c0"
+    }
+  },
   "develop_checkpoint": "4119b2678ce541e9fa117736811c405781f15aa8",
   "phase3_checkpoint": "1db12fd29fbf1f064da09c379a18010932b98d68",
   "phase3_bundle": {

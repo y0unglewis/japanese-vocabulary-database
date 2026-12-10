@@ -3,6 +3,7 @@
 import csv
 from hashlib import sha256
 from pathlib import Path
+import re
 
 from scripts.build_n3 import load_json
 from scripts.n3_prototype import DISPLAY_POS, review_digest
@@ -21,6 +22,7 @@ POS_EVIDENCE = {
     "conjunction": ("conjunction",), "pronoun": ("pronoun",), "interjection": ("interjection",),
     "adnominal": ("pre-noun adjectival",), "expression": ("expressions (phrases",),
     "particle": ("particle",), "counter": ("counter",), "prefix": ("prefix",),
+    "prenominal": ("acting prenominally",), "no-modifier": ("genitive case particle 'no'",),
     "suffix": ("suffix",), "verb": ("ichidan verb", "godan verb", "kuru verb", "suru verb"),
 }
 
@@ -50,21 +52,30 @@ def compile_new_card(draft: dict, review: dict, sense: dict, stage: dict, batch:
     if (draft["Expression"], draft["Reading"]) != expected_form or draft["dictionary"] != expected_dictionary:
         raise ValueError(f"Beta bilingual content points to the wrong form or sense: {identifier}")
     if (review["content_sha256"] != review_digest(draft) or not review["evidence_note"].strip()
-            or any(not draft[field].strip() for field in DRAFT_FIELDS if field != "Usage")):
+            or any(not draft[field].strip() for field in DRAFT_FIELDS if field not in {"Usage", "ContextCue"})):
         raise ValueError(f"Beta content requires a current semantic review: {identifier}")
     if draft["ExampleEN"] == draft["ExampleVI"] or not draft["ExampleJA"].endswith(("。", "？", "！", "」")):
         raise ValueError(f"Incomplete translated example: {identifier}")
 
     parts = [part.strip() for part in draft["POS"].split(",")]
-    dictionary_pos = " ".join(dictionary["pos"]).casefold()
-    if any(part not in DISPLAY_POS or not any(term in dictionary_pos for term in POS_EVIDENCE[part]) for part in parts):
+    dictionary_pos = tuple(value.casefold() for value in dictionary["pos"])
+
+    def has_evidence(part):
+        if part == "particle":
+            return "particle" in dictionary_pos
+        return any(term in value for value in dictionary_pos for term in POS_EVIDENCE[part])
+
+    if any(part not in DISPLAY_POS or not has_evidence(part) for part in parts):
         raise ValueError(f"Reviewed POS lacks support in {expected_dictionary}: {draft['Expression']} {draft['POS']}")
     verb = any(part in {"verb", "suru-verb"} for part in parts)
     group, valency = (sense["verb_group"], sense["transitivity"]) if verb else (None, None)
     if verb and (group is None or valency is None):
         raise ValueError(f"Reviewed verb metadata is incomplete: {identifier}")
     target = draft["Expression"].strip(" ～〜~")
-    if target not in draft["ExampleJA"] and not observed_form(draft["ExampleJA"], target, group):
+    example = draft["ExampleJA"]
+    adjective_inflection = ("i-adjective" in parts and target.endswith("い")
+                            and re.search(re.escape(target[:-1]) + r"(?:かった|くない|くて|ければ|くなる)", example))
+    if target not in example and not adjective_inflection and not observed_form(example, target, group):
         raise ValueError(f"Reviewed example has no headword or supported inflection: {draft['Expression']}")
     provenance = next(ref for ref in sense["source_refs"] if ref["row_id"] == draft["proof_row"])
     if stage[provenance["row_id"]]["level"] != "N3":
@@ -98,7 +109,8 @@ def curate(directory: Path, baseline: dict) -> tuple[dict, dict, list]:
     held, reports = {}, []
     stage = {row["row_id"]: row for row in baseline["phase2"]["staging"]["N3"]}
     reports.append({"batch": "phase3-approved", "processed": len(accepted), "eligible": len(accepted), "held": 0,
-                    "reviewer_type": "phase3_ai_review_adopted_verbatim", "version": config["version"],
+                    "reviewer_type": "phase3_ai_review_adopted_verbatim",
+                    "version": config.get("prototype_introduced_in", config["version"]),
                     "input_sha256": config["input_sha256"]})
     for item in config["batches"]:
         batch = item["id"]
@@ -120,7 +132,7 @@ def curate(directory: Path, baseline: dict) -> tuple[dict, dict, list]:
         held.update({identifier: {"batch": batch, "reason": reason, "reviewer_type": item["reviewer_type"]}
                      for identifier, reason in rejected.items()})
         reports.append({"batch": batch, "processed": len(processed), "eligible": len(drafts), "held": len(rejected),
-                        "reviewer_type": item["reviewer_type"], "version": config["version"],
+                        "reviewer_type": item["reviewer_type"], "version": item.get("introduced_in", config["version"]),
                         "input_sha256": config["input_sha256"], "sha256": {
                             path.name: sha256(path.read_bytes()).hexdigest() for path in (content, review_path, hold_path)}})
     return accepted, held, reports

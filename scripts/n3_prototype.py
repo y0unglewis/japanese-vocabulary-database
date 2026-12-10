@@ -21,7 +21,8 @@ REQUIRED_SEED_FIELDS = {"SourceRow", *LEGACY_FIELDS[:-2], "ContextCue"}
 DISPLAY_POS = {"verb": "động từ", "suru-verb": "động từ với する", "noun": "danh từ", "adverb": "trạng từ",
                "na-adjective": "tính từ đuôi な", "i-adjective": "tính từ đuôi い", "conjunction": "liên từ",
                "pronoun": "đại từ", "interjection": "thán từ", "adnominal": "từ bổ nghĩa danh từ",
-               "expression": "cụm từ", "particle": "trợ từ", "counter": "từ đếm", "prefix": "tiền tố", "suffix": "hậu tố"}
+               "expression": "cụm từ", "particle": "trợ từ", "counter": "từ đếm", "prefix": "tiền tố", "suffix": "hậu tố",
+               "prenominal": "từ bổ nghĩa trước danh từ", "no-modifier": "danh từ bổ nghĩa với の"}
 DISPLAY_GROUP = {"ichidan": "động từ nhóm II", "godan": "động từ nhóm I", "irregular": "động từ nhóm III"}
 DISPLAY_TRANSITIVITY = {"transitive": "tha động từ", "intransitive": "tự động từ",
                         "both": "tha động từ / tự động từ"}

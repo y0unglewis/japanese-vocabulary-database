@@ -15,6 +15,22 @@ from scripts.support_inputs import verify_file
 from scripts.validate_n3 import validate_gloss_claims
 
 
+def read_predecessor(path: Path, pin: dict, baseline: dict) -> dict:
+    archive = verify_bundle(path)
+    if archive["sha256"] != pin["sha256"]:
+        raise ValueError("Expected the exact accepted predecessor beta ZIP")
+    with ZipFile(path) as bundle:
+        checkpoint = json.loads(bundle.read("reports/checkpoint.json"))
+        summary = json.loads(bundle.read("summary.json"))
+        if bundle.read("canonical/identity-registry.json") != baseline["registry_bytes"]:
+            raise ValueError("The predecessor registry differs from the pinned canonical registry")
+        update_tsv = bundle.read("anki/Ocean_Ember_N3_Beta.tsv")
+    if (checkpoint["version"], checkpoint["input_sha256"]) != (pin["version"], baseline["bundle"]["sha256"]):
+        raise ValueError("The predecessor checkpoint belongs to a different beta or Phase 3 input")
+    return {"archive": {**archive, "file": pin["filename"], "version": pin["version"], "commit": pin["commit"]},
+            "checkpoint": checkpoint, "update_tsv": update_tsv, "notes": summary["beta_notes"]}
+
+
 def check_index(rows, key, expected, label):
     index = {key(row): row for row in rows}
     if len(index) != len(rows) or set(index) != set(expected):

@@ -1,0 +1,50 @@
+{
+  "front_groups_rendered": {
+    "kanji": 12,
+    "kana": 36,
+    "listening": 38,
+    "mixed_visual": 0
+  },
+  "redundant_kana_blocked": 116,
+  "reading_and_sentence_tts_tags_checked": 1215,
+  "fresh_apkg_notes": 1215,
+  "fresh_tsv_notes": 1215,
+  "default_cards_per_fresh_import": 1215,
+  "apkg_tsv_semantic_equivalence": true,
+  "tsv_sha256": {
+    "Ocean_Ember_N3_Beta.tsv": "9944dfec776e2c2659e01690fb3f3f350a24af8f24529be5e037106d3a19f78f",
+    "Ocean_Ember_N3_Beta_Fresh.tsv": "80fd6b281da45783a2b8c9ac56da4b847672d1420e0e456b78f5df7b2d270518"
+  },
+  "sqlite_integrity": "passed",
+  "upgrades": {
+    "v0.1.1": {
+      "prior_guids_preserved": 50,
+      "new_default_cards_on_update": 1165,
+      "card_ids_due_and_fsrs_preserved": 57,
+      "review_logs_preserved": 57,
+      "optional_and_legacy_preferences_preserved": 5,
+      "same_tsv_reimport_verified": true,
+      "managed_tags": {
+        "notes_checked": 1215,
+        "notes_tagged": 1165,
+        "priority_conflicts_preserved": 1,
+        "dry_run_and_second_apply_verified": true
+      }
+    },
+    "v0.2.0-beta.1": {
+      "prior_guids_preserved": 257,
+      "new_default_cards_on_update": 958,
+      "card_ids_due_and_fsrs_preserved": 272,
+      "review_logs_preserved": 272,
+      "optional_and_legacy_preferences_preserved": 9,
+      "same_tsv_reimport_verified": true,
+      "managed_tags": {
+        "notes_checked": 1215,
+        "notes_tagged": 958,
+        "priority_conflicts_preserved": 1,
+        "dry_run_and_second_apply_verified": true
+      }
+    }
+  },
+  "desktop_tts_playback": "pending_phase6"
+}
