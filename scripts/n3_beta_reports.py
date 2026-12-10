@@ -73,8 +73,13 @@ def source_dispositions(baseline: dict, by_sense: dict) -> tuple[list, list]:
         enrichment = item["enrichment"]
         for claim in item["source_claims"]:
             audit = original[claim["row_id"]]
-            approved_proof = enrichment.get("proof", {}).get("source_row_id") == claim["row_id"]
-            if claim["disposition"] != "dictionary_sense_attached":
+            proof = enrichment.get("proof", {})
+            approved_proof = proof.get("source_row_id") == claim["row_id"]
+            supplemental = proof.get("partial_claim_review", {}) if approved_proof else {}
+            resolved = {(part["field"], part["part"]) for part in supplemental.get("equivalences", [])}
+            if supplemental:
+                status = "beta_support_reviewed_claim"
+            elif claim["disposition"] != "dictionary_sense_attached":
                 status = "prototype_specific_sense_only" if approved_proof else "gloss_adjudication_pending"
             else:
                 status = "beta_support" if approved_proof else "matched_claim_preserved"
@@ -82,7 +87,7 @@ def source_dispositions(baseline: dict, by_sense: dict) -> tuple[list, list]:
                          "proof_for_exported_form": approved_proof})
             for field in claim["gloss_claims"]:
                 for position, part in enumerate(field["parts"], 1):
-                    if part["status"] != "matched":
+                    if part["status"] != "matched" and (field["position"], position) not in resolved:
                         issues.append({"row_id": claim["row_id"], "sense_id": item["sense_id"],
                                        "field_position": field["position"], "fragment_position": position,
                                        "source_original": field["original"], **part,
@@ -132,6 +137,7 @@ def recovery_dispositions(records: list[dict]) -> list[dict]:
 
 def summarize(approved: list, sense_queue: list, rows: list, cross_level: list) -> dict:
     states = dict(Counter(row["status"] for row in sense_queue))
+    states.setdefault("queued_bilingual", 0)
     return {"scope": "N3", "work_state": "partial" if states.get("queued_bilingual") else "review",
             "sense_dispositions": states,
             "source_row_dispositions": dict(Counter(row["phase4_status"] for row in rows)),

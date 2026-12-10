@@ -158,7 +158,8 @@ def read_baseline(phase3: Path, phase2: Path, tsv: Path, apkg: Path) -> dict:
     }
     if any(value != summary[key] for key, value in counts.items()):
         raise ValueError("Recomputed Phase 3 baseline differs from its summary")
-    return {"pin": pin, "bundle": bundle, "entries": entries, "by_sense": by_id, "prototype": prototype,
+    return {"pin": pin, "bundle": bundle, "phase3_archive": phase3, "entries": entries, "by_sense": by_id,
+            "prototype": prototype,
             "registry_bytes": registry_bytes, "registry": registry.data, "source_rows": source_rows,
             "examples": examples, "recovery": recovery, "annotations": annotations, "conflicts": conflicts,
             "phase2": old, "original_gloss_fields": original_fields, "counts": counts,

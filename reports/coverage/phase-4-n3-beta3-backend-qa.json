@@ -1,0 +1,64 @@
+{
+  "front_groups_rendered": {
+    "kanji": 15,
+    "kana": 65,
+    "listening": 71,
+    "mixed_visual": 3
+  },
+  "redundant_kana_blocked": 194,
+  "reading_and_sentence_tts_tags_checked": 2035,
+  "fresh_apkg_notes": 2035,
+  "fresh_tsv_notes": 2035,
+  "default_cards_per_fresh_import": 2035,
+  "apkg_tsv_semantic_equivalence": true,
+  "tsv_sha256": {
+    "Ocean_Ember_N3_Beta.tsv": "bea27e1e0d9067333e861628fddc4ecf93c8739eb999bd62958df7ca336d0f11",
+    "Ocean_Ember_N3_Beta_Fresh.tsv": "5bcdc3a59fb71dcffb681f6053c61299f6390a7fe9fd951dfc34f151ba6f0289"
+  },
+  "sqlite_integrity": "passed",
+  "upgrades": {
+    "v0.1.1": {
+      "prior_guids_preserved": 50,
+      "new_default_cards_on_update": 1985,
+      "card_ids_due_and_fsrs_preserved": 57,
+      "review_logs_preserved": 57,
+      "optional_and_legacy_preferences_preserved": 5,
+      "same_tsv_reimport_verified": true,
+      "managed_tags": {
+        "notes_checked": 2035,
+        "notes_tagged": 1985,
+        "priority_conflicts_preserved": 1,
+        "dry_run_and_second_apply_verified": true
+      }
+    },
+    "v0.2.0-beta.1": {
+      "prior_guids_preserved": 257,
+      "new_default_cards_on_update": 1778,
+      "card_ids_due_and_fsrs_preserved": 272,
+      "review_logs_preserved": 272,
+      "optional_and_legacy_preferences_preserved": 9,
+      "same_tsv_reimport_verified": true,
+      "managed_tags": {
+        "notes_checked": 2035,
+        "notes_tagged": 1778,
+        "priority_conflicts_preserved": 1,
+        "dry_run_and_second_apply_verified": true
+      }
+    },
+    "v0.2.0-beta.2": {
+      "prior_guids_preserved": 1215,
+      "new_default_cards_on_update": 820,
+      "card_ids_due_and_fsrs_preserved": 1234,
+      "review_logs_preserved": 1234,
+      "optional_and_legacy_preferences_preserved": 11,
+      "same_tsv_reimport_verified": true,
+      "managed_tags": {
+        "notes_checked": 2035,
+        "notes_tagged": 820,
+        "priority_conflicts_preserved": 1,
+        "dry_run_and_second_apply_verified": true
+      }
+    }
+  },
+  "desktop_tts_playback": "pending_phase6"
+}

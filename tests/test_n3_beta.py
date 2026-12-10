@@ -5,7 +5,8 @@ from tempfile import TemporaryDirectory
 import unittest
 
 from scripts.build_n3_beta import export_update_tsv, verify_export, verify_resume
-from scripts.n3_beta_enrichment import compile_new_card
+from scripts.n3_beta_enrichment import compile_new_card, verify_claim_review
+from scripts.n3_beta_held import lexical_state, level_state
 from scripts.n3_beta_inputs import read_predecessor, verify_recovery
 from scripts.n3_beta_reports import compare_level_fronts, decision_for
 from scripts.n3_beta_tags import TagSpec, additions
@@ -54,6 +55,52 @@ class Phase4BetaTests(unittest.TestCase):
         verdict = decision_for(sense, {}, {})
         self.assertEqual(verdict["status"], "held_n3_level")
         self.assertEqual(verdict["licensed_other_level_review"], ["N2"])
+
+    def test_reviewed_partial_claim_preserves_source_and_dictionary_identity(self):
+        sense, draft, staging = fixture()
+        proof, = sense["source_claims"]
+        proof.update(disposition="dictionary_sense_provisional", candidate_dictionary_senses=[[123, 1]],
+                     gloss_claims=[{"position": 1, "parts": [{"text": "to shut", "status": "unassigned"}]}])
+        sense["dictionary"]["glosses"] = ["to close"]
+        claim = {"sense_id": sense["sense_id"], "row_id": proof["row_id"], "claim_sha256": review_digest(proof),
+                 "equivalences": [{"field": 1, "part": 1, "dictionary_gloss": "to close",
+                                   "reason": "Shut is the action of closing the window."}]}
+        original = copy.deepcopy(proof)
+        note = compile_new_card(draft, review_for(draft), sense, staging, "batch-19", claim)
+        self.assertEqual(note["anki_guid"], sense["anki_guid"])
+        self.assertEqual(note["claim_review"], claim)
+        self.assertEqual(proof, original)
+        sense["source_claims"].append({"disposition": "dictionary_sense_attached", "row_id": "source:N3:2"})
+        with self.assertRaisesRegex(ValueError, "without an attached claim"):
+            compile_new_card(draft, review_for(draft), sense, staging, "batch-19", claim)
+
+    def test_partial_claim_rejects_incomplete_conflicting_or_stale_evidence(self):
+        fragments = [{"status": "unassigned"}, {"status": "unassigned"}]
+        row = {"row_id": "N3:1", "disposition": "dictionary_sense_provisional", "candidate_dictionary_senses": [[123, 1]],
+               "gloss_claims": [{"position": 1, "parts": fragments}]}
+        dictionary = {"entry_id": 123, "ordinal": 1, "glosses": ["to close"]}
+        supported = {"field": 1, "part": 1, "dictionary_gloss": "to close", "reason": "Closing is equivalent here."}
+        claim = {"row_id": row["row_id"], "claim_sha256": review_digest(row),
+                 "equivalences": [supported, {**supported, "part": 2}]}
+        for changes in ({"claim_sha256": "stale"}, {"equivalences": [supported]},
+                        {"equivalences": [supported, {**supported, "part": 2, "dictionary_gloss": "to open"}]}):
+            with self.subTest(changes=changes), self.assertRaises(ValueError):
+                verify_claim_review(row, dictionary, {**claim, **changes})
+        fragments[1]["status"] = "conflicting"
+        with self.assertRaisesRegex(ValueError, "without conflicting evidence"):
+            verify_claim_review(row, dictionary, {**claim, "claim_sha256": review_digest(row),
+                                                "equivalences": [supported]})
+        row["candidate_dictionary_senses"].append([123, 2])
+        with self.assertRaisesRegex(ValueError, "one exact dictionary sense"):
+            verify_claim_review(row, dictionary, {**claim, "claim_sha256": review_digest(row)})
+
+    def test_held_audit_keeps_dictionary_candidates_separate_from_level_support(self):
+        self.assertEqual(lexical_state(set(), set(), []), "no_compatible_dictionary_form")
+        self.assertEqual(lexical_state({(1, 1), (1, 2)}, set(), []), "competing_dictionary_senses")
+        self.assertEqual(lexical_state({(1, 1)}, {"existing"}, []), "requires_linkage_review_of_existing_identity")
+        self.assertEqual(level_state([{"level": "N4"}]), "exact_form_licensed_at_other_level_only")
+        self.assertEqual(level_state([{"level": "N3"}]), "exact_form_n3_row_requires_same_sense_support")
+        self.assertEqual(level_state([]), "no_exact_form_in_licensed_level_lists")
 
     def test_rejects_changed_review_hash_wrong_word_and_wrong_grammar(self):
         sense, draft, staging = fixture()

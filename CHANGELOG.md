@@ -1,5 +1,8 @@
 # Changelog
 ## Unreleased
+- Completed the N3 bilingual queue in private beta v0.2.0-beta.3. Reviewed 800 queued senses, admitted 795 and recorded five editorial holds. Admitted 25 further senses after scoped rechecks, bringing the deck to 2,035 notes while preserving all 1,215 Beta.2 GUIDs and accepted content.
+- Re-screened 2,669 held decisions against the pinned dictionary and licensed form references. Preserved original source claims and hold history, and recorded the evidence still needed for 2,644 unresolved senses.
+- Verified the GUID-keyed Beta.3 update from v0.1.1, Beta.1 and Beta.2 in Anki 25.9.2. Confirmed existing schedules, optional preferences and personal tags survive repeated imports.
 - Continued Phase 4 with cumulative N3 private beta v0.2.0-beta.2. Reviewed 964 queued senses and admitted 958, bringing the beta to 1,215 notes. The append-only checkpoint preserves all 257 Beta.1 note rows.
 - Verified repeatable updates from v0.1.1 and Beta.1, including the original card IDs, due dates, FSRS memory, review logs, personal tags and opt-in fields. Added an optional preview-first command to add managed JLPT, priority and review tags after the TSV import.
 - Added the partial N3 Phase 4 private beta v0.2.0-beta.1 with 207 new bilingual senses, 50 preserved prototype notes and a resumable audit queue.

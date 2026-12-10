@@ -12,6 +12,7 @@ from scripts.build_n3 import load_json
 from scripts.collect_bebop import ROOT
 from scripts.n3_anki import read_tsv
 from scripts.n3_beta_enrichment import curate
+from scripts.n3_beta_held import build_held_audit
 from scripts.n3_beta_inputs import read_baseline, read_predecessor
 from scripts.n3_beta_reports import (compare_level_fronts, decision_for, make_sense_queue, recovery_dispositions,
                                     sort_card, source_dispositions, summarize)
@@ -65,7 +66,7 @@ def build(output: Path, baseline: dict, curation: Path, baseline_tsv: Path, prev
           predecessor: dict) -> dict:
     from jsonschema import Draft202012Validator
 
-    cards, holds, batches = curate(curation, baseline)
+    cards, holds, batches, hold_history = curate(curation, baseline)
     entries = baseline["entries"]
     senses = baseline["by_sense"]
     for sense in senses.values():
@@ -89,14 +90,15 @@ def build(output: Path, baseline: dict, curation: Path, baseline_tsv: Path, prev
     rows, fragments = source_dispositions(baseline, senses)
     for batch in batches:
         selected = [item for item in approved if item["batch"] == batch["batch"]]
-        deferred = [item for item in queue if item["batch"] == batch["batch"] and item["status"] == "held_editorial"]
+        deferred = hold_history.get(batch["batch"], {})
         batch.update({
             "ai_reviewed_exportable": len(selected), "human_reviewed": 0,
             "entries": len({item["entry_id"] for item in selected}),
             "new_identities": 0, "retired_identities": 0, "original_examples": len(selected), "source_examples": 0,
             "level_conflicts": sum(item["sense_id"] in conflict_ids for item in selected),
             "priority": dict(Counter(item["priority"] or "unknown" for item in selected)),
-            "held_reasons": [{"sense_id": item["sense_id"], "reason": item["reason"]} for item in deferred],
+            "held_reasons": [{"sense_id": identifier, "reason": deferred[identifier]}
+                             for identifier in sorted(deferred, key=lambda key: sort_card(senses[key]))],
         })
     summary = {
         "version": baseline["pin"]["version"], "phase3_input": baseline["bundle"],
@@ -118,6 +120,7 @@ def build(output: Path, baseline: dict, curation: Path, baseline_tsv: Path, prev
                   "predecessor_beta": predecessor["archive"], "batches": batches,
                   "next_batch": f"batch-{int(batches[-1]['batch'].split('-')[-1]) + 1:02}",
                   "sense_decisions": "reports/sense-queue.jsonl",
+                  "next_stage": "bilingual_enrichment" if remaining else "held_evidence_review",
                   "next_sense_id": remaining[0]["sense_id"] if remaining else None,
                   "next_by_priority": dict(Counter(item["priority"] or "unknown" for item in remaining))}
     verify_resume(predecessor["checkpoint"], checkpoint)
@@ -134,6 +137,13 @@ def build(output: Path, baseline: dict, curation: Path, baseline_tsv: Path, prev
     write_json(reports / "checkpoint.json", checkpoint)
     json_lines(reports / "sense-queue.jsonl", queue)
     json_lines(reports / "held-senses.jsonl", [item for item in queue if item["status"].startswith("held_")])
+    if not remaining:
+        held_audit, held_summary = build_held_audit(baseline, curation, holds, hold_history)
+        if held_summary["remaining"] != {state: count for state, count in summary["sense_dispositions"].items()
+                                        if state.startswith("held_")}:
+            raise ValueError("Held evidence audit does not reconcile with the active queue")
+        json_lines(reports / "held-evidence-audit.jsonl", held_audit)
+        summary["held_evidence_audit"] = held_summary
     json_lines(reports / "source-dispositions.jsonl", rows)
     json_lines(reports / "gloss-fragments-to-review.jsonl", fragments)
     json_lines(reports / "evidence-review-log.jsonl", [{"sense_id": item["sense_id"], "proof": senses[item["sense_id"]]["enrichment"]["proof"],

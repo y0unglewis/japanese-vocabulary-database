@@ -40,13 +40,36 @@ def read_tsv(path: Path, fields: tuple) -> list:
     return rows
 
 
-def compile_new_card(draft: dict, review: dict, sense: dict, stage: dict, batch: str) -> dict:
+def verify_claim_review(proof: dict, dictionary: dict, review: dict) -> None:
+    key = [dictionary["entry_id"], dictionary["ordinal"]]
+    if (proof["disposition"] != "dictionary_sense_provisional" or proof["row_id"] != review["row_id"]
+            or proof["candidate_dictionary_senses"] != [key] or review["claim_sha256"] != review_digest(proof)):
+        raise ValueError("Reviewed claim must match the pinned provisional row and one exact dictionary sense")
+    fragments = {(field["position"], index): part for field in proof["gloss_claims"]
+                 for index, part in enumerate(field["parts"], 1)}
+    unmatched = {position for position, part in fragments.items() if part["status"] == "unassigned"}
+    equivalences = review["equivalences"]
+    positions = {(part["field"], part["part"]) for part in equivalences}
+    if (not unmatched or positions != unmatched or len(positions) != len(equivalences)
+            or any(part["status"] == "conflicting" for part in fragments.values())
+            or any(part["dictionary_gloss"] not in dictionary["glosses"] or not part["reason"].strip()
+                   for part in equivalences)):
+        raise ValueError("Reviewed claim must explain every unassigned fragment without conflicting evidence")
+
+
+def compile_new_card(draft: dict, review: dict, sense: dict, stage: dict, batch: str,
+                     claim_review: dict | None = None) -> dict:
     identifier = draft["sense_id"]
     proof = next((row for row in sense["source_claims"] if row["row_id"] == draft["proof_row"]), None)
     dictionary = sense["dictionary"]
     if (sense["n3_evidence_status"] != "licensed_source" or not dictionary or not proof
-            or proof["disposition"] != "dictionary_sense_attached"):
+            or (claim_review is None and proof["disposition"] != "dictionary_sense_attached")):
         raise ValueError(f"Beta admission requires an independently supported N3 source claim: {identifier}")
+    if claim_review is not None:
+        if identifier != claim_review["sense_id"] or any(
+                row["disposition"] == "dictionary_sense_attached" for row in sense["source_claims"]):
+            raise ValueError("Reviewed claim must belong to a held sense without an attached claim")
+        verify_claim_review(proof, dictionary, claim_review)
     expected_form = proof["original_expression"], proof["original_reading"]
     expected_dictionary = f"{dictionary['entry_id']}:{dictionary['ordinal']}"
     if (draft["Expression"], draft["Reading"]) != expected_form or draft["dictionary"] != expected_dictionary:
@@ -90,12 +113,13 @@ def compile_new_card(draft: dict, review: dict, sense: dict, stage: dict, batch:
         "VerbGroup": group or "", "Transitivity": valency or "",
         "KanaEligible": "yes" if normalize_text(draft["Expression"]) != normalize_text(draft["Reading"]) else "",
         "deck_tag": "Beta::OceanAndEmber", "batch": batch, "example_provenance": "original_ai_authored",
+        **({"claim_review": claim_review} if claim_review else {}),
         "review": {"status": "ai_reviewed", "reviewer_type": "ai_semantic_second_pass",
                    "automated_checks": "passed", "human_reviewed": False, **review},
     }
 
 
-def curate(directory: Path, baseline: dict) -> tuple[dict, dict, list]:
+def curate(directory: Path, baseline: dict) -> tuple[dict, dict, list, dict]:
     config = load_json(directory / "batches.json")
     if (config["version"] != baseline["pin"]["version"] or config["input_sha256"] != baseline["bundle"]["sha256"]):
         raise ValueError("The batch cursor does not match the pinned canonical input and version")
@@ -106,7 +130,7 @@ def curate(directory: Path, baseline: dict) -> tuple[dict, dict, list]:
         "status": "ai_reviewed", "reviewer_type": "phase3_ai_review_adopted_verbatim",
         "automated_checks": "passed", "human_reviewed": False, **note["linguistic_review"]}}
         for note in baseline["prototype"]}
-    held, reports = {}, []
+    held, reports, history = {}, [], {}
     stage = {row["row_id"]: row for row in baseline["phase2"]["staging"]["N3"]}
     reports.append({"batch": "phase3-approved", "processed": len(accepted), "eligible": len(accepted), "held": 0,
                     "reviewer_type": "phase3_ai_review_adopted_verbatim",
@@ -114,28 +138,48 @@ def curate(directory: Path, baseline: dict) -> tuple[dict, dict, list]:
                     "input_sha256": config["input_sha256"]})
     for item in config["batches"]:
         batch = item["id"]
+        scope = item.get("scope", "bilingual")
+        if scope not in {"bilingual", "editorial_recheck", "partial_claim_recheck"}:
+            raise ValueError(f"Unknown review scope in {batch}")
         content = directory / f"{batch}.tsv"
         review_path = directory / f"{batch}.review.tsv"
         hold_path = directory / f"{batch}.held.tsv"
+        files = [content, review_path, hold_path]
         drafts = read_tsv(content, DRAFT_FIELDS)
         reviews = {row["sense_id"]: row for row in read_tsv(review_path, REVIEW_FIELDS)}
         rejected = {row["sense_id"]: row["reason"] for row in read_tsv(hold_path, HOLD_FIELDS)}
         if set(reviews) != {row["sense_id"] for row in drafts} or set(reviews) & set(rejected):
             raise ValueError(f"Batch lacks an independent review ledger or overlaps its holds: {batch}")
         processed = set(reviews) | set(rejected)
-        if (processed & (set(accepted) | set(held)) or not processed <= set(baseline["by_sense"])
+        editorial = scope == "editorial_recheck"
+        if (processed & set(accepted) or (not editorial and processed & set(held))
+                or (editorial and (not processed <= set(held) or rejected))
+                or not processed <= set(baseline["by_sense"])
                 or any(not reason.strip() for reason in rejected.values())):
             raise ValueError(f"Batch would overwrite a recorded decision or uses unknown IDs: {batch}")
+        claim_reviews = {}
+        if scope == "partial_claim_recheck":
+            claims_path = directory / f"{batch}.claims.json"
+            claims = load_json(claims_path)
+            claim_reviews = {claim["sense_id"]: claim for claim in claims}
+            if len(claim_reviews) != len(claims) or set(claim_reviews) != set(reviews) or rejected:
+                raise ValueError(f"Expected one reviewed provisional claim for every admitted sense: {batch}")
+            files.append(claims_path)
         for draft in drafts:
             identifier = draft["sense_id"]
-            accepted[identifier] = compile_new_card(draft, reviews[identifier], baseline["by_sense"][identifier], stage, batch)
+            accepted[identifier] = compile_new_card(draft, reviews[identifier], baseline["by_sense"][identifier],
+                                                    stage, batch, claim_reviews.get(identifier))
+            if editorial:
+                del held[identifier]
         held.update({identifier: {"batch": batch, "reason": reason, "reviewer_type": item["reviewer_type"]}
                      for identifier, reason in rejected.items()})
+        history[batch] = rejected
         reports.append({"batch": batch, "processed": len(processed), "eligible": len(drafts), "held": len(rejected),
                         "reviewer_type": item["reviewer_type"], "version": item.get("introduced_in", config["version"]),
+                        **({"scope": scope} if scope != "bilingual" else {}),
                         "input_sha256": config["input_sha256"], "sha256": {
-                            path.name: sha256(path.read_bytes()).hexdigest() for path in (content, review_path, hold_path)}})
-    return accepted, held, reports
+                            path.name: sha256(path.read_bytes()).hexdigest() for path in files}})
+    return accepted, held, reports, history
 
 
 def enrich(card: dict, sense: dict) -> dict:
@@ -150,6 +194,7 @@ def enrich(card: dict, sense: dict) -> dict:
         "usage": card["Usage"] or None, "context_cue": card["ContextCue"] or None,
         "proof": {"source_row_id": card["SourceRow"], "reference": card["provenance"],
                   "jmdict": {key: sense["dictionary"][key] for key in ("entry_id", "ordinal")},
+                  **({"partial_claim_review": card["claim_review"]} if "claim_review" in card else {}),
                   "license": LICENSE},
         "review": card["review"],
     }

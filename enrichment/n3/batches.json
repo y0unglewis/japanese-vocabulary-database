@@ -1,5 +1,5 @@
 {
-  "version": "0.2.0-beta.2",
+  "version": "0.2.0-beta.3",
   "input_sha256": "4eae25a64096c700d8276ceb1f7bd5e21f6c529236564bd88720518c71baa52b",
   "batches": [
     {
@@ -51,6 +51,53 @@
       "id": "batch-10",
       "reviewer_type": "ai_semantic_second_pass",
       "introduced_in": "0.2.0-beta.2"
+    },
+    {
+      "id": "batch-11",
+      "reviewer_type": "ai_semantic_second_pass",
+      "introduced_in": "0.2.0-beta.3"
+    },
+    {
+      "id": "batch-12",
+      "reviewer_type": "ai_semantic_second_pass",
+      "introduced_in": "0.2.0-beta.3"
+    },
+    {
+      "id": "batch-13",
+      "reviewer_type": "ai_semantic_second_pass",
+      "introduced_in": "0.2.0-beta.3"
+    },
+    {
+      "id": "batch-14",
+      "reviewer_type": "ai_semantic_second_pass",
+      "introduced_in": "0.2.0-beta.3"
+    },
+    {
+      "id": "batch-15",
+      "reviewer_type": "ai_semantic_second_pass",
+      "introduced_in": "0.2.0-beta.3"
+    },
+    {
+      "id": "batch-16",
+      "reviewer_type": "ai_semantic_second_pass",
+      "introduced_in": "0.2.0-beta.3"
+    },
+    {
+      "id": "batch-17",
+      "reviewer_type": "ai_semantic_second_pass",
+      "introduced_in": "0.2.0-beta.3"
+    },
+    {
+      "id": "batch-18",
+      "reviewer_type": "ai_semantic_second_pass",
+      "introduced_in": "0.2.0-beta.3",
+      "scope": "editorial_recheck"
+    },
+    {
+      "id": "batch-19",
+      "reviewer_type": "ai_semantic_second_pass",
+      "introduced_in": "0.2.0-beta.3",
+      "scope": "partial_claim_recheck"
     }
   ],
   "prototype_introduced_in": "0.2.0-beta.1"

@@ -1,4 +1,4 @@
-"""Verify fresh imports and both supported upgrade paths in disposable Anki profiles."""
+"""Verify fresh imports and supported upgrades in disposable Anki profiles."""
 
 import argparse
 from hashlib import sha256
@@ -18,6 +18,7 @@ from scripts.vocabulary_rows import normalize_text
 
 
 LOCAL_FIELDS = ("KanaOptIn", "LegacyKanaKeep", "ListeningOptIn")
+BETA1_NOTES = 257
 
 
 def load_package(collection, path: Path) -> None:
@@ -151,6 +152,11 @@ def check_update(collection, previous: Path, tsv: Path, fresh: dict, old_count: 
         optional |= beta_only
         if not beta_only <= {note["Expression"] for note in original.values()}:
             raise ValueError("Missing Beta.1-only fixtures for optional cards")
+    if old_count > BETA1_NOTES:
+        beta2_only = {"茶", "受け入れる"}
+        if not beta2_only <= {note["Expression"] for note in original.values()}:
+            raise ValueError("Missing Beta.2 fixtures for optional cards")
+        optional |= beta2_only
     position = 0
     for note in original.values():
         if note["Expression"] in optional:
@@ -194,11 +200,13 @@ def check_update(collection, previous: Path, tsv: Path, fresh: dict, old_count: 
             "same_tsv_reimport_verified": True, "managed_tags": tag_check}
 
 
-def run(tsv: Path, apkg: Path, tagged_tsv: Path, prototype: Path, previous_beta: Path, summary: dict, groups: dict) -> dict:
+def run(tsv: Path, apkg: Path, tagged_tsv: Path, prototype: Path, earlier_beta: Path, previous_beta: Path,
+        summary: dict, groups: dict) -> dict:
     from anki.collection import Collection
 
     pin = load_json(ROOT / "sources/phase4-n3.json")
     verify_file(prototype, pin["prototype_apkg"])
+    verify_file(earlier_beta, pin["earlier_beta1_apkg"])
     verify_file(previous_beta, pin["previous_beta"]["apkg"])
     expected = summary["beta_notes"]
     plan = read_plan(tagged_tsv)
@@ -226,7 +234,9 @@ def run(tsv: Path, apkg: Path, tagged_tsv: Path, prototype: Path, previous_beta:
             fresh_apkg.close()
         upgrades = {}
         for label, path, count in (("v0.1.1", prototype, PROTOTYPE_SIZE),
-                                   ("v0.2.0-beta.1", previous_beta, summary["predecessor_notes_preserved"])):
+                                   ("v0.2.0-beta.1", earlier_beta, BETA1_NOTES),
+                                   (f"v{pin['previous_beta']['version']}", previous_beta,
+                                    summary["predecessor_notes_preserved"])):
             update = Collection(str(folder / f"update-{label}.anki2"))
             try:
                 upgrades[label] = check_update(update, path, tsv, baseline_content, count, plan)
@@ -244,6 +254,7 @@ def main() -> None:
     parser.add_argument("apkg", type=Path)
     parser.add_argument("--tagged-tsv", required=True, type=Path)
     parser.add_argument("--prototype-apkg", required=True, type=Path)
+    parser.add_argument("--beta1-apkg", required=True, type=Path)
     parser.add_argument("--previous-apkg", required=True, type=Path)
     parser.add_argument("--summary", required=True, type=Path)
     parser.add_argument("--create-apkg", action="store_true")
@@ -252,7 +263,8 @@ def main() -> None:
     groups = load_json(args.summary.parent / "reports/front-collisions.json")["beta"]["surface_groups_requiring_cues"]
     if args.create_apkg:
         export_apkg(args.tagged_tsv, args.apkg, summary["beta_notes"])
-    print(json.dumps(run(args.tsv, args.apkg, args.tagged_tsv, args.prototype_apkg, args.previous_apkg, summary, groups),
+    print(json.dumps(run(args.tsv, args.apkg, args.tagged_tsv, args.prototype_apkg, args.beta1_apkg,
+                         args.previous_apkg, summary, groups),
                      indent=2))
 
 

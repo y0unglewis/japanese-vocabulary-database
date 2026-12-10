@@ -15,7 +15,9 @@
 - [x] Owner merged PR #3 and accepted import and study experience in Anki Desktop for the 50-note v0.1.1 prototype.
 - [x] Deliver the first two Phase 4 bilingual batches, a private beta and a resume checkpoint. [Phase 4 report](reports/coverage/phase-4-n3-enrichment.md)
 - [x] Replay the accepted Beta.1 checkpoint and process batch-03 through batch-10. Review all 744 queued P3 senses and the first 220 P4 senses. Preserve 257 earlier notes and test both upgrade paths, including optional additive project tags. [Beta.2 results](reports/coverage/phase-4-n3-beta2.md)
-- [ ] Resume Phase 4 at batch-11 from the Beta.2 checkpoint. Review the 338 queued P4 senses, then the 462 unranked senses. Continue sense, recovery and level adjudication for the held queues.
+- [x] Complete batches 11–17 from Beta.2. Review 338 P4 and 462 unranked senses, admit 795 and record five editorial holds.
+- [x] Re-screen 2,669 held decisions, resolve 25 through batches 18–19 and verify the cumulative Beta.3 handoff against all 1,215 Beta.2 notes. [Beta.3 results](reports/coverage/phase-4-n3-beta3.md)
+- [ ] Continue held evidence review from batch-20. Check the 12 editorial and 445 provisional-sense cases, then work through the audited lexical identities and N3 level cases as evidence permits. Use the exact per-sense references in `reports/held-evidence-audit.jsonl`.
 - [ ] Phase 6: Complete full human linguistic QA and Desktop Japanese TTS playback. The owner deferred the playback check from Phase 4.
 - [ ] Apply canonical normalization to subsequent levels in order N4 → N5 → N2 after the N3 milestone. Keep N1 comparison-only.
 - [ ] P4: Enrich EN/VI glosses and sense-aligned examples. Review in small batches, N3 then N4 then N5 then N2. N1 is deferred.

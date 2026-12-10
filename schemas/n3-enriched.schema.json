@@ -54,7 +54,11 @@
         },
         "proof": {
           "type": "object", "required": ["source_row_id", "reference", "jmdict", "license"],
-          "properties": {"source_row_id": {"$ref": "#/$defs/text"}, "license": {"$ref": "#/$defs/license"}}
+          "properties": {
+            "source_row_id": {"$ref": "#/$defs/text"},
+            "license": {"$ref": "#/$defs/license"},
+            "partial_claim_review": {"$ref": "#/$defs/claimReview"}
+          }
         },
         "review": {
           "type": "object", "required": ["status", "reviewer_type", "automated_checks", "human_reviewed", "content_sha256"],
@@ -64,6 +68,29 @@
             "automated_checks": {"const": "passed"},
             "human_reviewed": {"const": false},
             "content_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+          }
+        }
+      }
+    },
+    "claimReview": {
+      "type": "object",
+      "required": ["sense_id", "row_id", "claim_sha256", "equivalences"],
+      "additionalProperties": false,
+      "properties": {
+        "sense_id": {"type": "string", "pattern": "^jvd-s-[0-9a-f]{32}$"},
+        "row_id": {"$ref": "#/$defs/text"},
+        "claim_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+        "equivalences": {
+          "type": "array", "minItems": 1,
+          "items": {
+            "type": "object", "required": ["field", "part", "dictionary_gloss", "reason"],
+            "additionalProperties": false,
+            "properties": {
+              "field": {"type": "integer", "minimum": 1},
+              "part": {"type": "integer", "minimum": 1},
+              "dictionary_gloss": {"$ref": "#/$defs/text"},
+              "reason": {"$ref": "#/$defs/text"}
+            }
           }
         }
       }
