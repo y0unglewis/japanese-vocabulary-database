@@ -7,8 +7,13 @@
 - [x] Reconcile all active input rows and N1 comparison rows. Produce coverage, Bebop additions, duplicate candidates, level conflicts and missing-field reports.
 - [x] Remediate JVD-001 through JVD-006, rerun the pinned inputs and document the [results](reports/coverage/phase-2-remediation.md).
 - [ ] Verify reuse rights and the exact source edition before adding any textbook membership tags.
-- [ ] Review reading annotations and the JMdict candidate queue for comparison-only vocabulary, starting with N3. Confirm identity, sense, level and reuse before staging.
-- [ ] P3: Normalize expressions/readings, maintain stable IDs, distinguish senses, adjudicate JLPT disagreements.
+- [x] Reconcile the N3 queue of 443 unstaged pairs and four reading annotations. Keep three pair cases held and retain recovered forms with their independent level evidence.
+- [x] Build N3 canonical staging and a persistent ID registry. Reconcile source claims, duplicate groups, example candidates and level conflicts in the [Phase 3 report](reports/coverage/phase-3-n3-normalization.md).
+- [x] Produce the versioned Phase 3 handoff and 50-note Ocean & Ember prototype. Check import, GUID-keyed updates, FSRS preservation and Kana opt-in with the Anki backend.
+- [x] Remediate JVD-007, JVD-008 and JVD-009. Deliver the v0.1.1 review changes on Draft PR #3, the corrected ZIP and TSV, and the fresh-profile APKG. [Independent review results](reports/coverage/phase-3-n3-remediation.md)
+- [ ] Review pending N3 senses, examples and disagreements in batches. Assess eligible evidence before promoting recovery-only forms to the licensed N3 set.
+- [ ] Complete owner review of Draft PR #3, human linguistic QA, and hands-on desktop rendering and Japanese TTS acceptance. Wait for owner approval before bulk Phase 4 enrichment.
+- [ ] Apply canonical normalization to subsequent levels in order N4 → N5 → N2 after the N3 milestone. Keep N1 comparison-only.
 - [ ] P4: Enrich EN/VI glosses and sense-aligned examples. Review in small batches, N3 then N4 then N5 then N2. N1 is deferred.
 - [ ] P5: Implement Anki model, native Japanese TTS, optional kana/listening cards, stable GUIDs and exports.
 - [ ] P6: Run quality gates, human linguistic QA, clean profile import and reimport test; confirm no progress loss.
@@ -16,8 +21,9 @@
 
 ## Exam-first requirements (owner decision)
 - [x] Audit word-level evidence availability and implement the metadata and tier checks.
-- [ ] Obtain permitted per-word Bebop sample counts and canonical document IDs where available. Review administered-exam metadata separately from published practice documents.
+- [x] Record the owner decision of 2026-12-09 cancelling the earlier task to request word-level data or document IDs from Bebop or other third parties. Preserve the prior evidence inventory in the [follow-up record](reports/coverage/bebop-research-evidence.md).
 - [x] Record which Bebop fields are available in the extension, website and research materials. Proceed with normalization while exact exam/frequency metadata is pending.
-- [ ] Resolve reading and sense identities before attaching evidence to canonical entries.
+- [x] Investigate public evidence and pin the Japanese wordfreq snapshot for provisional new-card order. Record word-level official exam and sample fields as unknown. [Research and ranking](reports/coverage/phase-3-n3-evidence.md)
+- [ ] Attach eligible public official occurrence metadata when available. Verify reading and sense identities, document scope and distinct counts.
 - [ ] P5: Export priority tags and deterministic new-card ordering without affecting due reviews or GUIDs.
 - [ ] P6: Test ranking, missing evidence, conflicting levels and scheduling preservation; report priority counts per level.

@@ -20,3 +20,13 @@ The comparison key uses NFC, halfwidth kana folding and whitespace normalization
 Every distributed example includes a Tatoeba snapshot version and separate Japanese and English sentence IDs, URLs, contributors and licenses. Local example rows with uncertain rights retain a review reason and source position. The shareable vocabulary reports total and held examples per row, including words whose examples all need review.
 
 Exam evidence uses [the exam priority policy](EXAM_PRIORITY.md). The schema keeps document identities, explicit token and document counts, matching status, source and scope alongside a nullable priority. Future frequency values must carry their units and corpus scope.
+
+## Phase 3 canonical N3 staging
+
+Each canonical entry owns one or more senses. A sense has stable IDs, a list of written and reading pairs with admission status, dictionary form and reading evidence, POS and verb metadata, license-aware source claims, level estimates, nullable corpus frequency, and example candidates. A JMdict English sense pointer couples an entry sequence and ordinal to the pinned edition. N3 membership is only a licensed source estimate. Recovered forms can share a dictionary sense with a licensed form while their own N3 status remains pending.
+
+The persistent registry maps entry anchors, sense anchors and source IDs and stores an immutable Anki GUID per sense. Entry or sense aliasing requires a direct existing target. ID collisions and implicit rebinding fail validation. Source glosses and historical estimates remain visible alongside corrections. Vietnamese glosses remain nullable in canonical staging. The 50-note prototype owns its AI-reviewed, original example triples. [Canonical N3 schema](schemas/n3-canonical.schema.json) · [Registry replay and migration](N3_REPRODUCING.md)
+
+Phase 3 v0.1.1 retains each original English field with its position and ordered gloss fragments. Each fragment has a matched, conflicting or unassigned status and dictionary pointers where applicable. Partial rows keep a provisional sense link. Unresolved source claims have independent identities. Recovery requires independent N3 evidence to enter licensed N3 coverage.
+
+The global registry records alias anchors, audited source moves and retired senses. The handoff includes the original registry, the active registry and an identity transition report. Prototype notes keep their GUIDs, per-note AI review and dictionary sense pointers. `ContextCue` disambiguates sense-specific fronts and `KanaEligible` gates new Kana cards. Learner opt-in and legacy fields stay local to Anki. [Identity replay and migrations](N3_REPRODUCING.md)

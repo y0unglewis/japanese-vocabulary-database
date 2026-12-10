@@ -7,18 +7,26 @@ Bebop v1.0: https://bebopjapanese.com/jlpt-word-list . Published 2026-09-26; off
 
 Use only permitted occurrence metadata and source links. No redistribution of questions, answer keys, exam text or restricted textbooks. Official exam/sample, community recollection and corpus evidence are separate categories. Do not treat sample as actual administered exam. Deduplicate documents across copies and mirrors; distinguish token occurrences from document counts. A word match requires reading/sense disambiguation where possible; flag ambiguous evidence, do not attribute it to every homograph. Unknown is null, never zero.
 
-## Proposed evidence fields
+## Evidence fields
 - source_id, source_version, source_url, evidence_kind (official_exam / official_sample / community_unverified / corpus / textbook), level, document_id (nullable), publication_date (nullable), token_count (nullable), distinct_document_count (nullable), match_status (verified / ambiguous / unverified), match_method, scope, attribution, and explicit occurrence confirmation (`present` or null).
 - Keep source-level and entry-level evidence separate; aggregate reports may not be assigned to individual words.
 - Deduplicate overlapping aggregate/direct counts; no fake years or source IDs.
 
 ## Priority tiers
-P1 Exam: verified attestation in at least two distinct official exam/sample documents, with document identity and same target level or relevant lower level verified. P2 Attested: verified attestation in at least one official document, or reliable positive aggregate attestation with document identities unknown. P3 Core: independent frequency or approved textbook evidence supports common/core vocabulary, no verified official attestation known. P4 Extended: remaining admitted vocabulary. Missing evidence does not imply never tested.
-Within a level, sort P1, P2, P3, P4; within a tier use verified distinct-document count when comparable, then reliable frequency and stable ID. Unknown evidence sorts after known evidence for the same comparable metric; no token-count comparison across different corpus scopes. Retain conflicting level evidence rather than overwriting level. Community recollection alone cannot promote to P1/P2.
+| Tier | Required evidence |
+|---|---|
+| P1 | Verified attestation in two or more distinct, eligible official exam or sample documents at the target level or a relevant lower level, with verified canonical document IDs |
+| P2 | Verified official attestation in one eligible document, or a verified positive official aggregate with individual document identities unknown |
+| P3 | Independently supported core vocabulary when verified official attestation is unavailable |
+| P4 | Measured extended vocabulary when an eligible ranking is available |
+| Unknown | Evidence unavailable, ambiguous or out of scope |
 
-## Anki behavior (planned)
-Tags Priority::P1 through Priority::P4, Evidence::OfficialSample / OfficialExam / CommunityUnverified only where supported; no unsupported labels. Use deterministic new-card position ordering, not a scheduling reset. Reviews due remain governed by FSRS. Keep stable GUIDs; do not duplicate cards for priority. Optional filtered study by tags must not disrupt scheduling. Report counts and unresolved evidence per tier and level.
+Within a level, sort verified tiers P1 through P4 and keep unknown records after measured records. Within a tier, use verified distinct-document counts when scopes match, followed by eligible corpus frequency and a stable ID. Keep level disagreements and community reports visible in their own evidence fields.
 
-Phase 2 implements the tier checks and reads [the evidence inventory](sources/exam-evidence.json). Approving a future metadata source requires verified rights, evidence kind and canonical document IDs for document-level promotion. Keep individual word, reading and sense attribution traceable. Current Bebop packs provide classification methods, dictionary links and example provenance. Word-level exam counts and document IDs remain unavailable, so the current staging priorities are null.
+## Anki behavior
+
+Emit priority and evidence tags for verified fields. Apply the Phase 3 sort order to new notes in a fresh prototype deck and retain all due reviews, GUIDs and FSRS state on update. Report counts and unresolved evidence per tier and level.
+
+Phase 2 implements official-evidence tier checks in the [evidence inventory](sources/exam-evidence.json). The owner cancelled all third-party outreach on 2026-12-09. N3 official exam and sample counts remain unknown at word level. Phase 3 uses the independent Japanese wordfreq 3.1.1 surface ranking for P3 at Zipf ≥ 4.00 and P4 below it, where a compatible single lexical entry and reading are identified within staging. Unknown and recovery-only senses have no tier. [N3 evidence report](reports/coverage/phase-3-n3-evidence.md)
 
 Reporting works per vocabulary source, level, official evidence kind and measurement scope. An unmeasured scope or partly measured zero remains null. Zero is visible in its measured scope, and positive observations remain identifiable when measurement is partial. Each scope retains token and distinct-document measurements separately. A canonical document ID by itself only identifies a document. Verification of an occurrence can use a positive count or an explicit attestation. Evidence can be added after canonical normalization without resetting IDs.

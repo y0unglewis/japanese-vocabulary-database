@@ -41,6 +41,6 @@ These commercial editions remain reference only while edition-specific dataset r
 | Shin Kanzen Master | [3A Network N3 Vietnamese vocabulary edition](https://www.3anet.co.jp/np/books/3686/) |
 | Speed Master Goi | [J Research N5 vocabulary edition, National Diet Library](https://ndlsearch.ndl.go.jp/books/R100000002-I033800064) |
 
-## Request for the research export
+## Historical research-export decision
 
-Bebop's support channel can identify a versioned export and confirm the terms on any extra evidence fields. Ask for stable word IDs, kana readings, dictionary senses, level decisions, available frequency scope, aggregate official sample token counts and canonical document IDs if recorded. Request occurrence metadata only. [Bebop support](https://bebopjapanese.com/support)
+Phase 2 identified stable word IDs, kana readings, dictionary senses, level decisions, frequency scope, official sample token counts and document IDs as missing or incomplete. It proposed seeking a separate versioned export. The owner cancelled the outreach task on 2026-12-09. Phase 3 uses independent public sources and leaves unverified occurrence counts unknown. [Phase 3 evidence decision](phase-3-n3-evidence.md)

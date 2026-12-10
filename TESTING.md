@@ -3,4 +3,8 @@ Run `python -m unittest discover -s tests -v`. The suite includes fixture checks
 
 Independent-review regressions cover abnormal and annotated readings, missing corroboration and invalid source admission, English-ID and linked-text verification, incomplete exam evidence, JMdict reading restrictions and ZIP/member hash verification. Run the [reproduction guide](REPRODUCING.md) for schema and determinism checks against the full pins.
 
-Keep sense QA, canonical GUID stability, production Anki import/reimport and TTS checks for their release phases. The Phase 2 report records which commands ran on the pinned real snapshots.
+Phase 3 regressions exercise dictionary restrictions, duplicate adjudication, example alignment, incomplete level and frequency evidence, source reordering, explicit identity aliases and TSV GUIDs. The [Phase 3 replay guide](N3_REPRODUCING.md) contains real-input schema, deterministic build, ZIP and Anki backend checks. Human review and desktop Japanese TTS playback remain production gates.
+
+v0.1.1 regressions cover partial gloss accounting, unresolved homographs, reviewed merges and splits, retention of retired GUIDs, cross-level and edition alias reuse, and conflicts in Kana, Kanji or mixed fronts. The real-input validator also compares each source gloss and example license reference with Phase 2, then verifies the v0.1.0 registry and all 50 preserved note identities.
+
+Anki 25.9.2 backend QA exercises fresh TSV and APKG imports in separate disposable collections. It tests both prompted readings for おろす, verifies the Listening audio tags, blocks redundant fresh Kana cards and uses the v0.1.0 ZIP for the legacy review-state fixture. Desktop rendering and actual speech playback remain separate acceptance checks. [Recorded results](reports/coverage/phase-3-n3-remediation.md)
