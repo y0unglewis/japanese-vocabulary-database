@@ -1,0 +1,14 @@
+{
+  "version": "0.2.0-beta.1",
+  "input_sha256": "4eae25a64096c700d8276ceb1f7bd5e21f6c529236564bd88720518c71baa52b",
+  "batches": [
+    {
+      "id": "batch-01",
+      "reviewer_type": "ai_semantic_second_pass"
+    },
+    {
+      "id": "batch-02",
+      "reviewer_type": "ai_semantic_second_pass"
+    }
+  ]
+}

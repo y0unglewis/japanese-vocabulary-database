@@ -12,7 +12,10 @@
 - [x] Produce the versioned Phase 3 handoff and 50-note Ocean & Ember prototype. Check import, GUID-keyed updates, FSRS preservation and Kana opt-in with the Anki backend.
 - [x] Remediate JVD-007, JVD-008 and JVD-009. Deliver the v0.1.1 review changes on Draft PR #3, the corrected ZIP and TSV, and the fresh-profile APKG. [Independent review results](reports/coverage/phase-3-n3-remediation.md)
 - [ ] Review pending N3 senses, examples and disagreements in batches. Assess eligible evidence before promoting recovery-only forms to the licensed N3 set.
-- [ ] Complete owner review of Draft PR #3, human linguistic QA, and hands-on desktop rendering and Japanese TTS acceptance. Wait for owner approval before bulk Phase 4 enrichment.
+- [x] Owner merged PR #3 and accepted import and study experience in Anki Desktop for the 50-note v0.1.1 prototype.
+- [x] Deliver the first two Phase 4 bilingual batches, a private beta and a resume checkpoint. [Phase 4 report](reports/coverage/phase-4-n3-enrichment.md)
+- [ ] Continue Phase 4 from batch-03, work through the sense-evidence queue and separately reconcile recovery and level conflicts.
+- [ ] Phase 6: Complete full human linguistic QA and Desktop Japanese TTS playback. The owner deferred the playback check from Phase 4.
 - [ ] Apply canonical normalization to subsequent levels in order N4 → N5 → N2 after the N3 milestone. Keep N1 comparison-only.
 - [ ] P4: Enrich EN/VI glosses and sense-aligned examples. Review in small batches, N3 then N4 then N5 then N2. N1 is deferred.
 - [ ] P5: Implement Anki model, native Japanese TTS, optional kana/listening cards, stable GUIDs and exports.

@@ -1,0 +1,20 @@
+{
+  "front_groups_rendered": {
+    "kanji": 2,
+    "kana": 6,
+    "listening": 6,
+    "mixed_visual": 0
+  },
+  "redundant_kana_blocked": 25,
+  "reading_and_sentence_tts_tags_checked": 257,
+  "prototype_guids_preserved": 50,
+  "new_default_cards_on_update": 207,
+  "card_ids_due_and_fsrs_preserved": 57,
+  "review_logs_preserved": 57,
+  "optional_and_legacy_preferences_preserved": 5,
+  "fresh_apkg_notes": 257,
+  "fresh_tsv_notes": 257,
+  "default_cards_per_fresh_import": 257,
+  "apkg_tsv_semantic_equivalence": true,
+  "desktop_tts_playback": "pending_phase6"
+}

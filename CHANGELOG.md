@@ -1,5 +1,8 @@
 # Changelog
 ## Unreleased
+- Added the partial N3 Phase 4 private beta v0.2.0-beta.1 with 207 new bilingual senses, 50 preserved prototype notes and a resumable audit queue.
+- Preserved the owner-approved Ocean & Ember model. The GUID-keyed update TSV leaves local tags and preferences unmapped. The fresh-profile APKG retains project priority tags.
+- Recorded the owner's Phase 3 merge and Desktop prototype experience approval. Desktop TTS playback and human linguistic QA remain on the Phase 6 checklist.
 - Remediated JVD-007–009 in the Phase 3 N3 v0.1.1 handoff. Added per-gloss source adjudication, reviewed merges and splits, baseline identity reports and export collision validation.
 - Updated the 50-note prototype with AI-reviewed sense-specific examples, Vietnamese grammar labels, distinct おろす cues, optional Listening and an APKG for fresh profiles. The TSV update path preserves registered GUIDs, review history and existing Kana preferences.
 - Phase 0 governance, source manifest, proposed lexical schema, reproducible archive audit scaffold and initial tests.

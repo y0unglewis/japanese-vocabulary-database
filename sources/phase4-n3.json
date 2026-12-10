@@ -1,0 +1,19 @@
+{
+  "version": "0.2.0-beta.1",
+  "develop_checkpoint": "4119b2678ce541e9fa117736811c405781f15aa8",
+  "phase3_checkpoint": "1db12fd29fbf1f064da09c379a18010932b98d68",
+  "phase3_bundle": {
+    "filename": "JLPT_Phase_3_N3_v0.1.1.zip",
+    "sha256": "4eae25a64096c700d8276ceb1f7bd5e21f6c529236564bd88720518c71baa52b"
+  },
+  "prototype_tsv": {
+    "bytes": 32820,
+    "sha256": "211f6f5fc3bda46ebc76dc63a00bfd442977dc1592dc557f0507a776521807c2"
+  },
+  "prototype_apkg": {
+    "bytes": 72433,
+    "sha256": "acf2962df746dcde4ee1e2d4ff430b255dbf3fc2ac097f28c73334592c6d25c0"
+  },
+  "owner_desktop_prototype": "import_and_study_experience_accepted",
+  "desktop_tts_playback": "pending_phase6"
+}

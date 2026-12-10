@@ -75,16 +75,16 @@ def collect_notes(collection) -> dict:
     return result
 
 
-def assert_default_notes(collection, tsv: Path) -> dict:
+def assert_default_notes(collection, tsv: Path, expected_count: int = PROTOTYPE_SIZE) -> dict:
     _, rows = read_tsv(tsv)
     notes = collect_notes(collection)
-    if (len(notes) != PROTOTYPE_SIZE or set(notes) != {row[0] for row in rows}
+    if (len(notes) != expected_count or len(rows) != expected_count or set(notes) != {row[0] for row in rows}
             or any([card.ord for card in note.cards()] != [0] for note in notes.values())):
-        raise ValueError("Expected 50 original GUIDs with 50 Kanji cards and no default optional cards")
+        raise ValueError(f"Expected {expected_count} unique GUIDs and one Kanji card per note")
     return notes
 
 
-def export_apkg(tsv: Path, output: Path) -> None:
+def export_apkg(tsv: Path, output: Path, expected_count: int = PROTOTYPE_SIZE) -> None:
     from anki.collection import Collection
     from anki.import_export_pb2 import ExportAnkiPackageOptions, ExportLimit
 
@@ -95,13 +95,13 @@ def export_apkg(tsv: Path, output: Path) -> None:
         try:
             configure_model(collection)
             import_tsv(collection, tsv)
-            assert_default_notes(collection, tsv)
+            assert_default_notes(collection, tsv, expected_count)
             exported = collection.export_anki_package(
                 out_path=str(output.resolve()), options=ExportAnkiPackageOptions(),
                 limit=ExportLimit(deck_id=collection.decks.id(DECK)),
             )
-            if exported != PROTOTYPE_SIZE:
-                raise ValueError(f"Anki exported {exported} cards instead of 50")
+            if exported != expected_count:
+                raise ValueError(f"Anki exported {exported} cards instead of {expected_count}")
         finally:
             collection.close()
 

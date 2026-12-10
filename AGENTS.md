@@ -27,3 +27,8 @@
 - Priority is independent of lexical identity, JLPT level and Anki GUID; preserve scheduled reviews and learning progress. Apply priority to new-card introduction only.
 - The owner cancelled third-party outreach on 2026-12-09. Use independently available public sources with verified terms. The Phase 3 prompt supersedes the prior contact task and addendum. Continue normalization when official evidence is unavailable.
 - Phase 3 covers N3 canonical staging, a 50-item AI-reviewed prototype and reproducible handoff. Production release requires human QA and desktop Japanese TTS verification. Start bulk Vietnamese enrichment in its own phase after staging review.
+
+## Phase 4 owner acceptance (2026-12-10)
+
+- The owner merged PR #3 and accepted the v0.1.1 prototype import and study experience on Anki Desktop. Keep the Ocean & Ember note model and template order in the private N3 beta.
+- Desktop TTS playback and full human linguistic QA remain Phase 6 gates. Phase 4 may proceed with AI semantic review and disposable Anki backend checks. Record partial checkpoints and keep held senses out of the beta.
