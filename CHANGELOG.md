@@ -1,5 +1,7 @@
 # Changelog
 ## Unreleased
+- Packaged 2,324 admitted N3 notes into a complete study APKG and 42 unit APKGs. The mapping covers 230 matches across 18 Irodori lessons and 2,094 notes across 24 original self-study units.
+- Preserved Beta.4 card templates, note content, provenance and GUIDs. Verified full and partial imports, repeat import and the tagless TSV update in disposable Anki profiles. Kept the study staging decision separate from Phase 6 and the batch-30 backlog.
 - Added 289 reviewed N3 notes in private beta v0.2.0-beta.4 and kept all 2,035 accepted Beta.3 note rows and GUIDs. The deck contains 2,324 notes.
 - Recorded 92 source-to-existing sense associations and 143 sense-supported other-level candidates, with original identities, qualified evidence and remaining blockers preserved.
 - Added narrowly scoped grammar and lexical binding validation, per-sense held decisions, a separate evidence backlog and repeated Anki update QA from all four baselines.

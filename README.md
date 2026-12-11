@@ -2,7 +2,7 @@
 
 Japanese-only vocabulary for JLPT N5–N1, with English and Vietnamese meanings, sense-aligned examples and Anki exports. This is an unofficial study resource, not an official JLPT syllabus.
 
-**Status** — Ocean & Ember N3 private beta v0.2.0-beta.4 has 2,324 notes. The original bilingual queue is complete and Phase 4 held evidence review continues. The active build order is N3 → N4 → N5 → N2. N1 is deferred and used for comparison only.
+**Status** — Ocean & Ember N3 has a study edition with 2,324 reviewed Beta.4 notes across 42 lessons and self-study units. Outstanding evidence reviews stay in the Phase 4 backlog. The active build order is N3 → N4 → N5 → N2. N1 is deferred and used for comparison only.
 
 ## Workflow
 Read AGENTS.md, TASKS.md, DATA_SOURCES.md, DATA_SCHEMA.md and DATA_QUALITY.md before changing data. Place the two ZIPs named in `sources/manifest.json` under `data/raw/`. Verify the ZIPs, acquire the pinned Bebop snapshots, and build local staging with Python 3.11 or newer.
@@ -23,6 +23,8 @@ The build uses local files and the pinned hashes in the manifest. Use `--shareab
 Phase 2 produces per-level staging JSON and coverage reports. The Phase 3 v0.1.1 handoff adds canonical N3 entries and senses, two registry copies, review reports and the 50-note TSV with native Japanese Anki TTS templates. A separate APKG supports fresh-profile import. [Reproduce Phase 3](N3_REPRODUCING.md) · [Independent review report](reports/coverage/phase-3-n3-remediation.md) · [Anki import guide](prototypes/n3/IMPORT.md)
 
 The Phase 4 handoff includes the enriched N3 dataset, held-sense decisions and evidence, identity associations, and Anki exports for a new profile or a GUID-based update. [Beta.4 results](reports/coverage/phase-4-n3-beta4.md) · [Beta import and update](N3_BETA_IMPORT.md) · [Phase 4 replay](N3_BETA_REPRODUCING.md)
+
+The N3 study edition provides a complete APKG, one APKG per unit and a GUID-keyed tagless update for existing profiles. Its first 18 units follow confirmed lesson matches from Irodori Pre-Intermediate. Its 24 self-study units cover supplemental vocabulary. [Study import and rebuild](N3_STUDY_IMPORT.md) · [Study staging report](reports/coverage/phase-4-n3-study.md)
 
 ## Licensing
 See NOTICE.md. Upstream data terms apply. Code licensing is pending owner approval. No textbook scans or unapproved datasets are redistributed.

@@ -18,9 +18,11 @@
 - [x] Complete batches 11–17 from Beta.2. Review 338 P4 and 462 unranked senses, admit 795 and record five editorial holds.
 - [x] Re-screen 2,669 held decisions, resolve 25 through batches 18–19 and verify the cumulative Beta.3 handoff against all 1,215 Beta.2 notes. [Beta.3 results](reports/coverage/phase-4-n3-beta3.md)
 - [x] Deliver the Beta.4 checkpoint for batches 20–29. Preserve 2,035 Beta.3 notes, add 289 reviewed N3 notes, associate 92 source identities with existing senses and record 143 sense-supported other-level candidates. [Beta.4 report](reports/coverage/phase-4-n3-beta4.md)
-- [ ] Resume batch-30 with the outstanding individual reviews and source gaps in the Beta.4 held evidence backlog. Continue N3 before requesting owner closure. The exact next sense and evidence references are in the checkpoint.
+- [x] Package the 2,324 admitted Beta.4 notes for N3 study with a complete APKG, one APKG per lesson or self-study unit, tagless TSV update and a verified ZIP. [Study staging report](reports/coverage/phase-4-n3-study.md)
+- [ ] Obtain owner approval of the N3 study staging milestone before N4.
+- [ ] Retain the 2,120 outstanding reviews and reopen conditions at batch-30 for further N3 evidence work. Study staging can proceed with the admitted subset.
 - [ ] Phase 6: Complete full human linguistic QA and Desktop Japanese TTS playback. The owner deferred the playback check from Phase 4.
-- [ ] Apply canonical normalization to subsequent levels in order N4 → N5 → N2 after the N3 milestone. Keep N1 comparison-only.
+- [ ] Apply canonical normalization to subsequent levels in order N4 → N5 → N2 after owner approval of N3 study staging. Keep N1 comparison-only.
 - [ ] P4: Enrich EN/VI glosses and sense-aligned examples. Review in small batches, N3 then N4 then N5 then N2. N1 is deferred.
 - [ ] P5: Implement Anki model, native Japanese TTS, optional kana/listening cards, stable GUIDs and exports.
 - [ ] P6: Run quality gates, human linguistic QA, clean profile import and reimport test; confirm no progress loss.
