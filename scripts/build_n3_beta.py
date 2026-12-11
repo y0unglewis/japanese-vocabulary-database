@@ -12,7 +12,8 @@ from scripts.build_n3 import load_json
 from scripts.collect_bebop import ROOT
 from scripts.n3_anki import read_tsv
 from scripts.n3_beta_enrichment import curate
-from scripts.n3_beta_held import build_held_audit
+from scripts.n3_beta_evidence import GROUP_ORDER, adjudication_records, evidence_checkpoints
+from scripts.n3_beta_held import build_held_audit, form_keys, pinned_dictionary
 from scripts.n3_beta_inputs import read_baseline, read_predecessor
 from scripts.n3_beta_reports import (compare_level_fronts, decision_for, make_sense_queue, recovery_dispositions,
                                     sort_card, source_dispositions, summarize)
@@ -62,15 +63,29 @@ def export_update_tsv(tagged: Path, output: Path) -> None:
         csv.writer(stream, delimiter="\t", lineterminator="\n").writerows(row[:-1] for row in rows)
 
 
+def add_recovery_assessments(curation: Path, recovery: list, annotations: list) -> None:
+    reviews = load_json(curation / "recovery-assessments.json")
+    for group, items, id_field in (("held_pairs", [item for item in recovery if item["disposition"] == "held"], "pair_id"),
+                                   ("annotations", annotations, "row_id")):
+        if set(reviews[group]) != {item[id_field] for item in items}:
+            raise ValueError(f"Recovery assessments do not reconcile for {group}")
+        for item in items:
+            item["held_evidence_review"] = reviews[group][item[id_field]]
+
+
 def build(output: Path, baseline: dict, curation: Path, baseline_tsv: Path, previous: dict | None,
           predecessor: dict) -> dict:
     from jsonschema import Draft202012Validator
 
-    cards, holds, batches, hold_history = curate(curation, baseline)
+    cards, holds, batches, hold_history, adjudications = curate(curation, baseline, predecessor)
     entries = baseline["entries"]
     senses = baseline["by_sense"]
     for sense in senses.values():
         sense["enrichment"] = decision_for(sense, cards, holds)
+        judgment = adjudications.get(sense["sense_id"], {})
+        if judgment.get("outcome") == "resolved_to_existing":
+            sense["enrichment"] = {"status": "resolved_to_existing", "batch": judgment["batch"],
+                                   "reason": judgment["reason"], "association": judgment["association"]}
         if sense["enrichment"]["status"] == "eligible_beta":
             sense["vi_glosses"] = [sense["enrichment"]["meanings"]["vi"]]
         if (sense["exam_evidence"] != {"official_exam": None, "official_sample": None}
@@ -88,6 +103,9 @@ def build(output: Path, baseline: dict, curation: Path, baseline_tsv: Path, prev
     conflict_ids = {item["sense_id"] for item in baseline["conflicts"]}
     queue = make_sense_queue(entries, collision_groups, conflict_ids)
     rows, fragments = source_dispositions(baseline, senses)
+    held_records, adjudication_summary = adjudication_records(baseline, predecessor, adjudications)
+    still_held = [row for row in held_records if row["outcome"] == "still_held"]
+    remaining_individual = [row for row in still_held if row["method"] == "evidence_comparison_only"]
     for batch in batches:
         selected = [item for item in approved if item["batch"] == batch["batch"]]
         deferred = hold_history.get(batch["batch"], {})
@@ -111,6 +129,7 @@ def build(output: Path, baseline: dict, curation: Path, baseline_tsv: Path, prev
         "desktop_prototype": baseline["pin"]["owner_desktop_prototype"],
         "desktop_tts_playback": baseline["pin"]["desktop_tts_playback"],
         "batches": batches,
+        "held_adjudication": adjudication_summary,
         "licensed_front_inventory": {name: len(groups) for name, groups in collision_groups.items()},
         "beta_groups_requiring_cues": {name: len(groups) for name, groups in front_audit["surface_groups_requiring_cues"].items()},
         "beta_redundant_kana_suppressed": len(front_audit["redundant_kana_suppressed"]),
@@ -122,7 +141,13 @@ def build(output: Path, baseline: dict, curation: Path, baseline_tsv: Path, prev
                   "sense_decisions": "reports/sense-queue.jsonl",
                   "next_stage": "bilingual_enrichment" if remaining else "held_evidence_review",
                   "next_sense_id": remaining[0]["sense_id"] if remaining else None,
-                  "next_by_priority": dict(Counter(item["priority"] or "unknown" for item in remaining))}
+                  "next_by_priority": dict(Counter(item["priority"] or "unknown" for item in remaining)),
+                  "held_adjudication": {"path": "reports/held-adjudication.jsonl", "baseline_held": len(held_records),
+                                        **evidence_checkpoints(held_records, predecessor),
+                                        "next_individual_sense_id": min(remaining_individual, key=lambda row: (
+                                            GROUP_ORDER.index(row["queue"]), sort_card(senses[row["sense_id"]])
+                                        ))["sense_id"] if remaining_individual else None,
+                                        "outstanding_by_queue": dict(Counter(row["queue"] for row in remaining_individual))}}
     verify_resume(predecessor["checkpoint"], checkpoint)
     if previous is not None:
         verify_resume(previous, checkpoint)
@@ -134,9 +159,17 @@ def build(output: Path, baseline: dict, curation: Path, baseline_tsv: Path, prev
     (canonical / "identity-registry.json").write_bytes(baseline["registry_bytes"])
     json_lines(canonical / "enriched-beta-senses.jsonl", [{"entry_id": item["entry_id"], "sense_id": item["sense_id"],
                 "anki_guid": item["anki_guid"], **senses[item["sense_id"]]["enrichment"]} for item in approved])
+    if not predecessor["enriched_rows"] <= set((canonical / "enriched-beta-senses.jsonl").read_bytes().splitlines()):
+        raise ValueError("An accepted predecessor canonical enriched row changed")
     write_json(reports / "checkpoint.json", checkpoint)
     json_lines(reports / "sense-queue.jsonl", queue)
     json_lines(reports / "held-senses.jsonl", [item for item in queue if item["status"].startswith("held_")])
+    json_lines(reports / "held-adjudication.jsonl", held_records)
+    json_lines(reports / "held-evidence-backlog.jsonl", still_held)
+    json_lines(reports / "cross-level-handoff.jsonl",
+               [row for row in held_records if row["outcome"] == "supported_other_level_candidate"])
+    json_lines(reports / "identity-associations.jsonl",
+               [row["assessment"]["association"] for row in held_records if row["outcome"] == "resolved_to_existing"])
     if not remaining:
         held_audit, held_summary = build_held_audit(baseline, curation, holds, hold_history)
         if held_summary["remaining"] != {state: count for state, count in summary["sense_dispositions"].items()
@@ -148,10 +181,13 @@ def build(output: Path, baseline: dict, curation: Path, baseline_tsv: Path, prev
     json_lines(reports / "gloss-fragments-to-review.jsonl", fragments)
     json_lines(reports / "evidence-review-log.jsonl", [{"sense_id": item["sense_id"], "proof": senses[item["sense_id"]]["enrichment"]["proof"],
                                                       "review": item["review"]} for item in approved])
-    json_lines(reports / "recovery-cases.jsonl", recovery_dispositions(baseline["recovery"]))
-    json_lines(reports / "reading-annotations.jsonl", [
+    recovery = recovery_dispositions(baseline["recovery"])
+    annotations = [
         {**row, "phase4_status": ("n3_form_already_represented" if row["disposition"] == "already_represented"
-                                  else "held_n3_evidence")} for row in baseline["annotations"]])
+                                  else "held_n3_evidence")} for row in baseline["annotations"]]
+    add_recovery_assessments(curation, recovery, annotations)
+    json_lines(reports / "recovery-cases.jsonl", recovery)
+    json_lines(reports / "reading-annotations.jsonl", annotations)
     json_lines(reports / "level-conflicts.jsonl", [
         {**item, "phase4_status": "level_estimates_preserved", "sense_gate": senses[item["sense_id"]]["enrichment"]["status"]}
         for item in baseline["conflicts"]])
@@ -168,6 +204,8 @@ def build(output: Path, baseline: dict, curation: Path, baseline_tsv: Path, prev
         predecessor_tsv = Path(directory) / "predecessor.tsv"
         predecessor_tsv.write_bytes(predecessor["update_tsv"])
         verify_export(prototype / BETA_TSV, predecessor_tsv, approved)
+        if not set(predecessor["update_tsv"].splitlines()) <= set((prototype / BETA_TSV).read_bytes().splitlines()):
+            raise ValueError("An accepted predecessor TSV row changed at the byte level")
     write_json(output / "summary.json", summary)
     return summary
 
@@ -187,6 +225,8 @@ def main() -> None:
         parser.error("choose a fresh output directory")
     baseline = read_baseline(args.phase3, args.phase2, args.prototype_tsv, args.prototype_apkg)
     predecessor = read_predecessor(args.previous_beta, baseline["pin"]["previous_beta"], baseline)
+    keys = {key for sense in baseline["by_sense"].values() for key in form_keys(sense)}
+    baseline["beta_dictionary"] = pinned_dictionary(baseline, keys)
     args.out_dir.parent.mkdir(parents=True, exist_ok=True)
     with TemporaryDirectory(dir=args.out_dir.parent) as directory:
         output = Path(directory)

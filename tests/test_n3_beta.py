@@ -5,7 +5,8 @@ from tempfile import TemporaryDirectory
 import unittest
 
 from scripts.build_n3_beta import export_update_tsv, verify_export, verify_resume
-from scripts.n3_beta_enrichment import compile_new_card, verify_claim_review
+from scripts.n3_beta_enrichment import compile_new_card, reviewed_transitivity, verify_claim_review
+from scripts.n3_beta_evidence import compare_claim, verify_binding
 from scripts.n3_beta_held import lexical_state, level_state
 from scripts.n3_beta_inputs import read_predecessor, verify_recovery
 from scripts.n3_beta_reports import compare_level_fronts, decision_for
@@ -94,6 +95,84 @@ class Phase4BetaTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "one exact dictionary sense"):
             verify_claim_review(row, dictionary, {**claim, "claim_sha256": review_digest(row)})
 
+    def test_grammar_review_can_override_valency_without_mutating_the_pin(self):
+        sense, draft, staging = fixture()
+        proof, = sense["source_claims"]
+        grammar = {"sense_id": sense["sense_id"], "jmdict": [123, 1], "row_id": proof["row_id"],
+                   "claim_sha256": review_digest(proof), "previous_transitivity": "transitive",
+                   "transitivity": "intransitive", "basis": "independent_dictionary_classification",
+                   "reference": {"publisher": "Fixture dictionary", "locator": "identified sense",
+                                 "url": "https://example.org/dictionary", "use": "reference_only"},
+                   "reason": "An independent grammar label was recorded for this sense."}
+        self.assertEqual(reviewed_transitivity(sense, proof, grammar, "Reviewed construction."), "intransitive")
+        self.assertEqual(sense["transitivity"], "transitive")
+        with self.assertRaisesRegex(ValueError, "original lexical claim"):
+            reviewed_transitivity(sense, proof, {**grammar, "jmdict": [123, 2]}, "Reviewed construction.")
+
+    def test_predicative_exception_requires_both_licensed_example_locators(self):
+        sense, draft, staging = fixture()
+        proof, = sense["source_claims"]
+        sense["transitivity"] = None
+        sense["example_candidates"] = [{"row_id": proof["row_id"], "license_status": "verified",
+                                        "source": {"japanese": {"id": 1}, "english": {"id": 2}}}]
+        grammar = {"sense_id": sense["sense_id"], "jmdict": [123, 1], "row_id": proof["row_id"],
+                   "claim_sha256": review_digest(proof), "previous_transitivity": None, "transitivity": None,
+                   "basis": "lexicalized_potential_predicate",
+                   "reference": {"publisher": "Fixture", "locator": "evaluative predicate",
+                                 "url": "https://example.org/dictionary", "use": "reference_only"},
+                   "reason": "The lexicalized potential is used evaluatively.",
+                   "construction_example": {"japanese": 1, "english": 2}}
+        self.assertIsNone(reviewed_transitivity(sense, proof, grammar, "Evaluative predicate in this use."))
+        with self.assertRaisesRegex(ValueError, "rights-verified construction"):
+            reviewed_transitivity(sense, proof, {**grammar, "construction_example": {"japanese": 1, "english": 3}},
+                                  "Evaluative predicate in this use.")
+
+    def test_level_claim_keeps_qualifiers_and_rejects_competing_full_targets(self):
+        source = {"row_id": "source:N4:1", "level": "N4", "pos": ["n"], "jmdict": None,
+                  "comparison_key": ["例", "れい"], "provenance": {"source_id": "openjlpt"},
+                  "en_glosses": ["case (legal)"]}
+        legal = {"entry_id": 123, "ordinal": 1, "pos": ["noun (common)"], "glosses": ["case (legal)"]}
+        travel = {**legal, "ordinal": 2, "glosses": ["case (for travel)"]}
+        result = compare_claim(source, [travel, legal])
+        self.assertEqual(result["single_verified_sense"], [123, 1])
+        self.assertEqual(result["options"][0]["open_fragment_positions"], [[1, 1]])
+        self.assertIsNone(compare_claim(source, [legal, {**legal, "ordinal": 3}])["single_verified_sense"])
+        self.assertIsNone(compare_claim({**source, "pos": ["adj-na"]}, [legal])["single_verified_sense"])
+
+    def test_lexical_binding_keeps_the_source_identity_and_checks_every_fragment(self):
+        sense, draft, staging = fixture()
+        proof, = sense["source_claims"]
+        proof.update(disposition="source_sense_pending",
+                     gloss_claims=[{"position": 1, "parts": [{"status": "unassigned"}]}])
+        candidate = {**sense["dictionary"], "glosses": ["to close"]}
+        sense["dictionary"] = None
+        stage = {**staging[proof["row_id"]], "row_id": proof["row_id"], "pos": ["v1"],
+                 "comparison_key": ["閉める", "しめる"], "en_glosses": ["to shut"],
+                 "jmdict": {"entry_id": 123, "sense_index": 1}, "provenance": {"source_id": "openjlpt"}}
+        binding = {"sense_id": sense["sense_id"], "row_id": proof["row_id"], "jmdict": [123, 1],
+                   "claim_sha256": review_digest(proof), "reason": "To shut a door is to close it.",
+                   "equivalences": [{"field": 1, "part": 1, "dictionary_gloss": "to close", "reason": "Same action."}]}
+        dictionary = {tuple(stage["comparison_key"]): [candidate]}
+        self.assertEqual(verify_binding(sense, stage, binding, dictionary), candidate)
+        card = compile_new_card(draft, review_for(draft), sense, {proof["row_id"]: stage}, "batch-24",
+                                binding=binding, dictionary_index=dictionary)
+        self.assertEqual(card["anki_guid"], sense["anki_guid"])
+        self.assertIsNone(sense["dictionary"])
+        with self.assertRaisesRegex(ValueError, "every fragment"):
+            verify_binding(sense, stage, {**binding, "equivalences": []}, dictionary)
+        with self.assertRaisesRegex(ValueError, "original pinned N3"):
+            verify_binding(sense, {**stage, "level": "N4"}, binding, dictionary)
+        target = {"sense_id": "target", "forms": [{"expression": "閉める", "reading_key": "しめる",
+                                                  "n3_evidence_status": "licensed_source"}]}
+        variant = {**binding, "target_sense_id": "target",
+                   "variant": {"target_pair": ["閉める", "しめる"],
+                               "reference": {"publisher": "Fixture", "locator": "verified kana form",
+                                             "use": "reference_only", "url": "https://example.org/dictionary"}}}
+        self.assertEqual(verify_binding(sense, {**stage, "comparison_key": ["しめる", "しめる"]},
+                                        variant, dictionary, target), candidate)
+        with self.assertRaisesRegex(ValueError, "same reading"):
+            verify_binding(sense, {**stage, "comparison_key": ["しめた", "しめた"]}, variant, dictionary, target)
+
     def test_held_audit_keeps_dictionary_candidates_separate_from_level_support(self):
         self.assertEqual(lexical_state(set(), set(), []), "no_compatible_dictionary_form")
         self.assertEqual(lexical_state({(1, 1), (1, 2)}, set(), []), "competing_dictionary_senses")
@@ -172,9 +251,13 @@ class Phase4BetaTests(unittest.TestCase):
             archive = write_verified_zip({"reports/checkpoint.json": json.dumps(checkpoint).encode(),
                                           "summary.json": b'{"beta_notes": 1}',
                                           "canonical/identity-registry.json": b"registry bytes",
+                                          "canonical/enriched-beta-senses.jsonl": b'{"sense_id":"existing"}\n',
+                                          "reports/sense-queue.jsonl": b'{"sense_id":"existing","status":"eligible_beta"}\n',
+                                          "reports/held-evidence-audit.jsonl": b"",
                                           "anki/Ocean_Ember_N3_Beta.tsv": b"pinned update"}, path)
             pin = {**archive, "filename": path.name, "version": checkpoint["version"], "commit": "approved"}
-            baseline = {"registry_bytes": b"registry bytes", "bundle": {"sha256": "phase3"}}
+            baseline = {"registry_bytes": b"registry bytes", "bundle": {"sha256": "phase3"},
+                        "by_sense": {"existing": {}}}
             result = read_predecessor(path, pin, baseline)
             self.assertEqual((result["notes"], result["update_tsv"]), (1, b"pinned update"))
             with self.assertRaisesRegex(ValueError, "exact accepted"):

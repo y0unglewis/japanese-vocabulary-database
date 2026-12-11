@@ -1,0 +1,78 @@
+{
+  "front_groups_rendered": {
+    "kanji": 17,
+    "kana": 69,
+    "listening": 77,
+    "mixed_visual": 6
+  },
+  "redundant_kana_blocked": 235,
+  "reading_and_sentence_tts_tags_checked": 2324,
+  "fresh_apkg_notes": 2324,
+  "fresh_tsv_notes": 2324,
+  "default_cards_per_fresh_import": 2324,
+  "apkg_tsv_semantic_equivalence": true,
+  "tsv_sha256": {
+    "Ocean_Ember_N3_Beta.tsv": "45059aed5597963a36260e1d9d91dc4a88c7e2d5abd652349a24045908b3acdf",
+    "Ocean_Ember_N3_Beta_Fresh.tsv": "e456a61960bdcfa40e73456acb11235a7937dc888ceba083a04ba5c37ef5b8c8"
+  },
+  "sqlite_integrity": "passed",
+  "upgrades": {
+    "v0.1.1": {
+      "prior_guids_preserved": 50,
+      "new_default_cards_on_update": 2274,
+      "card_ids_due_and_fsrs_preserved": 57,
+      "review_logs_preserved": 57,
+      "optional_and_legacy_preferences_preserved": 5,
+      "same_tsv_reimport_verified": true,
+      "managed_tags": {
+        "notes_checked": 2324,
+        "notes_tagged": 2274,
+        "priority_conflicts_preserved": 1,
+        "dry_run_and_second_apply_verified": true
+      }
+    },
+    "v0.2.0-beta.1": {
+      "prior_guids_preserved": 257,
+      "new_default_cards_on_update": 2067,
+      "card_ids_due_and_fsrs_preserved": 272,
+      "review_logs_preserved": 272,
+      "optional_and_legacy_preferences_preserved": 9,
+      "same_tsv_reimport_verified": true,
+      "managed_tags": {
+        "notes_checked": 2324,
+        "notes_tagged": 2067,
+        "priority_conflicts_preserved": 1,
+        "dry_run_and_second_apply_verified": true
+      }
+    },
+    "v0.2.0-beta.2": {
+      "prior_guids_preserved": 1215,
+      "new_default_cards_on_update": 1109,
+      "card_ids_due_and_fsrs_preserved": 1234,
+      "review_logs_preserved": 1234,
+      "optional_and_legacy_preferences_preserved": 11,
+      "same_tsv_reimport_verified": true,
+      "managed_tags": {
+        "notes_checked": 2324,
+        "notes_tagged": 1109,
+        "priority_conflicts_preserved": 1,
+        "dry_run_and_second_apply_verified": true
+      }
+    },
+    "v0.2.0-beta.3": {
+      "prior_guids_preserved": 2035,
+      "new_default_cards_on_update": 289,
+      "card_ids_due_and_fsrs_preserved": 2058,
+      "review_logs_preserved": 2058,
+      "optional_and_legacy_preferences_preserved": 13,
+      "same_tsv_reimport_verified": true,
+      "managed_tags": {
+        "notes_checked": 2324,
+        "notes_tagged": 289,
+        "priority_conflicts_preserved": 1,
+        "dry_run_and_second_apply_verified": true
+      }
+    }
+  },
+  "desktop_tts_playback": "pending_phase6"
+}

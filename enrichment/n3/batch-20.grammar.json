@@ -1,0 +1,101 @@
+[
+  {
+    "sense_id": "jvd-s-a891240e0269519aab73d3a00676948b",
+    "row_id": "bebop-extension:N3:1911",
+    "jmdict": [
+      1607180,
+      1
+    ],
+    "claim_sha256": "fda36e08e4d1c54c959529f1f7147c30dfd0335e6e36446b5e886e7ee24fc4a9",
+    "previous_transitivity": null,
+    "transitivity": null,
+    "basis": "lexicalized_potential_predicate",
+    "reference": {
+      "publisher": "Shogakukan Nihon Kokugo Daijiten",
+      "locator": "使える sense ②",
+      "url": "https://kotobank.jp/word/%E4%BD%BF%E3%81%88%E3%82%8B-570818",
+      "use": "reference_only"
+    },
+    "reason": "The entry separates lexical usefulness from ability. The licensed example establishes the evaluative predicate. No distinct object classification is supplied for this construction.",
+    "construction_example": {
+      "japanese": 9464154,
+      "english": 251056
+    }
+  },
+  {
+    "sense_id": "jvd-s-b9736497cac45cdd875808b3670311ff",
+    "row_id": "bebop-extension:N3:2110",
+    "jmdict": [
+      1309440,
+      1
+    ],
+    "claim_sha256": "1e1d064e3b8cc1920b24d9060f6ea0a73fa1b8a6c20ffcbdbb27e14c264aad61",
+    "previous_transitivity": null,
+    "transitivity": "intransitive",
+    "basis": "independent_dictionary_classification",
+    "reference": {
+      "publisher": "Shogakukan Nihon Kokugo Daijiten",
+      "locator": "思える first entry",
+      "url": "https://kotobank.jp/word/%E6%80%9D%E3%81%88%E3%82%8B-454774",
+      "use": "reference_only"
+    },
+    "reason": "The spontaneous-impression meaning is classified as ichidan intransitive. An adjectival complement describes the subject as perceived by an experiencer."
+  },
+  {
+    "sense_id": "jvd-s-452021117b395ac3a83902622b0d7496",
+    "row_id": "bebop-extension:N3:2628",
+    "jmdict": [
+      1981950,
+      1
+    ],
+    "claim_sha256": "850ce8e73de6efa065a3b86d2f6edfbe0df96ecc7423fe805462e7d03ec527df",
+    "previous_transitivity": null,
+    "transitivity": "intransitive",
+    "basis": "independent_dictionary_classification",
+    "reference": {
+      "publisher": "English Wiktionary contributors",
+      "locator": "愛し合う Japanese verb, revision 90043990",
+      "url": "https://en.wiktionary.org/w/index.php?title=%E6%84%9B%E3%81%97%E5%90%88%E3%81%86&oldid=90043990",
+      "use": "CC-BY-SA-4.0"
+    },
+    "reason": "The reciprocal sense has an explicit intransitive godan classification. A plural subject supplies the participants."
+  },
+  {
+    "sense_id": "jvd-s-965d242a19835773ae5ee00bb5c50344",
+    "row_id": "openjlpt:N3:322",
+    "jmdict": [
+      1215790,
+      1
+    ],
+    "claim_sha256": "0f2523ac6f9eaf2c0b6186937c2ef1bb3815b61da1b56b84cbb7b5a8879aef92",
+    "previous_transitivity": null,
+    "transitivity": "intransitive",
+    "basis": "independent_dictionary_classification",
+    "reference": {
+      "publisher": "Shogakukan Nihon Kokugo Daijiten",
+      "locator": "関する first entry",
+      "url": "https://kotobank.jp/word/%E9%96%A2%E3%81%99%E3%82%8B-470366",
+      "use": "reference_only"
+    },
+    "reason": "The independently classified suru verb supports an intransitive relation. The topic is marked with に in the sense being taught."
+  },
+  {
+    "sense_id": "jvd-s-bd2c4c74b44c562482fb1d187cb45624",
+    "row_id": "bebop-extension:N3:401",
+    "jmdict": [
+      1175300,
+      5
+    ],
+    "claim_sha256": "dff6975173a1a28dcec46a1ed676be25b81832d6ad4e3b5a1231f8d1b9ff0650",
+    "previous_transitivity": "transitive",
+    "transitivity": "intransitive",
+    "basis": "independent_dictionary_classification",
+    "reference": {
+      "publisher": "Shogakukan Nihon Kokugo Daijiten",
+      "locator": "越す intransitive sense ⑦",
+      "url": "https://kotobank.jp/word/%E8%B6%8A%E3%81%99-501659",
+      "use": "reference_only"
+    },
+    "reason": "The relocation meaning occurs in the intransitive section. The licensed construction confirms a destination with に. This sense-specific evidence resolves the contrary pin label for display."
+  }
+]

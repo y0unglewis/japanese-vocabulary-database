@@ -1,0 +1,566 @@
+[
+  {
+    "sense_id": "jvd-s-700b2997206e55118cbaac994822b3cf",
+    "row_id": "bebop-extension:N3:1651",
+    "jmdict": [
+      1415260,
+      1
+    ],
+    "claim_sha256": "bc103b700527d5ff17f62430cacda62badde8b025eb64fc3cfc2557db8ea98cd",
+    "reason": "The source describes the same prefix function and matches the exact reading and pinned prefix POS.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "prefix for forming ordinal numbers",
+        "reason": "The source describes the same prefix function and matches the exact reading and pinned prefix POS."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-946efab7717a5fc0a09924a7daf14a13",
+    "row_id": "bebop-extension:N3:1256",
+    "jmdict": [
+      1378990,
+      1
+    ],
+    "claim_sha256": "302fe965e586773645f6f4c9ef54285915961a184f3f36ace55f40176261c631",
+    "reason": "The verbal source claim is the action of producing, expressed by the pinned suru noun with an object.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "production",
+        "reason": "The verbal source claim is the action of producing, expressed by the pinned suru noun with an object."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-91b2ef09f3ca5a44aa005b8e593e57c9",
+    "row_id": "openjlpt:N3:800",
+    "jmdict": [
+      2830705,
+      1
+    ],
+    "claim_sha256": "4d16daad10a75d8c4fb93b2aea50119a16371d9e01f9cc7260d86cb9b10dd13d",
+    "reason": "The English definite article supplies no additional sense and the exact form and nominal reading agree.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "body",
+        "reason": "The English definite article supplies no additional sense and the exact form and nominal reading agree."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-40b80945d845576f9179d3a09f6ca1c6",
+    "row_id": "bebop-extension:N3:1767",
+    "jmdict": [
+      1339160,
+      1
+    ],
+    "claim_sha256": "bbdc3e4bea3caa93a7b006bd40dd71e7539d861f26fc04553452331241737d68",
+    "reason": "Japanese soup stock is the food term dashi, supported directly by the paired stock definition at this unique pointer.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "dashi",
+        "reason": "Japanese soup stock is the food term dashi, supported directly by the paired stock definition at this unique pointer."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-5140fc0629a45a5fac9ad3c64007b078",
+    "row_id": "bebop-extension:N3:1951",
+    "jmdict": [
+      1516770,
+      1
+    ],
+    "claim_sha256": "a88dd52e563f05291ee66dd5029ed310778c719f35a916ca1d8265b7836c35e6",
+    "reason": "Without limit refers to carrying out an activity to the extent desired, matching the suffix construction.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "to one's heart's content",
+        "reason": "Without limit refers to carrying out an activity to the extent desired, matching the suffix construction."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-30182dace75e5178af74eed52160d4fd",
+    "row_id": "openjlpt:N3:721",
+    "jmdict": [
+      1339260,
+      1
+    ],
+    "claim_sha256": "ce6ffbe4a137c4557659cdab47becae8bde631f9225e45919ef7d7e8151529bc",
+    "reason": "Graduate from names an educational origin when 出身 follows a school. Come from identifies the person's origin, as in a location.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "one's origin (e.g. city, country, parentage, school)",
+        "reason": "Graduate from names an educational origin when 出身 follows a school."
+      },
+      {
+        "field": 2,
+        "part": 1,
+        "dictionary_gloss": "one's origin (e.g. city, country, parentage, school)",
+        "reason": "Come from identifies the person's origin, as in a location."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-29b5ed797fd254bd87f5f0b6ca432ee5",
+    "row_id": "bebop-extension:N3:2030",
+    "jmdict": [
+      1753790,
+      1
+    ],
+    "claim_sha256": "4026b90f5112370726c0af64a34eaa495e326ee88a3af11bb7afba4217d6b7b3",
+    "reason": "All over the world and throughout the world establish the same worldwide scope.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "throughout the world",
+        "reason": "All over the world and throughout the world establish the same worldwide scope."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-0409f093f65e5e038e4deef19dcce257",
+    "row_id": "bebop-extension:N3:1584",
+    "jmdict": [
+      1180030,
+      1
+    ],
+    "claim_sha256": "fd207cb16f7e70b66e885842c53f5aabc3b3e36ccc3a749a4a79c705c3c677b5",
+    "reason": "To apply expresses the action that the validated suru noun application denotes. To enter means submitting an entry for a competition among the documented applications.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "application",
+        "reason": "To apply expresses the action that the validated suru noun application denotes."
+      },
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "entry (competition, raffle, etc.)",
+        "reason": "To enter means submitting an entry for a competition among the documented applications."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-c70189476f6e560682884246be937288",
+    "row_id": "openjlpt:N3:1097",
+    "jmdict": [
+      1437500,
+      1
+    ],
+    "claim_sha256": "bac3798512b1bce85f3d908e228341c99ba58c793f1f5779be23be1082ef0d6f",
+    "reason": "Applying names the operation of using a policy or rule in the specific case, distinguished by the selected form and POS.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "application (of a rule, law, method, etc.)",
+        "reason": "Applying names the operation of using a policy or rule in the specific case, distinguished by the selected form and POS."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-34a8bb1b66f65185a8497dab289d7dce",
+    "row_id": "bebop-extension:N3:2050",
+    "jmdict": [
+      1320900,
+      1
+    ],
+    "claim_sha256": "ced94e1ef096a2be93984e2da2e028169da3f9f70d2592f4420d2962c5b41f1d",
+    "reason": "The source uses the possessor made explicit in the exact pinned definition.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "(one's parents') home",
+        "reason": "The source uses the possessor made explicit in the exact pinned definition."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-1d0fe46808f75eac8cc9ac138c1aab91",
+    "row_id": "bebop-extension:N3:1397",
+    "jmdict": [
+      1329740,
+      1
+    ],
+    "claim_sha256": "6d6429c5556fa8bcc040691aa01ef55a20489d2bd5c4c0dad0dccd04f495ca70",
+    "reason": "Exam abbreviates examination and the pinned example scope suits the exact compound.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "taking an examination (esp. for entrance to a school or university)",
+        "reason": "Exam abbreviates examination and the pinned example scope suits the exact compound."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-c51adeae318f5400934fa74f5a4dee9d",
+    "row_id": "bebop-extension:N3:2073",
+    "jmdict": [
+      1402820,
+      1
+    ],
+    "claim_sha256": "b67f930e38cd350a58022d6decc08465b45ec9c1ce3b5d9594812101963dbd72",
+    "reason": "Sending electronically is transmission in the source's communication context, supported by sending at the exact form.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "transmission",
+        "reason": "Sending electronically is transmission in the source's communication context, supported by sending at the exact form."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-6f3cf7bff53259448268544629854d51",
+    "row_id": "openjlpt:N3:1422",
+    "jmdict": [
+      1513060,
+      1
+    ],
+    "claim_sha256": "52129125d2bef978ab6147edbad0468f9832ed2c38b320289796aab5df89b3eb",
+    "reason": "Box lunch is the English label for the bento displayed by this Japanese noun.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "Japanese box lunch",
+        "reason": "Box lunch is the English label for the bento displayed by this Japanese noun."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-aa97d621919b5082b476cfb672a74a7f",
+    "row_id": "openjlpt:N3:287",
+    "jmdict": [
+      1242970,
+      1
+    ],
+    "claim_sha256": "1c1543c6ce476cb07b6b38243e3d63c5050d9b594729094cce99f8ea63dc7567",
+    "reason": "Rich man refers to a wealthy person. The exact Japanese noun supports the broader category without gender marking.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "rich person",
+        "reason": "Rich man refers to a wealthy person. The exact Japanese noun supports the broader category without gender marking."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-e97c7866087654858f2f77cde346fbf9",
+    "row_id": "bebop-extension:N3:2112",
+    "jmdict": [
+      1720370,
+      1
+    ],
+    "claim_sha256": "b5254789ed57ba5fc3965b2400efc0edbf56adc1f891f20c39c7827ad3933222",
+    "reason": "Item and article are equivalent referents for something unused. The adjectival label is available in the genitive modifying construction, while the object gloss is unchanged.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "brand-new article",
+        "reason": "Item and article are equivalent referents for something unused."
+      },
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "brand-new article",
+        "reason": "The adjectival label is available in the genitive modifying construction, while the object gloss is unchanged."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-07dd36946d0357a38482d2b7d587d865",
+    "row_id": "bebop-extension:N3:2119",
+    "jmdict": [
+      1561610,
+      1
+    ],
+    "claim_sha256": "12652eed69d187094859e36d92d02576da5c65390b045e4c20add4d9cb4654fc",
+    "reason": "The English infinitive names the action expressed by video recording at this specific suru noun.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "(video) recording",
+        "reason": "The English infinitive names the action expressed by video recording at this specific suru noun."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-23130799151957a7b00192928655c4e1",
+    "row_id": "bebop-extension:N3:2127",
+    "jmdict": [
+      1547510,
+      1
+    ],
+    "claim_sha256": "e1edb44c00a3279626cdd4644769540b7c03dedda69924a70d480ce064ed4d88",
+    "reason": "The definite article marks the same relative day.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "next day",
+        "reason": "The definite article marks the same relative day."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-296eacb8c2625701bbc87ff207b5fe48",
+    "row_id": "bebop-extension:N3:2124",
+    "jmdict": [
+      1393790,
+      1
+    ],
+    "claim_sha256": "e06256baf1f8c5f78d7d488fa518bfcce3f888115cd118145d70ecbdffcf0eac",
+    "reason": "The English definite article leaves the day relation unchanged. Before and previous identify the same day relative to the event.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "previous day",
+        "reason": "The English definite article leaves the day relation unchanged."
+      },
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "day before",
+        "reason": "Before and previous identify the same day relative to the event."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-caefd9c2b403543396ea2ade749c5ca0",
+    "row_id": "bebop-extension:N3:1566",
+    "jmdict": [
+      1561590,
+      1
+    ],
+    "claim_sha256": "0cb51c77f7fb479ce3f399e9568b4a472244472827959d4d44336b7070160096",
+    "reason": "The source simply spells out the optional audio qualifier in the pinned noun.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "(audio) recording",
+        "reason": "The source simply spells out the optional audio qualifier in the pinned noun."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-98d992c3eee856f091c25a2f419aee4a",
+    "row_id": "bebop-extension:N3:2135",
+    "jmdict": [
+      1304560,
+      1
+    ],
+    "claim_sha256": "db9ce99b5583fe39b5eaafc672ac44a2abc1f605e58a93ac1dc8c4bcc9c1ae1b",
+    "reason": "The source infinitive names working overtime, which is the event expressed by the dictionary's suru noun.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "overtime (work)",
+        "reason": "The source infinitive names working overtime, which is the event expressed by the dictionary's suru noun."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-d58e140474db5fe9a0a94bb85c4e12e7",
+    "row_id": "bebop-extension:N3:2136",
+    "jmdict": [
+      1512240,
+      1
+    ],
+    "claim_sha256": "ea938537ea07a8f92cf5889ee84cb716ba528a6fe971f0faa05aa7674a5af560",
+    "reason": "Reply to a message is the action of sending the reply, narrowed by the documented media examples.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "reply (e.g. email, fax, letter)",
+        "reason": "Reply to a message is the action of sending the reply, narrowed by the documented media examples."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-a70f5b2b1d6e5992b271a3e418346f91",
+    "row_id": "bebop-extension:N3:1432",
+    "jmdict": [
+      1433140,
+      1
+    ],
+    "claim_sha256": "050e5ac4cb38441954d02b622557fc8e0f9fb4f3160cfcd114067c9f1629f300",
+    "reason": "The base verb and gerund describe the same repeated travel to work.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "commuting to work",
+        "reason": "The base verb and gerund describe the same repeated travel to work."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-e7ecb26ddbfe5830acc90b90fb201d98",
+    "row_id": "bebop-extension:N3:2140",
+    "jmdict": [
+      1264330,
+      1
+    ],
+    "claim_sha256": "24e7e741757790a2feefe762aa57387fd3c386e4bdfd123e7a16f04107e269bc",
+    "reason": "The optional object something supplies the same grammatical complement.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "way of saying (something)",
+        "reason": "The optional object something supplies the same grammatical complement."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-328e58924a285f5aa8354c0acfe6640c",
+    "row_id": "bebop-extension:N3:1687",
+    "jmdict": [
+      1486440,
+      1
+    ],
+    "claim_sha256": "cfe8eb6467b1020f977b66d10ebba4210255b95017787728c1182bc281b821fa",
+    "reason": "Singular collective fine art and plural fine arts denote the same artistic field.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "fine arts",
+        "reason": "Singular collective fine art and plural fine arts denote the same artistic field."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-ba29d216e9535e4990a122afd1e9a554",
+    "row_id": "bebop-extension:N3:2153",
+    "jmdict": [
+      1276150,
+      1
+    ],
+    "claim_sha256": "9a37016c298f430299e6032d113bbc1f9e38b2c25bf067c9b7d938204331cb53",
+    "reason": "A bank account is the type explicitly listed by the pinned qualifier.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "account (e.g. bank)",
+        "reason": "A bank account is the type explicitly listed by the pinned qualifier."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-f8c4554fd85d5e1dab43f52d703c178a",
+    "row_id": "bebop-extension:N3:2150",
+    "jmdict": [
+      1017070,
+      1
+    ],
+    "claim_sha256": "30b8afa3937821170e34d01427853151bb54291c8a289f9c942ccbe877ca6044",
+    "reason": "The transitive suru construction performs the giving of advice, the noun supplied by the dictionary.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "advice",
+        "reason": "The transitive suru construction performs the giving of advice, the noun supplied by the dictionary."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-2301e341fea4561f8091d15b73eb3bc1",
+    "row_id": "bebop-extension:N3:1959",
+    "jmdict": [
+      1231800,
+      1
+    ],
+    "claim_sha256": "991ebdef656f5a6c955acb0c139df7cac56cbbda790981ae6bbb35f2f48d4267",
+    "reason": "Japanese pub serving food is the definition of this venue and agrees with the pin's tavern that serves dishes.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "izakaya",
+        "reason": "Japanese pub serving food is the definition of this venue and agrees with the pin's tavern that serves dishes."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-2dc3a5492f0d5d8dbbd6be7fb8f3482f",
+    "row_id": "bebop-extension:N3:1248",
+    "jmdict": [
+      1278040,
+      1
+    ],
+    "claim_sha256": "bbe0661fed26609d03a22d38092407ba924ae7b6724a00ce17709a554f0f1783",
+    "reason": "The source spells out the optional manufacturing qualifier.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "(manufacturing) industry",
+        "reason": "The source spells out the optional manufacturing qualifier."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-63d57d5ba6275cbbbd3fae9c11c5afc3",
+    "row_id": "openjlpt:N3:382",
+    "jmdict": [
+      1237020,
+      1
+    ],
+    "claim_sha256": "4d6b3afb6e16ab340890397f75609cb77e822de9cbabefd36566c0761c53c871",
+    "reason": "The source spelling text book is the same compound noun as textbook.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "textbook",
+        "reason": "The source spelling text book is the same compound noun as textbook."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-81789074a9b950a2ab790816d5092d60",
+    "row_id": "bebop-extension:N3:1464",
+    "jmdict": [
+      1466260,
+      1
+    ],
+    "claim_sha256": "6c1260a505994bd8f35cef8d51753a17c5efc482699e9825914f471210862a3a",
+    "reason": "The infinitive and gerund give the same event of entering a company as an employee.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "joining a company",
+        "reason": "The infinitive and gerund give the same event of entering a company as an employee."
+      }
+    ]
+  }
+]

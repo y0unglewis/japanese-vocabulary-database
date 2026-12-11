@@ -21,7 +21,8 @@
         "enrichment": {
           "oneOf": [
             {"$ref": "#/$defs/eligible"},
-            {"$ref": "#/$defs/pending"}
+            {"$ref": "#/$defs/pending"},
+            {"$ref": "#/$defs/associationResolution"}
           ]
         }
       }
@@ -57,7 +58,9 @@
           "properties": {
             "source_row_id": {"$ref": "#/$defs/text"},
             "license": {"$ref": "#/$defs/license"},
-            "partial_claim_review": {"$ref": "#/$defs/claimReview"}
+            "partial_claim_review": {"$ref": "#/$defs/claimReview"},
+            "grammar_review": {"$ref": "#/$defs/grammarReview"},
+            "lexical_binding": {"$ref": "#/$defs/lexicalBinding"}
           }
         },
         "review": {
@@ -72,10 +75,46 @@
         }
       }
     },
-    "claimReview": {
+    "grammarReview": {
+      "type": "object",
+      "required": ["sense_id", "row_id", "jmdict", "claim_sha256", "previous_transitivity", "transitivity", "basis", "reference", "reason"],
+      "properties": {
+        "sense_id": {"type": "string", "pattern": "^jvd-s-[0-9a-f]{32}$"},
+        "row_id": {"$ref": "#/$defs/text"},
+        "jmdict": {"type": "array", "items": {"type": "integer", "minimum": 1}, "minItems": 2, "maxItems": 2},
+        "claim_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+        "previous_transitivity": {"enum": [null, "transitive", "intransitive", "both"]},
+        "transitivity": {"enum": [null, "transitive", "intransitive", "both"]},
+        "basis": {"enum": ["independent_dictionary_classification", "lexicalized_potential_predicate"]},
+        "reference": {
+          "type": "object", "required": ["publisher", "locator", "url", "use"],
+          "properties": {
+            "publisher": {"$ref": "#/$defs/text"},
+            "locator": {"$ref": "#/$defs/text"},
+            "url": {"type": "string", "pattern": "^https://"},
+            "use": {"enum": ["reference_only", "CC-BY-SA-4.0"]}
+          }
+        },
+        "reason": {"$ref": "#/$defs/text"},
+        "construction_example": {
+          "type": "object", "required": ["japanese", "english"],
+          "properties": {"japanese": {"type": "integer", "minimum": 1}, "english": {"type": "integer", "minimum": 1}}
+        }
+      }
+    },
+    "claimReview": {"$ref": "#/$defs/claimEvidence", "unevaluatedProperties": false},
+    "lexicalBinding": {
+      "$ref": "#/$defs/claimEvidence",
+      "required": ["jmdict", "reason"],
+      "properties": {
+        "jmdict": {"type": "array", "items": {"type": "integer", "minimum": 1}, "minItems": 2, "maxItems": 2},
+        "reason": {"$ref": "#/$defs/text"}
+      },
+      "unevaluatedProperties": false
+    },
+    "claimEvidence": {
       "type": "object",
       "required": ["sense_id", "row_id", "claim_sha256", "equivalences"],
-      "additionalProperties": false,
       "properties": {
         "sense_id": {"type": "string", "pattern": "^jvd-s-[0-9a-f]{32}$"},
         "row_id": {"$ref": "#/$defs/text"},
@@ -97,6 +136,44 @@
     },
     "license": {
       "const": {"spdx": "CC-BY-SA-4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0/"}
+    },
+    "identity": {
+      "type": "object",
+      "required": ["entry_id", "sense_id", "anki_guid"],
+      "properties": {
+        "entry_id": {"type": "string", "pattern": "^jvd-e-[0-9a-f]{32}$"},
+        "sense_id": {"type": "string", "pattern": "^jvd-s-[0-9a-f]{32}$"},
+        "anki_guid": {"type": "string", "pattern": "^[0-9a-f]{20}$"}
+      }
+    },
+    "associationResolution": {
+      "type": "object", "required": ["status", "batch", "reason", "association"],
+      "properties": {
+        "status": {"const": "resolved_to_existing"},
+        "batch": {"$ref": "#/$defs/text"},
+        "reason": {"$ref": "#/$defs/text"},
+        "association": {
+          "type": "object",
+          "required": ["source", "target", "relation", "target_exported_at_review", "binding"],
+          "properties": {
+            "source": {"$ref": "#/$defs/identity"},
+            "target": {"$ref": "#/$defs/identity"},
+            "relation": {"enum": ["same_form_sense", "reviewed_writing_variant"]},
+            "target_exported_at_review": {"type": "boolean"},
+            "binding": {
+              "$ref": "#/$defs/claimEvidence",
+              "required": ["jmdict", "target_sense_id", "reason"],
+              "properties": {
+                "jmdict": {"type": "array", "items": {"type": "integer", "minimum": 1}, "minItems": 2, "maxItems": 2},
+                "target_sense_id": {"type": "string", "pattern": "^jvd-s-[0-9a-f]{32}$"},
+                "reason": {"$ref": "#/$defs/text"},
+                "variant": {"type": "object", "required": ["target_pair", "reference"]}
+              },
+              "unevaluatedProperties": false
+            }
+          }
+        }
+      }
     },
     "pending": {
       "type": "object",

@@ -1,0 +1,175 @@
+[
+  {
+    "sense_id": "jvd-s-f741f04ef20b528cb051087dce5f68c5",
+    "row_id": "bebop-extension:N3:726",
+    "jmdict": [
+      1445150,
+      1
+    ],
+    "claim_sha256": "900f7af40112cee7b93747799c7657b880c5ef129996c143d97bf5421c36009b",
+    "reason": "Each time is explicit in the pinned noun, and Bunpro documents kana たび for the repeated occasion with the same reading.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "time (three times, each time, etc.)",
+        "reason": "Each time is explicit in the pinned noun, and Bunpro documents kana たび for the repeated occasion with the same reading."
+      }
+    ],
+    "target_sense_id": "jvd-s-d806e1c961c550dbbe243240aee00efa",
+    "variant": {
+      "target_pair": [
+        "度",
+        "たび"
+      ],
+      "reference": {
+        "publisher": "Bunpro",
+        "locator": "たびに, explanation of the noun 度 within the repeated-time construction",
+        "url": "https://bunpro.jp/ja/grammar_points/301",
+        "use": "reference_only"
+      }
+    }
+  },
+  {
+    "sense_id": "jvd-s-52a5b294a65f5103ab3be765149541cb",
+    "row_id": "bebop-extension:N3:458",
+    "jmdict": [
+      1593830,
+      1
+    ],
+    "claim_sha256": "ba05f4ce5679a9ae945e2c54e2f567a942c24c91b4a0bee52078ac5d175c9e37",
+    "reason": "The kana entry and 様々 refer to the same variety adjective. Diverse is an exact corresponding gloss and agrees with the reference's varied kinds.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "various",
+        "reason": "The kana entry and 様々 refer to the same variety adjective."
+      },
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "diverse",
+        "reason": "Diverse is an exact corresponding gloss and agrees with the reference's varied kinds."
+      }
+    ],
+    "target_sense_id": "jvd-s-c4bae6919f3b5cd09b63375fe9376330",
+    "variant": {
+      "target_pair": [
+        "様々",
+        "さまざま"
+      ],
+      "reference": {
+        "publisher": "類語玉手箱",
+        "locator": "さまざま〖様々〗, variety and diversity",
+        "url": "https://thesaurus-tamatebako.jp/thesaurus/thesaurus/%E3%81%95%E3%81%BE%E3%81%96%E3%81%BE/",
+        "use": "reference_only"
+      }
+    }
+  },
+  {
+    "sense_id": "jvd-s-ca260ce186b15b479526ccbec0076f1b",
+    "row_id": "bebop-extension:N3:850",
+    "jmdict": [
+      1610870,
+      1
+    ],
+    "claim_sha256": "804b09fc1272ee3f218afc644d4a8262ff4e205b6210526fda064974edeb2df7",
+    "reason": "The exact time relation is confirmed for kana and 途端. The moment is the same immediate timing in the documented clausal construction.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "as soon as",
+        "reason": "The exact time relation is confirmed for kana and 途端."
+      },
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "at the moment that",
+        "reason": "The moment is the same immediate timing in the documented clausal construction."
+      }
+    ],
+    "target_sense_id": "jvd-s-c7f8e72e0119592ea79c582ac8534dee",
+    "variant": {
+      "target_pair": [
+        "途端",
+        "とたん"
+      ],
+      "reference": {
+        "publisher": "Bunpro",
+        "locator": "たとたんに, kana and kanji spellings of the temporal construction",
+        "url": "https://bunpro.jp/ja/grammar_points/%E3%81%9F%E3%81%A8%E3%81%9F%E3%82%93%E3%81%AB",
+        "use": "reference_only"
+      }
+    }
+  },
+  {
+    "sense_id": "jvd-s-f6c2f614f4dd5515a39c029d92ef22aa",
+    "row_id": "bebop-extension:N3:559",
+    "jmdict": [
+      1581790,
+      1
+    ],
+    "claim_sha256": "b204d3be7826e5f853132120e9921fa2a4facd70db0c8a555e17eef4915c814c",
+    "reason": "The reference records the straight temporal sense with kana じき and the exact spelling 直. Shortly repeats the same near-future interval in the dictionary.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "soon",
+        "reason": "The reference records the straight temporal sense with kana じき and the exact spelling 直."
+      },
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "shortly",
+        "reason": "Shortly repeats the same near-future interval in the dictionary."
+      }
+    ],
+    "target_sense_id": "jvd-s-3276a5fa53d6515ea1d258182c6b5579",
+    "variant": {
+      "target_pair": [
+        "直",
+        "じき"
+      ],
+      "reference": {
+        "publisher": "Japanese Wiktionary contributors",
+        "locator": "じき〖直〗, noun and adverb, revision 2340536",
+        "url": "https://ja.wiktionary.org/w/index.php?title=%E3%81%98%E3%81%8D&oldid=2340536",
+        "use": "CC-BY-SA-4.0"
+      }
+    }
+  },
+  {
+    "sense_id": "jvd-s-e3225e2f7dbc57d5b62d36c32f61a1c7",
+    "row_id": "openjlpt:N3:684",
+    "jmdict": [
+      1579490,
+      1
+    ],
+    "claim_sha256": "7d5f5c55f1615c864870c44a010de42203839befc713c7c4636def63f6fd31ad",
+    "reason": "Sisters identifies the 姉妹 variant explicitly listed on the licensed row and documented for kana しまい in the reference.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "sisters",
+        "reason": "Sisters identifies the 姉妹 variant explicitly listed on the licensed row and documented for kana しまい in the reference."
+      }
+    ],
+    "target_sense_id": "jvd-s-79a43b5651485820a08811d472ed6e0f",
+    "variant": {
+      "target_pair": [
+        "姉妹",
+        "しまい"
+      ],
+      "reference": {
+        "publisher": "Japanese Wiktionary contributors",
+        "locator": "しまい, homophones, revision 2082934",
+        "url": "https://ja.wiktionary.org/w/index.php?title=%E3%81%97%E3%81%BE%E3%81%84&oldid=2082934",
+        "use": "CC-BY-SA-4.0"
+      }
+    }
+  }
+]

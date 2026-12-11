@@ -1,0 +1,699 @@
+[
+  {
+    "sense_id": "jvd-s-2bb528417add504ea049fabff53c3c2b",
+    "row_id": "bebop-extension:N3:1078",
+    "claim_sha256": "847371fa73b467e46560120f0e6b816b7bb41402e79d9c266e4a59577ab51852",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "I think ...",
+        "reason": "I suppose and I think both introduce a tentative personal judgment, supported by the adjacent well."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-ebbdb46dfd135dcab9b28a3f1ec7db28",
+    "row_id": "bebop-extension:N3:1597",
+    "claim_sha256": "679d989c1274b4d844ec2da63268948677a2ecb2f93095cb51ea2880e227523e",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "side (of something, or taking someone's side)",
+        "reason": "The shorter source label includes the physical side of a place."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-69ea3b503b45537baa9d74fe13769aae",
+    "row_id": "bebop-extension:N3:626",
+    "claim_sha256": "10f9533b2005e73e442246301abcb0bdce9f75a82e75c7115443e5b01ffa9739",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "fault",
+        "reason": "The source juxtaposes cause with fault, anchoring the negative attribution expressed by N のせい."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-f06486ed868e55b4a32c445ce73f008d",
+    "row_id": "bebop-extension:N3:1804",
+    "claim_sha256": "456827ac4df97f9e32eb77f52e052f50ab32d1ddeafef241648fb71b7f3ca5a8",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "resembling",
+        "reason": "The suffix describes something as resembling a particular style, also paired with resembling in the same source field."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-7ebf36c7a9545454be9a2367b4de9740",
+    "row_id": "openjlpt:N3:581",
+    "claim_sha256": "4485777deaf2f998c8c78a16596153c9ba38cbb9cb62c67c0a1c06421980968f",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "occasion",
+        "reason": "The prepositional phrase on the occasion of expands the same temporal noun construction."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-b319ad4321865710a90aa4d32a5aeac3",
+    "row_id": "bebop-extension:N3:1821",
+    "claim_sha256": "cc1958fe0849bbb1630af39a68af20845fe17a2874ad92d22f158b4fc62afc09",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "number (of visitors, customers, etc.)",
+        "reason": "Turnout denotes the number of people who came and is corroborated by attendance in the same field."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-b59a05a7db3354e6ad7cfcf705ea73ca",
+    "row_id": "bebop-extension:N3:1834",
+    "claim_sha256": "03f1e7e1fc3c0b191acbd3dfbf7587c5b9e7ca594e916efc7e27a9beaf5fe14b",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "search (e.g. on the Internet)",
+        "reason": "The verb to search names the action represented by this search noun."
+      },
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "looking up (e.g. a word in a dictionary)",
+        "reason": "The infinitive and progressive forms name the same lookup action."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-677206387f555fab8702eaa77326b73c",
+    "row_id": "openjlpt:N3:943",
+    "claim_sha256": "7d758346b25f91305f07df1a8603de3013161f0bc5ec5a1668258469d8213375",
+    "equivalences": [
+      {
+        "field": 2,
+        "part": 1,
+        "dictionary_gloss": "object (of worship, study, etc.)",
+        "reason": "The source and JMdict differ by the punctuation after etc within an otherwise identical qualifier."
+      },
+      {
+        "field": 3,
+        "part": 1,
+        "dictionary_gloss": "subject (of taxation, etc.)",
+        "reason": "The period after etc is the only difference within the full qualifier."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-743fa0697b4f54ed80f30b009bd1d3ed",
+    "row_id": "bebop-extension:N3:979",
+    "claim_sha256": "4ecef69b9886d6ca6e3b6cf70dd168233f2af4b2ba56b407ceec110165ce0e5b",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "(suffering) damage",
+        "reason": "The optional qualifier makes the recipient perspective explicit. The neighboring harm and the licensed noun match the damage suffered."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-f04c750e6445554584c165d92686178b",
+    "row_id": "bebop-extension:N3:1846",
+    "claim_sha256": "7b5a875a7c1dc45a3654d552e137edbf4ea47641efc5d9101c873d64c914d4ea",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "display",
+        "reason": "To show means to make visible on a display here, as narrowed by to display in the same source field."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-9318ed17e4845dc2ac598679d9675c2a",
+    "row_id": "openjlpt:N3:667",
+    "claim_sha256": "13bf423638eeb6436488fbe54c32f4eecb64dbd7486a1b984f9015c0bba8ae8f",
+    "equivalences": [
+      {
+        "field": 2,
+        "part": 1,
+        "dictionary_gloss": "enactment",
+        "reason": "The verb enact names the action of putting a measure into force that the noun enactment names."
+      },
+      {
+        "field": 3,
+        "part": 1,
+        "dictionary_gloss": "putting into practice",
+        "reason": "The English base and -ing forms name the same implementation action."
+      },
+      {
+        "field": 4,
+        "part": 1,
+        "dictionary_gloss": "carrying out",
+        "reason": "Carry out is the base form of the same action, applied to implementing a plan."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-17f0b86d9dcf5d988b7998db27bfa827",
+    "row_id": "bebop-extension:N3:522",
+    "claim_sha256": "2863c5d65b71756ed23cf0101ba326dba659230562a22d7e042a1ae99b85c587",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "girl (usu. between 7 and 17)",
+        "reason": "The selected source also says young girl, so the dictionary age qualifier confirms its scope."
+      },
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "girl (usu. between 7 and 17)",
+        "reason": "Young girl directly conveys the qualified age range."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-ac753fb5512f586dad480353436a537f",
+    "row_id": "bebop-extension:N3:238",
+    "claim_sha256": "1b37abc562c4e04df6d4c2be47cb79ad145f67b40a05df8b7a6a755f6fac7160",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "study of ...",
+        "reason": "A field of study is a discipline identified by the subject studied, corresponding to the dictionary's bound suffix."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-7cd95c24c6585f638931becd30e27d52",
+    "row_id": "bebop-extension:N3:1891",
+    "claim_sha256": "e30625a9fadb8fe62e6a5c22cd02f89bc7c76d54f1bdb3f8d460c6c741b81526",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "Heisei era (1989.1.8-2019.4.30)",
+        "reason": "The date range specifies the unique named era already present in the source."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-e7390dde3fd35c9abdd4f407c5ebc137",
+    "row_id": "bebop-extension:N3:1634",
+    "claim_sha256": "1dced39a0914914a1bbed40f145bf5c4679be7e79b411b44242fc1a6160ef777",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 3,
+        "dictionary_gloss": "-made",
+        "reason": "The suffix following a manufacturer's name attributes production to that organization, as also supported by the dictionary's manufacture gloss."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-ff2cf75e24365d1bb7a3a9f11de24478",
+    "row_id": "bebop-extension:N3:375",
+    "claim_sha256": "1b48ec0a3631e94ee069a3c29cb80c756b70b138db1f112947e4043205016ba3",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "scene (of a crime, accident, etc.)",
+        "reason": "Actual location on the same row anchors scene to a real location."
+      },
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "actual spot",
+        "reason": "Location and spot both designate the place where the event occurred."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-4c3bbf721c0e5b6d9a4de5593e1b348d",
+    "row_id": "openjlpt:N3:1583",
+    "claim_sha256": "fbad446f31cb27a9ff83a9e1dbb8dbdfe51dca4d3dfb38e750cc5458495b292f",
+    "equivalences": [
+      {
+        "field": 2,
+        "part": 1,
+        "dictionary_gloss": "at one's leisure",
+        "reason": "In a manner gloss coordinated with slowly, at ease describes doing the activity at an unhurried pace."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-1395477677df505a93c59a0adf2334c4",
+    "row_id": "bebop-extension:N3:937",
+    "claim_sha256": "d61f3a8b1e6b8d8416caa35a0d4e949af3d8fbdc352e6e56f66a13684175cf7c",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "doctor",
+        "reason": "The source explicitly says title, and the dictionary includes Dr. and PhD for the academic use."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-9d64e174baf45acda5e26f484a90e100",
+    "row_id": "bebop-extension:N3:1181",
+    "claim_sha256": "d1f72109468d5d7de80d9adc9a14ab4393285c557893c4fcafeb92dc5e5b25e7",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "firm request",
+        "reason": "The infinitive and noun phrase describe the same insistent request, and demand on the same row corroborates that force."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-e4e51c7aa591576db9561a08b253aab4",
+    "row_id": "bebop-extension:N3:1947",
+    "claim_sha256": "44072e1e3283160b8a80be881e41d2d441c526cf4a30163e6f9116c3f8e5d777",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "Shōwa era (1926.12.25-1989.1.7)",
+        "reason": "The dates specify the same uniquely named era."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-5381336491c8567a8c35983298735b84",
+    "row_id": "bebop-extension:N3:24",
+    "claim_sha256": "6c47c8863dd39504448d731ccff0b3fca1d89142154cf8806dd876bb282ead57",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "to give (esp. to someone of lower status)",
+        "reason": "Grant and award on the same row narrow general give to bestowal in a formal or asymmetric relationship."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-6edda83f70c254f2bc46efde2abb3b1c",
+    "row_id": "bebop-extension:N3:1969",
+    "claim_sha256": "287dba1a68feb77156915906f1c0f78b0ef114f4f9257cf6a2ea07a36e856bc4",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "power",
+        "reason": "Physical power is strength available for exertion, supported by power in the same source row."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-bf6170efe69f560bba09816c7165f889",
+    "row_id": "bebop-extension:N3:1971",
+    "claim_sha256": "70cf6cea76b433ab906f26d5d9e4e378449e67e3ce79a0eca2e355ea8fd8e933",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "that guy",
+        "reason": "That person is a generic paraphrase of the same distal human referent; that guy on the same row and pronoun position supply the informal use."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-19c36e57afe25e75b4ccffbfde7afe5f",
+    "row_id": "bebop-extension:N3:1982",
+    "claim_sha256": "1accd51f1dccb3707bfd61dea064af06195d2f21dde10fc28982cedb290e19da",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "both (hands, parents, sides, etc.)",
+        "reason": "The parenthetical lists typical paired nouns to which both applies."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-744e3e5ebf11593c9d28f8dec5b17a4a",
+    "row_id": "bebop-extension:N3:1979",
+    "claim_sha256": "6b51df2644b48996f26b99eb38ca79161ff3c58e7025bdab08410fe91d70415a",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "(not) yet",
+        "reason": "The source's yet can mark a remaining degree or an endpoint not yet reached, in parallel with still."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-de91c2b69fc2591f87bbc7ff4be1eaf5",
+    "row_id": "openjlpt:N3:657",
+    "claim_sha256": "a900adb72cdd03a2053eb812b0c7a85c075a2ccecc9313c35733ad58f2bf49ad",
+    "equivalences": [
+      {
+        "field": 2,
+        "part": 1,
+        "dictionary_gloss": "(present) state of affairs",
+        "reason": "The source explicitly includes the optional modifier shown in the pinned gloss."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-340d29d17cd55d94a589193ff3bee687",
+    "row_id": "bebop-extension:N3:897",
+    "claim_sha256": "398efbfd174b62a9e3f9412d85fa7e49aafc537d47e9641f2d1818d1284cd4ed",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "somehow (handling, dealing with something)",
+        "reason": "The parenthetical explains the handling sense, and one way or another on the same row corroborates it."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-7a960f57f60a553e831148edd1a236fa",
+    "row_id": "bebop-extension:N3:388",
+    "claim_sha256": "7a9a8608551f607dbf2b9c04ddd68617002b8d3af10367ab5764b90ea992d8b4",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "high-speed",
+        "reason": "Hyphenation reflects adjective versus noun construction in English. 高速で uses the same high rate of movement."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-5e8ebf3f649b59949172d6184cc84800",
+    "row_id": "bebop-extension:N3:1456",
+    "claim_sha256": "befbfb6c4f5d34d278bc950df57864e003a860b0d564fda0476bccaa4cb5a00c",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "contents",
+        "reason": "What's inside paraphrases the contents of a container."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-808cbe7754f55f8d9576ba613bb128aa",
+    "row_id": "bebop-extension:N3:1354",
+    "claim_sha256": "ab96cf466fef1beff82f0097f8642d307b5d84425ac61eaca3e658a709e07a8c",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "exchange (e.g. cultural)",
+        "reason": "The parenthetical gives a type of social exchange; interaction on the same row anchors the scope."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-f3e2aa10617e5e3fadc9bc06d5d75f72",
+    "row_id": "bebop-extension:N3:1647",
+    "claim_sha256": "309499db132a2412a0b4399ed0687aa121c06dff3494d465f3ef6560cb9c58e6",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "only",
+        "reason": "Just is the restrictive quantity adverb in the same claim as only."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-6bf531a31d675d1ab2ab24ae750cad41",
+    "row_id": "openjlpt:N3:498",
+    "claim_sha256": "66cb48c3022df9935a9396e503c001188860d64733a687ad23d2a9d5bf2585ca",
+    "equivalences": [
+      {
+        "field": 2,
+        "part": 1,
+        "dictionary_gloss": "architecture (of buildings)",
+        "reason": "The parenthetical narrows the architecture label to buildings, consistent with construction on the same row."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-9a5cd0db95ac51bba65c0320c5da2ce1",
+    "row_id": "openjlpt:N3:1332",
+    "claim_sha256": "c28b7d8beef155ef938d9d9fb46e00f60d29ded59d769500fad3500b924b992e",
+    "equivalences": [
+      {
+        "field": 4,
+        "part": 1,
+        "dictionary_gloss": "to be astonished",
+        "reason": "Astonishment names the reaction described by be astonished, while the adjoining fragments give the verb explicitly."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-afb8abdc967e583fa052856c2c213d88",
+    "row_id": "bebop-extension:N3:1994",
+    "claim_sha256": "cf170a915eff77df1d060418e5fe103824e2d37fb4b7c2e8d21f2b45863d8134",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "too (much)",
+        "reason": "The parenthetical completes too where English needs a measure; excessively on the same row identifies the degree use."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-fae7c8ae129456dcbea9723aa9d41107",
+    "row_id": "bebop-extension:N3:1286",
+    "claim_sha256": "e2569eb0d1a75758a5912e6e668831915f72923aa1932ab527cdacf660c29878",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "interview (on television, in a newspaper, etc.)",
+        "reason": "The loanword and exact pinned entry identify the media-interview sense and the parenthetical lists common media."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-2b9107d2ccb3542fbe504b917d133a68",
+    "row_id": "bebop-extension:N3:842",
+    "claim_sha256": "8557b57728b6739a888bd3907141d238c4c4821b52983811cd7702dd52088a5d",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "one's strong point",
+        "reason": "In X が得意, being good at X means that X is a strong point, which also appears on the same source row."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-537fc6d7ad5b58aab94d0b98b381bd50",
+    "row_id": "openjlpt:N3:124",
+    "claim_sha256": "74b831ae47de5a693063ec043942c11bfbb2318a5c16ca12da2d3d5308feab83",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "cattle (Bos taurus)",
+        "reason": "The scientific name identifies the type of cattle meant; cow on the same source row narrows the everyday referent."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-b4eae0c83b345c9b94ca0ca7b545fb26",
+    "row_id": "bebop-extension:N3:1220",
+    "claim_sha256": "89815b8eb335dcb1bd6118b7d4b23ac227d831b64ce7c6a474bdaed6d961408a",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "parting (of people)",
+        "reason": "The parenthetical limits parting to people, as corroborated by farewell in the same source row."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-97ec4a6cda9455f78856ff025bee4a35",
+    "row_id": "bebop-extension:N3:1630",
+    "claim_sha256": "d6954078df47d474b0405ce4d305bd7eb32577f0af3f7a4d0a019301f73e1230",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "(one's) boss",
+        "reason": "The optional possessor is understood in ordinary workplace use."
+      },
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "(one's) superior",
+        "reason": "The optional possessor is understood in the source noun superior."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-d82a4d7d864b50219442f906e93be246",
+    "row_id": "bebop-extension:N3:282",
+    "claim_sha256": "663b894a08bde15cc220c389a4e5b2be09abe2e2f770311a11e84910b8efffef",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "(acting in) unison",
+        "reason": "Joint action amounts to acting together, supported by cooperation on the same row."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-4ea52a48816c586597a140304071bf19",
+    "row_id": "openjlpt:N3:1176",
+    "claim_sha256": "651bea4f6c73a64396e25a035ce38439e920f9b1000ad28d14245189fc983e45",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "ton (esp. a metric ton, i.e. 1000 kg)",
+        "reason": "The dictionary specifies the metric meaning usual in Japanese and the card states that unit explicitly."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-e56d3c08276254a19b00407c6eafb72e",
+    "row_id": "bebop-extension:N3:2019",
+    "claim_sha256": "de53c5a755481081cf492dda10a7b14d5bc928b76789bbc5021bad7fffbd0072",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "chairman",
+        "reason": "Chairperson is the gender-neutral title for the same chair role."
+      },
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "president (of a society)",
+        "reason": "The organization implied by 会 restricts president to the relevant associational role."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-cce691d16baa579b8bfb96d76fca0ad2",
+    "row_id": "bebop-extension:N3:507",
+    "claim_sha256": "03ad737eecabad1a04a5499df59baf3eb0fe0b51380223c32ede3a856ce7b319",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "fixing",
+        "reason": "To fix in the repair context is the same action as fixing. The first source fragment to repair disambiguates it."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-ac13fa33732c5ff4aa3723e74ceb1af0",
+    "row_id": "bebop-extension:N3:2046",
+    "claim_sha256": "ffb45161887e0b3b776e11560f2bbc2f2b969adc48bf1bd510c7bc4db207a7b4",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "wow",
+        "reason": "The exclamation mark is punctuation added to the same reaction."
+      },
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "yikes",
+        "reason": "The exclamation mark is punctuation added to the same reaction."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-041e5bab5e525979bf4ee73412d7842d",
+    "row_id": "bebop-extension:N3:806",
+    "claim_sha256": "8fd3dea278e30fc48df85e70cc5967a61785f96172aee3db8edb1f61fe50c83e",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "hard (usu. of situations)",
+        "reason": "Tough and hard on the same row describe the burdensome situation corresponding to the qualifier."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-8fd6627032235847b0df5bfedf2bba22",
+    "row_id": "bebop-extension:N3:2057",
+    "claim_sha256": "adb792f672626169373b5e394cf43457e82473dffc8a7be315e26fd0e063fbb5",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "Edo (shogunate capital; former name of Tokyo)",
+        "reason": "The parenthetical identifies the historical city of Edo."
+      },
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "Edo (shogunate capital; former name of Tokyo)",
+        "reason": "The complete dictionary gloss explicitly contains the explanatory source fragment."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-1b8bd355c2b75a7fb19b17a9c28bdcaf",
+    "row_id": "bebop-extension:N3:1555",
+    "claim_sha256": "1161e057e6cc968caa49b5159c2b464773fb666a2468c3e69da06af570a436a4",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "kindergarten (in Japan, non-compulsory education from age 3 until primary school)",
+        "reason": "The parenthetical describes the Japanese institution corresponding to kindergarten. Preschool on the same row confirms the early-education scope."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-915f88f82cf0507ab8c0f406283cf8d4",
+    "row_id": "bebop-extension:N3:1507",
+    "claim_sha256": "545bfeaf1a4110a9fa21cb850f126c252cfa1fb58f4df58b48e92ccb7a35a967",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "unconcerned",
+        "reason": "Unbothered describes the same freedom from worry as unconcerned, which also occurs in the source field."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-b5bf839f9c205dc48ac6ce44e2d4a7de",
+    "row_id": "bebop-extension:N3:2062",
+    "claim_sha256": "72649cd42c42b66939e33994fb77a91418e5e853a443a3da7aba0925db83b12e",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "point of view",
+        "reason": "Viewpoint and point of view designate the same perspective, supported by way of thinking in the source."
+      }
+    ]
+  }
+]

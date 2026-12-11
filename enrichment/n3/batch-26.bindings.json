@@ -1,0 +1,620 @@
+[
+  {
+    "sense_id": "jvd-s-8331aee2e6b6524a8ed4fc18275ed803",
+    "row_id": "openjlpt:N3:1196",
+    "jmdict": [
+      1577100,
+      1
+    ],
+    "claim_sha256": "0b6bb5174b7eef764b93d6736ec8fb967418611f3ca3f161b8e5e1bb31408071",
+    "reason": "The complete source gloss and pronoun class support the interrogative object sense, distinct from the related number or indefinite uses.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "what",
+        "reason": "The complete source gloss and pronoun class support the interrogative object sense, distinct from the related number or indefinite uses."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-f20bbae207155c74b70014b1883d1c9b",
+    "row_id": "openjlpt:N3:843",
+    "jmdict": [
+      1375260,
+      2
+    ],
+    "claim_sha256": "b2f20455f845c9356caea5758f0192e0b04145db97dbbdcffb8af2b7448c33b0",
+    "reason": "The complete source includes the relevant noun sense of sex and takes the same pinned sequence. Gender on the same source row excludes the personality or grammatical suffix senses.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "sex",
+        "reason": "The complete source includes the relevant noun sense of sex and takes the same pinned sequence."
+      },
+      {
+        "field": 2,
+        "part": 1,
+        "dictionary_gloss": "gender",
+        "reason": "Gender on the same source row excludes the personality or grammatical suffix senses."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-d41a69cbc74257208ea8e8a52d95583b",
+    "row_id": "bebop-extension:N3:621",
+    "jmdict": [
+      1595730,
+      1
+    ],
+    "claim_sha256": "85bd15852be4526f55d1e65a2c3c01ac8b766a3a233a5e2c38fd36c40decef09",
+    "reason": "The exact noun reading identifies the full set. Both English quantifiers support the same general total, independently of other specialized senses.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "everything",
+        "reason": "The exact noun reading identifies the full set."
+      },
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "all",
+        "reason": "Both English quantifiers support the same general total, independently of other specialized senses."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-86a43cb1b80c5126abb1be0a4a8aa7cb",
+    "row_id": "bebop-extension:N3:1565",
+    "jmdict": [
+      1145910,
+      1
+    ],
+    "claim_sha256": "b764f5ab4aba98106fa31066125b59650e8f9a8fd0b6930c1b05cd7f7fa58390",
+    "reason": "The source and dictionary agree on grade or proficiency. The source's standard confirms the assessment scale rather than an unrelated noun.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "level",
+        "reason": "The source and dictionary agree on grade or proficiency."
+      },
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "standard",
+        "reason": "The source's standard confirms the assessment scale rather than an unrelated noun."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-5b8812f2a0e059d393d874ff06989564",
+    "row_id": "bebop-extension:N3:1244",
+    "jmdict": [
+      1251320,
+      1
+    ],
+    "claim_sha256": "676245ccae2ad6dd7d1d4be9c72485447fe77d4688162dc8f47bbf10e287775d",
+    "reason": "The source identifies the local or broad economic system. This source companion specifies the economic field, supporting the matched sense over an alternative about thrift.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "economy",
+        "reason": "The source identifies the local or broad economic system."
+      },
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "economics",
+        "reason": "This source companion specifies the economic field, supporting the matched sense over an alternative about thrift."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-56144b15c19b5b2f9e69b63085d943b6",
+    "row_id": "bebop-extension:N3:1690",
+    "jmdict": [
+      1108540,
+      1
+    ],
+    "claim_sha256": "d5c018dead2629667a5603e709c41cbe504bd6452715d932e75f45fa599b3dfd",
+    "reason": "The exact word label is ambiguous alone, but its companion enthusiast specifies a person. An enthusiast is a fan of a person or activity, excluding the equipment sense.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "fan",
+        "reason": "The exact word label is ambiguous alone, but its companion enthusiast specifies a person."
+      },
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "enthusiast",
+        "reason": "An enthusiast is a fan of a person or activity, excluding the equipment sense."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-79a4e75f7c1952c4b077cd2cc0a88e5d",
+    "row_id": "openjlpt:N3:1610",
+    "jmdict": [
+      1456130,
+      1
+    ],
+    "claim_sha256": "2fd90482aa8e4b3f0cec8ef082f8dc77bb5b3e7c07fa8f1564058051edf0b846",
+    "reason": "The source locator and noun match the act or form of reading, contrasted with a prediction reading by the exact source pair.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "reading",
+        "reason": "The source locator and noun match the act or form of reading, contrasted with a prediction reading by the exact source pair."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-01eac41254715a198241fa89c0c3df74",
+    "row_id": "bebop-extension:N3:1361",
+    "jmdict": [
+      1048830,
+      1
+    ],
+    "claim_sha256": "c9fb8ed3ec95848a7e0d05521bbb62335272f2fed89d80bb6baa1962c5e35257",
+    "reason": "Course corresponds to a path in the semantic scope set by route. Route specifies a path rather than a course of instruction or a menu.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "course",
+        "reason": "Course corresponds to a path in the semantic scope set by route."
+      },
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "route",
+        "reason": "Route specifies a path rather than a course of instruction or a menu."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-f8b65d80339853e7923a582e4f0fe49f",
+    "row_id": "openjlpt:N3:1595",
+    "jmdict": [
+      1546800,
+      1
+    ],
+    "claim_sha256": "0bf22498bac72d28ade2aed20cca1b47d273f00d41f90fb03601f5c2911dac2e",
+    "reason": "The exact pinned noun applies to a component that makes up a whole or contributes to a decision.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "element",
+        "reason": "The exact pinned noun applies to a component that makes up a whole or contributes to a decision."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-62b8dbdba9f75890aadd949f2fb896bd",
+    "row_id": "bebop-extension:N3:1931",
+    "jmdict": [
+      1452510,
+      1
+    ],
+    "claim_sha256": "73a2bc727e7c5bc6dddcbf6c83c6a07132d671b7e06c757cd986146cf437da17",
+    "reason": "The full source gloss and adverb role agree exactly with this restricted form.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "at the same time",
+        "reason": "The full source gloss and adverb role agree exactly with this restricted form."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-e8e61d8036ba54f483ab21e05301ab76",
+    "row_id": "bebop-extension:N3:1704",
+    "jmdict": [
+      1126140,
+      1
+    ],
+    "claim_sha256": "59996a29eeed36ed5467eca376f995acdc343985c9a2b7b2c7a8a354a4644d5e",
+    "reason": "The physical mark is the exact supported nominal sense. Symbol further specifies the intended mark, distinct from the transitive verb use.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "mark",
+        "reason": "The physical mark is the exact supported nominal sense."
+      },
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "symbol",
+        "reason": "Symbol further specifies the intended mark, distinct from the transitive verb use."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-04a268877e835d79864821f134dceceb",
+    "row_id": "bebop-extension:N3:1684",
+    "jmdict": [
+      1096970,
+      1
+    ],
+    "claim_sha256": "37f9056a9ce5e44db9093e541e8624c72351416bc507af76a97a17b5e44d9407",
+    "reason": "The companion pub specifies an establishment. Pub is the licensed establishment gloss, not the rod or unit homographs.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "bar",
+        "reason": "The companion pub specifies an establishment."
+      },
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "pub",
+        "reason": "Pub is the licensed establishment gloss, not the rod or unit homographs."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-a48a731d3334567c8db3171d108d94e5",
+    "row_id": "bebop-extension:N3:1324",
+    "jmdict": [
+      1037960,
+      1
+    ],
+    "claim_sha256": "cea8574c8aeea5b43405ef4025491879535c835ddabe8fc163b219eeea1c31bf",
+    "reason": "The source is nominal, consistent with a protective covering. The second source fragment confirms the physical cover and excludes the musical remake sense.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "cover",
+        "reason": "The source is nominal, consistent with a protective covering."
+      },
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "covering",
+        "reason": "The second source fragment confirms the physical cover and excludes the musical remake sense."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-e08c2bea16aa511ab7967db94a32e1d0",
+    "row_id": "bebop-extension:N3:1623",
+    "jmdict": [
+      1062240,
+      1
+    ],
+    "claim_sha256": "d63a0f1b334f52aa2cc42d32b97100991d96c03398ae6c8e3ec3e6a3cb3f3df4",
+    "reason": "The bare source noun aligns to a performance. The companion identifies a show for spectators, excluding unrelated phonetic matches.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "show",
+        "reason": "The bare source noun aligns to a performance."
+      },
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "performance",
+        "reason": "The companion identifies a show for spectators, excluding unrelated phonetic matches."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-d0944e43b0a856e1b039959492ccbbdd",
+    "row_id": "bebop-extension:N3:1670",
+    "jmdict": [
+      1085920,
+      1
+    ],
+    "claim_sha256": "3c36d3205e6392ca0a1c9a8a689de3518968f3f7c2b02dd0f7856eac4db32eba",
+    "reason": "The selected noun covers an instance of trouble. Both companion labels refer to the same kind of difficulty in this loanword.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "trouble",
+        "reason": "The selected noun covers an instance of trouble."
+      },
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "problem",
+        "reason": "Both companion labels refer to the same kind of difficulty in this loanword."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-4fb8ffa31bfc53beb5d39a25ea9714b1",
+    "row_id": "openjlpt:N3:614",
+    "jmdict": [
+      1291410,
+      1
+    ],
+    "claim_sha256": "f636b0dc2f66370074bb13ed5ec627fe280131a412a8c62271f7823c46065f10",
+    "reason": "The exact social meaning is supported by this noun and position. The same entry covers the act of marking a distinction. The remaining source gloss also matches the same pinned noun.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "discrimination",
+        "reason": "The exact social meaning is supported by this noun and position."
+      },
+      {
+        "field": 2,
+        "part": 1,
+        "dictionary_gloss": "distinction",
+        "reason": "The same entry covers the act of marking a distinction."
+      },
+      {
+        "field": 3,
+        "part": 1,
+        "dictionary_gloss": "differentiation",
+        "reason": "The remaining source gloss also matches the same pinned noun."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-875dd0284407570a97b135dec704cd47",
+    "row_id": "bebop-extension:N3:1633",
+    "jmdict": [
+      1072310,
+      1
+    ],
+    "claim_sha256": "68b7c276aef790831d915d3ce319d9d323561a47f4dc20cf6977a0c48d4139a2",
+    "reason": "The exact reading and the complete noun gloss match the general rate of movement.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "speed",
+        "reason": "The exact reading and the complete noun gloss match the general rate of movement."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-b66e62357b0e59c9a9473d185d00cfa1",
+    "row_id": "openjlpt:N3:1167",
+    "jmdict": [
+      1088580,
+      1
+    ],
+    "claim_sha256": "3db9303932bced7ef3b1cd0c2c21723f22772e8fe9446b4d00cc8c239de1cfbe",
+    "reason": "Driving a car is the English noun sense disambiguated by the remaining source fragments. The exact full phrase describes the outing. The activity of driving matches the selected sense.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "drive",
+        "reason": "Driving a car is the English noun sense disambiguated by the remaining source fragments."
+      },
+      {
+        "field": 2,
+        "part": 1,
+        "dictionary_gloss": "trip by car",
+        "reason": "The exact full phrase describes the outing."
+      },
+      {
+        "field": 3,
+        "part": 1,
+        "dictionary_gloss": "driving",
+        "reason": "The activity of driving matches the selected sense."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-c4e8ae99af15502d86658d712ab42908",
+    "row_id": "openjlpt:N3:1013",
+    "jmdict": [
+      1077330,
+      1
+    ],
+    "claim_sha256": "d2aa358e0f0bfdfbf39cc278e74e14884b1ba3e42e2c1d3d963545daddf56079",
+    "reason": "The source is an exact food noun and the form is compatible with this sense.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "cheese",
+        "reason": "The source is an exact food noun and the form is compatible with this sense."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-bf466db09e9e5acca8610479f537d2c4",
+    "row_id": "bebop-extension:N3:1242",
+    "jmdict": [
+      1234140,
+      1
+    ],
+    "claim_sha256": "3a732beae0acedc19137484ff2ce74d832566ca83ad7ff7dcd2b981c806cbd08",
+    "reason": "The source names the contest between participants. Race in this pairing means a competition to finish or achieve first, not any unrelated homophone.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "competition",
+        "reason": "The source names the contest between participants."
+      },
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "race",
+        "reason": "Race in this pairing means a competition to finish or achieve first, not any unrelated homophone."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-a50eb315a61758a8b6d2a8869aa7db9b",
+    "row_id": "openjlpt:N3:385",
+    "jmdict": [
+      1233630,
+      1
+    ],
+    "claim_sha256": "38e039855daa8408ac5bb4335214d39cf0b2b627d2a4d181e227d6d03683f8a1",
+    "reason": "The word refers to provisioning a resource. The English provision agrees with supply and the same pinned entry.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "supply",
+        "reason": "The word refers to provisioning a resource."
+      },
+      {
+        "field": 2,
+        "part": 1,
+        "dictionary_gloss": "provision",
+        "reason": "The English provision agrees with supply and the same pinned entry."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-67303336d6c25a2385bfc73c312f1f29",
+    "row_id": "openjlpt:N3:1294",
+    "jmdict": [
+      1477680,
+      1
+    ],
+    "claim_sha256": "91c1912541b4c1384f49b79a2202ec07dfa8361e348e5a1083a0ef92529b609d",
+    "reason": "The exact nominal gloss covers gradual improvement. Growth describes that development and corroborates the specific pinned sense.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "development",
+        "reason": "The exact nominal gloss covers gradual improvement."
+      },
+      {
+        "field": 2,
+        "part": 1,
+        "dictionary_gloss": "growth",
+        "reason": "Growth describes that development and corroborates the specific pinned sense."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-c03bfee8563c55d8950388ff25373f4d",
+    "row_id": "openjlpt:N3:1575",
+    "jmdict": [
+      1605680,
+      1
+    ],
+    "claim_sha256": "5cdf9e5c73c5aada1d696757fbceadefe845c408137662cd1eeac01432ad542f",
+    "reason": "Mail is the means or material handled by the postal service here. The companion word explicitly identifies the postal system.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "mail",
+        "reason": "Mail is the means or material handled by the postal service here."
+      },
+      {
+        "field": 2,
+        "part": 1,
+        "dictionary_gloss": "postal service",
+        "reason": "The companion word explicitly identifies the postal system."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-01e2998c8ee05b649a9c5702ccba08db",
+    "row_id": "openjlpt:N3:1011",
+    "jmdict": [
+      1420780,
+      1
+    ],
+    "claim_sha256": "9b04b85bc78c8e5f2f0863a90030586d0b653a2a97df09f4f15d7812d0ec0a3c",
+    "reason": "The source and pin preserve social as an optional qualifier. The adjacent exact status gloss confirms the social rather than physical position.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "(social) position",
+        "reason": "The source and pin preserve social as an optional qualifier."
+      },
+      {
+        "field": 2,
+        "part": 1,
+        "dictionary_gloss": "status",
+        "reason": "The adjacent exact status gloss confirms the social rather than physical position."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-f8c26fc985ac5cfbb1c29a55240cc333",
+    "row_id": "bebop-extension:N3:1664",
+    "jmdict": [
+      1438340,
+      1
+    ],
+    "claim_sha256": "cea3d5fafe30d6532f3cfde01a4b14d0c1b008f77d88c984c515465a956e1347",
+    "reason": "The complete noun gloss supports the architectural overhead surface.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "ceiling",
+        "reason": "The complete noun gloss supports the architectural overhead surface."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-9c03535191df5b62bddc4db48330be79",
+    "row_id": "bebop-extension:N3:1637",
+    "jmdict": [
+      1075190,
+      1
+    ],
+    "claim_sha256": "7f391f63623bb4e65e3aa647c961e1b97d4d0fb0491dedaa46c97299202ac06d",
+    "reason": "The source companion restricts jelly to a set dessert. The complete second phrase confirms the food meaning over other loans.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "jelly",
+        "reason": "The source companion restricts jelly to a set dessert."
+      },
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "gelatin dessert",
+        "reason": "The complete second phrase confirms the food meaning over other loans."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-55fd38c2f64b5a7a97b5d6f1a2cb6b69",
+    "row_id": "bebop-extension:N3:1294",
+    "jmdict": [
+      1178260,
+      1
+    ],
+    "claim_sha256": "495376e101232a7bc671aa08c078107243857f91062e795d1d2c7962847f7abe",
+    "reason": "The scheduled educational outing is explicitly supported by the source. The general label is qualified by school trip in the same licensed claim.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "school trip",
+        "reason": "The scheduled educational outing is explicitly supported by the source."
+      },
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "excursion",
+        "reason": "The general label is qualified by school trip in the same licensed claim."
+      }
+    ]
+  }
+]

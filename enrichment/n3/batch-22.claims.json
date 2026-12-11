@@ -1,0 +1,655 @@
+[
+  {
+    "sense_id": "jvd-s-42a956f4f91e5e15b1d316b1eae4b1d5",
+    "row_id": "bebop-extension:N3:2068",
+    "claim_sha256": "2c5de22849b8f1b2242c5e829649840668d37fe4b11a2b47fb33d328a281c7c2",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "taking on (a challenge)",
+        "reason": "The source infinitive expands the same action as the nominalized dictionary gloss."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-60fbd79d390655d1a9471a4757832d6b",
+    "row_id": "bebop-extension:N3:1553",
+    "claim_sha256": "627d819044d9129016f1eb28bab81ccaa5ecaf51c656e702266fdf0f44fb0fa2",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "fee-charging",
+        "reason": "A fee-charging service requires a fee. The source's paid identifies the same use."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-697c359db2355025a9d802ba112d1716",
+    "row_id": "openjlpt:N3:687",
+    "claim_sha256": "d9f3d2c88600172aad9760c8ebf1880e5ac212c8c9e4411c8feb7bc173b29d04",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "pride (in one's achievements, possessions, etc.)",
+        "reason": "Boast on the same row qualifies pride as pride in one's own achievements or possessions."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-e476a280df8354d4b59847551e6fdd82",
+    "row_id": "openjlpt:N3:520",
+    "claim_sha256": "69e730858e7456716ae96138917a0ede2b2342827354874ee90a35677361436a",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "contribution (furthering a goal or cause)",
+        "reason": "The parenthetical explains what the contribution advances."
+      },
+      {
+        "field": 2,
+        "part": 1,
+        "dictionary_gloss": "services (to a cause)",
+        "reason": "In conjunction with contribution, services are work done to advance the cause."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-08382a06456455d8801db9872ef870cb",
+    "row_id": "bebop-extension:N3:1365",
+    "claim_sha256": "e7099e39ce98c324554aa0d654a4d30f3f29d30c94926893e08331d04dd55552",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "creator (of a work)",
+        "reason": "Author on the same claim restricts creator to the maker of a work."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-15ff6daec604574a94f8367c8014ddff",
+    "row_id": "bebop-extension:N3:2086",
+    "claim_sha256": "2bc231b13d72fef2e44e26043d9e58c3a25d8b34cc119b8b559f39f15fc3b383",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "next time (occasion)",
+        "reason": "The parenthetical makes the event sense of time explicit."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-c7fcbca4e20a570cac4fa6c040353326",
+    "row_id": "bebop-extension:N3:2088",
+    "claim_sha256": "b0a57df5b1b1ef1629160593f7ed88b471fa7b74a1a0ea876690d66b895b8c8a",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "Meiji era (1868.9.8-1912.7.30)",
+        "reason": "The date range identifies the era named on the source row."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-ca96a5fa6693525187a81481da880800",
+    "row_id": "openjlpt:N3:468",
+    "claim_sha256": "cdbc1d2eb76644f0f551c1a57e53dfa316c962b531a104b93b6d76ce5ae08239",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "injury",
+        "reason": "The parenthetical identifies who sustains the physical injury, consistent with the pinned noun."
+      },
+      {
+        "field": 2,
+        "part": 1,
+        "dictionary_gloss": "wound",
+        "reason": "Hurt is physical harm within the injury context fixed by the first source gloss."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-0cf8522eb66d51d09cb0d50b87cd1f4e",
+    "row_id": "openjlpt:N3:747",
+    "claim_sha256": "623420996f4855bd913e72857fbbc45a43fce24215ee85a28d2c82cf1b6a8f6a",
+    "equivalences": [
+      {
+        "field": 2,
+        "part": 1,
+        "dictionary_gloss": "condition (of a patient)",
+        "reason": "Symptoms on the same row restricts condition to a patient's medical condition."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-38f5cf477afa5624864c0c82ec46f200",
+    "row_id": "openjlpt:N3:1173",
+    "claim_sha256": "1ff7959e8d3e72abbd60a9aae9955cdb585143e7854d4448a03f4c014b775ada",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "dress (esp. a formal one)",
+        "reason": "The dictionary qualifies the same dress noun and the example makes the formal tendency concrete."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-5720da0af3255bd6a575b07f5ad4f722",
+    "row_id": "bebop-extension:N3:72",
+    "claim_sha256": "1d444bca76ff8597ae914d34c179021389000877d8579900c9fb2aa9be371114",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "agreement",
+        "reason": "To agree in the sense of two records agreeing corresponds to agreement and the accompanying to match."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-c3cfaf8630a55ab5b9c0a5f88408669e",
+    "row_id": "bebop-extension:N3:2105",
+    "claim_sha256": "67da551316d2e31320be6f8417702e9ff98593a65e7db0b3fc442e2819d07c2b",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "walking",
+        "reason": "Going on foot directly describes walking."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-c9a06d5bab2658509238f6bb681cba85",
+    "row_id": "bebop-extension:N3:2102",
+    "claim_sha256": "c2a39664f81ffd488e561f5d41641a16a12a86dabde6c262a651637d8ea47cb2",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "state of health",
+        "reason": "Physical condition on the same claim gives health its current-state sense."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-dfbe2dc654bf56dea3f82c4ae59da05c",
+    "row_id": "bebop-extension:N3:1143",
+    "claim_sha256": "060b79edec94af2af06ef4689ecf9f97c92a2ca8e7cf7723b2c589a7b5b169ce",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "mix (e.g. for a cake)",
+        "reason": "Mix denotes a base ingredient preparation, rather than the act of mixing, and is coordinated with ingredient."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-dffdee73f58b55abbbe8e94857e70c8d",
+    "row_id": "bebop-extension:N3:2106",
+    "claim_sha256": "b6e0d1b335f4a15cd0e86f71ba2925ccbc0ddb27db42fd46ac04dec3b7b0ddc0",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "that is all (when finished speaking)",
+        "reason": "That's is a contraction of that is, and the gloss specifies the same discourse-final use."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-7005ccdda4cc5ab0b8c0110c037a2635",
+    "row_id": "bebop-extension:N3:464",
+    "claim_sha256": "d988e2f40309d65f53a74ae4ef637579ca382056ce7a17c5622b4e90f86ea131",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "monkey (esp. the Japanese macaque, Macaca fuscata)",
+        "reason": "The qualifier identifies a prominent example within the ordinary monkey sense."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-e058de21bc945495826bed97920e0d6d",
+    "row_id": "bebop-extension:N3:1438",
+    "claim_sha256": "c43eff2acd8a0cda902a76ccd26d2058672ef173197d450b151ddbc9a140802c",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "nail (e.g. fingernail, toenail)",
+        "reason": "The qualifier lists human nails, while claw explicitly gives the related animal use in the same pinned sense."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-1a54360bcde1547cab6d80d66e67457c",
+    "row_id": "bebop-extension:N3:395",
+    "claim_sha256": "e9d7c55eea9a888f1ad1a89fba8cb1fca747a454a1ef801ea7b2d8d63fe57a8e",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "breathing",
+        "reason": "To breathe names the process represented by the gerund breathing."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-1d2284e3a2d05ee984040f02f3e21517",
+    "row_id": "bebop-extension:N3:1966",
+    "claim_sha256": "b4626ba8f35092ce1373c29122f85a7a72b86f73bd88b8a9ab3d913468977049",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "a little earlier than usual",
+        "reason": "Ahead of time is the contextual early timing, and early on the same row fixes its scope."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-64f008994a6a51e1afc9d47d20a44866",
+    "row_id": "bebop-extension:N3:1370",
+    "claim_sha256": "575e617f9ea49b387e4bf1d43f5b535ee14fb144863554a7dc2d70a3fa6b7217",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "club (e.g. company sports club)",
+        "reason": "The parenthetical gives an example of the same organized interest group."
+      },
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "group with a common interest (e.g. students)",
+        "reason": "Interest group paraphrases the explicit common-interest qualification."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-6dada5e9397d547fa54b91cdafe1c487",
+    "row_id": "bebop-extension:N3:1460",
+    "claim_sha256": "f1cb483530c2a35e4b25f45dcbe969f2918b7beee112afad2d5fd68e360d7eee",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "for some reason (or other)",
+        "reason": "The optional words or other emphasize the same unidentified reason."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-bf134cbcfedd5b09b9ed8724eed2613c",
+    "row_id": "bebop-extension:N3:2129",
+    "claim_sha256": "88e62c2e6838a16c00be0298f94c7d6f051073df0548c7cfc6c255e0807f2032",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "such",
+        "reason": "This kind of and such both select the type indicated by the context."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-ffaa6df1ac565d61916b6d4f20c2cab3",
+    "row_id": "bebop-extension:N3:1995",
+    "claim_sha256": "39646c8f1c8c3e7e5004520d2e99bbe4c49cdc2518aa4f4c978ddbf7ded66825",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "dragon (esp. a Chinese dragon)",
+        "reason": "The parenthetical gives a typical cultural referent of the same mythological creature."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-ac0a06bbc2655174914c2dbe6ee0e042",
+    "row_id": "bebop-extension:N3:1537",
+    "claim_sha256": "584f2a0edf2fe1883df0f28c14b8f9bdf045e914b43dff17378929313034e883",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "interview (e.g. for a job)",
+        "reason": "The qualification identifies which interview sense when linked to the exact written form and reading."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-8f3a580e191a57c0aa599be57c27ce81",
+    "row_id": "bebop-extension:N3:312",
+    "claim_sha256": "c1f3fff7f9060c5dc006552fc2c64bd4545818f9250468aaf7c2d1883d65ec20",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "habit (usu. a bad one)",
+        "reason": "The parenthetical gives the common connotation of the noun."
+      },
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "habit (usu. a bad one)",
+        "reason": "The source fragment explicitly repeats the dictionary's common negative connotation."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-22e4fd2d4caa529cb6137d61ae6287a8",
+    "row_id": "openjlpt:N3:960",
+    "claim_sha256": "8563345db5b837ca69d1c6db2caa96b5a31f193444682262fe8b77058f0398e8",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "towel",
+        "reason": "Hand is optional in the source and identifies a use of the same item."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-272c5c28fd4f5240a891f5371d1b8793",
+    "row_id": "openjlpt:N3:1166",
+    "claim_sha256": "9eefc1a70a6ddd135163c71d597ca6c191ffb202945839638d53ad7b7857648f",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "tiger (Panthera tigris)",
+        "reason": "The scientific qualifier singles out the same species tiger."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-2d64981ff1665d2694daeca1ae30724a",
+    "row_id": "bebop-extension:N3:2146",
+    "claim_sha256": "f89076c5fec422f33215eca9a094228f7b20521e6a6d152e2b63398d75abae25",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "ginger (Zingiber officinale)",
+        "reason": "The scientific name specifies the culinary ginger named by the source."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-19c693afaa825d92ad68e58e9603798b",
+    "row_id": "openjlpt:N3:294",
+    "claim_sha256": "4f98b7b26e7c0043680759e45ec76588373e24e1c462c93bf5d6f84a5d9b0f35",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "hair (on the head)",
+        "reason": "The source head qualifier is the shorthand for on the head."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-f4ed65850a8750618a5bbb0ee102bec7",
+    "row_id": "bebop-extension:N3:1463",
+    "claim_sha256": "5f04c7b18a9e61ce8a60b09e8029dbad8f79be820e2a03a79c710777ac4d6664",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "date and time (of a meeting, departure, etc.)",
+        "reason": "The events in parentheses exemplify the context for the same scheduling information."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-2bc54d204aac5a7896bf464828f45c59",
+    "row_id": "bebop-extension:N3:681",
+    "claim_sha256": "2ec1a53eb49caaf2fce4a29d4bbacb00fd7a24e47187dacdc129fc5b9e5c1cd1",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "exactly alike (e.g. in appearance)",
+        "reason": "The parenthetical exemplifies the kind of resemblance."
+      },
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "strikingly similar",
+        "reason": "Just like in this source means strikingly alike, supported by the adjoining exactly alike."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-8c01f563f383521fac172db268db2b4a",
+    "row_id": "bebop-extension:N3:321",
+    "claim_sha256": "1efb8300e68ea92d892b719e86b6f1f42cddce3bd37bb29cf9e4e9d0dd185c8b",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "to do over again",
+        "reason": "To do again is the same repetition action, already disambiguated by repeat."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-8c7f5ec05e2e5557ba29708b4864b185",
+    "row_id": "openjlpt:N3:628",
+    "claim_sha256": "baf42d24e577b9dab696ba358786dc803c223536e06d87fe27c698c6bbd05895",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "oxygen (O)",
+        "reason": "The symbol O identifies the same chemical element."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-c0d4923bfdb45d17a457b8b3e9c43fd6",
+    "row_id": "openjlpt:N3:414",
+    "claim_sha256": "e7217071126861d59f2ce8d843fd4b8ea2b7f187d2afb79c5fe0247d1e52032a",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "Friday",
+        "reason": "The source notes the shortened Japanese form and retains the same weekday meaning."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-03b3e449359c5c96bfd977507c8d7c06",
+    "row_id": "bebop-extension:N3:1004",
+    "claim_sha256": "d30dc3dba144c2497eac42813528ff703b6d497d34d91f0c6735ae32a195bed1",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "perfectly (suited)",
+        "reason": "The qualifier restricts perfectly to how well something fits."
+      },
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "ideally",
+        "reason": "Just right is ideally suited to the object, reinforced by perfectly in the same claim."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-8263ebf7d1b350eba19ae6cccb5e3eef",
+    "row_id": "bebop-extension:N3:2174",
+    "claim_sha256": "f001c64cc577a997e000cfb9c17061b7c1e82e69f561372594060ceea3d4d4ce",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "chicken (Gallus gallus domesticus)",
+        "reason": "The scientific qualifier selects the domestic bird, distinguished in the card's gloss."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-02e9dd352b5159cdb5ce9425924d2818",
+    "row_id": "bebop-extension:N3:2665",
+    "claim_sha256": "8858dc5489210625fc32bf54d97ae79fad9b56d115c384087a9ca93024566850",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "oh!",
+        "reason": "The punctuation marks the same English interjection."
+      },
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "my!",
+        "reason": "The exclamation mark identifies my as a reaction, given the source POS and adjacent oh."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-471f5c84f04d5c7689634852a14caf9b",
+    "row_id": "bebop-extension:N3:861",
+    "claim_sha256": "167d256da72d12c28c0ba47aea29d00468c81fa09d70c6cfc313c94dccb36df1",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "(Western) playing cards",
+        "reason": "The optional Western qualifier identifies the type of playing cards."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-898f39fbd4b45ffabbdc74ecb15ae730",
+    "row_id": "bebop-extension:N3:1018",
+    "claim_sha256": "a4e5cf9d16f9960eb3a2da3b4d5d192191b4613ab3294180a88482c903914144",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "twin",
+        "reason": "The indefinite article marks the same singular noun."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-5ff92d652ea95e30a4ace4c390800198",
+    "row_id": "bebop-extension:N3:2184",
+    "claim_sha256": "f125222ee517b12d3c9782a12e1e18dd93c8ae211078205c234303a183349402",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "selecting",
+        "reason": "The noun selection and the action selecting denote the same choice process."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-722f56629902573593ba0b60619db9e4",
+    "row_id": "bebop-extension:N3:2189",
+    "claim_sha256": "2c08f8c5774b249b62c08c4f3eb0081b2e881e67fe994decc6e7368145f6e7b9",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "bear (any mammal of family Ursidae)",
+        "reason": "The taxonomy specifies that this is the animal sense of bear."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-f5b2180c61d45c16b8afce3d27c1843a",
+    "row_id": "bebop-extension:N3:2191",
+    "claim_sha256": "e4cf0bc3d22f11ece27e132ba2d98ee420b18edf00ca44934abddac7984aff9c",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "day care center",
+        "reason": "Daycare and day care are spelling variants in this compound."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-a043828e6c8c5ca4b94aae057d3548f3",
+    "row_id": "bebop-extension:N3:2198",
+    "claim_sha256": "7f07e7b87b2e7dc139921baf537f00a265cf69d530cd94b3db50d28a8afa1736",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "peach (Prunus persica)",
+        "reason": "The scientific qualifier identifies the species of the fruit meant here."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-e01537a50ed658469389a4295b29e3ab",
+    "row_id": "openjlpt:N3:1139",
+    "claim_sha256": "51752ee9d3cda47e7cb7060eba05c6f09a63eaa5dac74e0498610bc3394581e1",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "reading (books)",
+        "reason": "The qualifier confines the activity to reading books, supported by the exact form."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-67fe17280c325ef88312e035f69df98c",
+    "row_id": "bebop-extension:N3:845",
+    "claim_sha256": "fef8b7f09618535ab4d0a5a6977a0e8de482374bfb2d3876cfa5597dec270cd3",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "however",
+        "reason": "But and however introduce the same unexpected contrast when connecting these statements."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-9fa1df03580f52488c6dcd7ee1e6c3ee",
+    "row_id": "openjlpt:N3:1050",
+    "claim_sha256": "9c34bf3cfd04d5e6a3151966f0d81a1a1461db0401a8bfb7ccc745a42082d19b",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "author (usu. of a particular book)",
+        "reason": "Writer on the same row and this form's book-author use narrow the general noun."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-0cfaf32441585b1fb7caca69cee66be7",
+    "row_id": "bebop-extension:N3:1122",
+    "claim_sha256": "02ef5f5235ae05d1780dac9e70281b9095718893394e226b67fc72dca60b071b",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "absorbed in",
+        "reason": "The dictionary provides the preposition used with the activity, while the source supplies the same predicate."
+      }
+    ]
+  }
+]

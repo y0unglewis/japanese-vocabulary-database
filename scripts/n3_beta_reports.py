@@ -58,8 +58,11 @@ def make_sense_queue(entries: list[dict], collisions: dict, conflict_ids: set) -
                 "related_collision_sense_ids": sorted(by_sense[identifier] - {identifier}),
                 "source_row_ids": [claim["row_id"] for claim in sense["source_claims"]],
                 "licensed_other_level_review": enrichment.get("licensed_other_level_review", []),
-                "missing_beta_fields": [] if enrichment["status"] == "eligible_beta"
+                "missing_beta_fields": [] if enrichment["status"] in {"eligible_beta", "resolved_to_existing"}
                                        else ["reviewed_en_vi", "reviewed_example_ja_en_vi"],
+                **({"associated_sense_id": enrichment["association"]["target"]["sense_id"],
+                    "associated_target_exported": enrichment["association"]["target_exported_at_review"]}
+                   if enrichment["status"] == "resolved_to_existing" else {}),
             })
     return sorted(items, key=lambda item: (
         0 if item["batch"] == "phase3-approved" else 1 if item["status"] == "eligible_beta"
@@ -76,8 +79,15 @@ def source_dispositions(baseline: dict, by_sense: dict) -> tuple[list, list]:
             proof = enrichment.get("proof", {})
             approved_proof = proof.get("source_row_id") == claim["row_id"]
             supplemental = proof.get("partial_claim_review", {}) if approved_proof else {}
+            binding = proof.get("lexical_binding", {}) if approved_proof else {}
+            association = enrichment.get("association", {})
+            same_as_existing = association.get("binding", {}).get("row_id") == claim["row_id"]
             resolved = {(part["field"], part["part"]) for part in supplemental.get("equivalences", [])}
-            if supplemental:
+            if same_as_existing:
+                status = "represented_by_existing_identity"
+            elif binding:
+                status = "beta_support_reviewed_binding"
+            elif supplemental:
                 status = "beta_support_reviewed_claim"
             elif claim["disposition"] != "dictionary_sense_attached":
                 status = "prototype_specific_sense_only" if approved_proof else "gloss_adjudication_pending"
@@ -87,7 +97,8 @@ def source_dispositions(baseline: dict, by_sense: dict) -> tuple[list, list]:
                          "proof_for_exported_form": approved_proof})
             for field in claim["gloss_claims"]:
                 for position, part in enumerate(field["parts"], 1):
-                    if part["status"] != "matched" and (field["position"], position) not in resolved:
+                    if (part["status"] != "matched" and (field["position"], position) not in resolved
+                            and not (binding or same_as_existing)):
                         issues.append({"row_id": claim["row_id"], "sense_id": item["sense_id"],
                                        "field_position": field["position"], "fragment_position": position,
                                        "source_original": field["original"], **part,

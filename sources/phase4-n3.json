@@ -1,13 +1,13 @@
 {
-  "version": "0.2.0-beta.3",
+  "version": "0.2.0-beta.4",
   "previous_beta": {
-    "version": "0.2.0-beta.2",
-    "filename": "JLPT_Phase_4_N3_v0.2.0-beta.2.zip",
-    "commit": "cccfc8aa61d253466dfdf0fdaa8c6f50074c66f8",
-    "sha256": "12d5bba4c09fc4d0e6812b092b5640f5fe1f2139685efa651ea40c7cc3c99008",
+    "version": "0.2.0-beta.3",
+    "filename": "JLPT_Phase_4_N3_v0.2.0-beta.3.zip",
+    "commit": "e5343eaa97d34ec9c4f1d19fe19651cc0fcc52a6",
+    "sha256": "66ca85cbbab43cc5a909104c852c63ab98502578fa0f806b21ea26d68a4590c5",
     "apkg": {
-      "bytes": 316511,
-      "sha256": "3d7edaffb5df01056604ccaf8b5e1aa274b789b96efd2f11c4a5d9fc29247b6f"
+      "bytes": 483566,
+      "sha256": "e5418fcd26cfae05a7ee0f47ac915f0a3c96b0182bc209e4b2365f40dbb07bb9"
     }
   },
   "develop_checkpoint": "4119b2678ce541e9fa117736811c405781f15aa8",
@@ -29,5 +29,9 @@
   "earlier_beta1_apkg": {
     "bytes": 123819,
     "sha256": "eebb8ea94c7c9b264e6c554f573981a3f6c052e20460cc579d599bb9a28704c0"
+  },
+  "earlier_beta2_apkg": {
+    "bytes": 316511,
+    "sha256": "3d7edaffb5df01056604ccaf8b5e1aa274b789b96efd2f11c4a5d9fc29247b6f"
   }
 }

@@ -44,6 +44,14 @@ def level_state(refs: list) -> str:
     return "no_exact_form_in_licensed_level_lists"
 
 
+def pinned_dictionary(baseline: dict, keys: set) -> tuple[dict, int]:
+    with TemporaryDirectory() as directory, ZipFile(baseline["phase3_archive"]) as archive:
+        path = Path(directory) / "JMdict_e.gz"
+        with archive.open("replay/JMdict_e.gz") as source, path.open("wb") as output:
+            copyfileobj(source, output)
+        return audit_dictionary(path, keys)
+
+
 def build_held_audit(baseline: dict, curation: Path, holds: dict, hold_history: dict) -> tuple[list, dict]:
     senses = baseline["by_sense"]
     prototype_ids = {note["sense_id"] for note in baseline["prototype"]}
@@ -58,11 +66,7 @@ def build_held_audit(baseline: dict, curation: Path, holds: dict, hold_history: 
     if any(not row["assessment"].strip() or not row["next_evidence"].strip() for row in assessed.values()):
         raise ValueError("Editorial assessment and next evidence required")
     keys = {key for sense, _ in screened for key in form_keys(sense)}
-    with TemporaryDirectory() as directory, ZipFile(baseline["phase3_archive"]) as archive:
-        dictionary_path = Path(directory) / "JMdict_e.gz"
-        with archive.open("replay/JMdict_e.gz") as source, dictionary_path.open("wb") as output:
-            copyfileobj(source, output)
-        dictionary, scanned = audit_dictionary(dictionary_path, keys)
+    dictionary, scanned = baseline["beta_dictionary"]
 
     licensed = defaultdict(list)
     for level, rows in baseline["phase2"]["staging"].items():

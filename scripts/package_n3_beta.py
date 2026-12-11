@@ -10,15 +10,17 @@ from scripts.collect_bebop import ROOT
 from scripts.package_audit import verify_bundle, write_verified_zip
 
 
-QA_REPORT = "reports/coverage/phase-4-n3-beta3-backend-qa.json"
+QA_REPORT = "reports/coverage/phase-4-n3-beta4-backend-qa.json"
 DOCUMENTS = ("NOTICE.md", "N3_BETA_IMPORT.md", "N3_BETA_REPRODUCING.md", "N3_REPRODUCING.md",
-             "reports/coverage/phase-4-n3-beta3.md", QA_REPORT,
+             "reports/coverage/phase-4-n3-beta4.md", QA_REPORT,
              "sources/phase4-n3.json",
              "sources/phase3-n3.json", "schemas/n3-canonical.schema.json", "schemas/n3-enriched.schema.json")
 BUILD_MEMBERS = (
     "summary.json", "canonical/n3-enriched.json", "canonical/identity-registry.json",
     "canonical/enriched-beta-senses.jsonl", "reports/checkpoint.json", "reports/sense-queue.jsonl",
     "reports/held-senses.jsonl", "reports/held-evidence-audit.jsonl", "reports/source-dispositions.jsonl",
+    "reports/held-adjudication.jsonl", "reports/held-evidence-backlog.jsonl",
+    "reports/identity-associations.jsonl", "reports/cross-level-handoff.jsonl",
     "reports/gloss-fragments-to-review.jsonl",
     "reports/evidence-review-log.jsonl", "reports/recovery-cases.jsonl", "reports/reading-annotations.jsonl",
     "reports/level-conflicts.jsonl", "reports/example-dispositions.jsonl", "reports/front-collisions.json",

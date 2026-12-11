@@ -25,10 +25,22 @@ def read_predecessor(path: Path, pin: dict, baseline: dict) -> dict:
         if bundle.read("canonical/identity-registry.json") != baseline["registry_bytes"]:
             raise ValueError("The predecessor registry differs from the pinned canonical registry")
         update_tsv = bundle.read("anki/Ocean_Ember_N3_Beta.tsv")
+        enriched = bundle.read("canonical/enriched-beta-senses.jsonl").splitlines()
+        queue = [json.loads(line) for line in bundle.read("reports/sense-queue.jsonl").splitlines()]
+        held_audit = [json.loads(line) for line in bundle.read("reports/held-evidence-audit.jsonl").splitlines()]
     if (checkpoint["version"], checkpoint["input_sha256"]) != (pin["version"], baseline["bundle"]["sha256"]):
         raise ValueError("The predecessor checkpoint belongs to a different beta or Phase 3 input")
+    by_id = check_index(queue, lambda row: row["sense_id"], baseline["by_sense"], "Predecessor queue")
+    admitted = {key for key, row in by_id.items() if row["status"] == "eligible_beta"}
+    check_index(enriched, lambda line: json.loads(line)["sense_id"], admitted, "Accepted enriched rows")
+    held = {key: row for key, row in by_id.items() if row["status"].startswith("held_")}
+    audit = check_index([row for row in held_audit if row["sense_id"] in held],
+                        lambda row: row["sense_id"], held, "Predecessor held audit")
+    if len(admitted) != summary["beta_notes"] or any(audit[key]["current_status"] != row["status"] for key, row in held.items()):
+        raise ValueError("The predecessor active queue and held audit differ")
     return {"archive": {**archive, "file": pin["filename"], "version": pin["version"], "commit": pin["commit"]},
-            "checkpoint": checkpoint, "update_tsv": update_tsv, "notes": summary["beta_notes"]}
+            "checkpoint": checkpoint, "update_tsv": update_tsv, "enriched_rows": frozenset(enriched),
+            "queue": by_id, "held_audit": audit, "notes": summary["beta_notes"]}
 
 
 def check_index(rows, key, expected, label):

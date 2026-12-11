@@ -1,5 +1,8 @@
 # Changelog
 ## Unreleased
+- Added 289 reviewed N3 notes in private beta v0.2.0-beta.4 and kept all 2,035 accepted Beta.3 note rows and GUIDs. The deck contains 2,324 notes.
+- Recorded 92 source-to-existing sense associations and 143 sense-supported other-level candidates, with original identities, qualified evidence and remaining blockers preserved.
+- Added narrowly scoped grammar and lexical binding validation, per-sense held decisions, a separate evidence backlog and repeated Anki update QA from all four baselines.
 - Completed the N3 bilingual queue in private beta v0.2.0-beta.3. Reviewed 800 queued senses, admitted 795 and recorded five editorial holds. Admitted 25 further senses after scoped rechecks, bringing the deck to 2,035 notes while preserving all 1,215 Beta.2 GUIDs and accepted content.
 - Re-screened 2,669 held decisions against the pinned dictionary and licensed form references. Preserved original source claims and hold history, and recorded the evidence still needed for 2,644 unresolved senses.
 - Verified the GUID-keyed Beta.3 update from v0.1.1, Beta.1 and Beta.2 in Anki 25.9.2. Confirmed existing schedules, optional preferences and personal tags survive repeated imports.

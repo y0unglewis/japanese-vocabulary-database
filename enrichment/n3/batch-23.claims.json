@@ -1,0 +1,572 @@
+[
+  {
+    "sense_id": "jvd-s-26d17b176e815aeaadd5f3112bdaed69",
+    "row_id": "bebop-extension:N3:1769",
+    "claim_sha256": "886c5907a419a16d8449b2b07af6d9f469cfb5e4cb3f44da124661c8c4749132",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "inner part",
+        "reason": "Inner side describes the same inward-facing region as inner part."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-71830a7dabad5c37a917544f6f587705",
+    "row_id": "openjlpt:N3:837",
+    "claim_sha256": "08a75eba4bd14ce66b7a9a8d14b751f14a18987af9c7b6655182de44514afa1a",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "that is (to say)",
+        "reason": "The parentheses mark an optional continuation of the same reformulation."
+      },
+      {
+        "field": 2,
+        "part": 1,
+        "dictionary_gloss": "namely",
+        "reason": "The parenthetical supplies i.e. as an English gloss of the same reformulation."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-d63c49b589ed5668a811f62d680d62e0",
+    "row_id": "bebop-extension:N3:2213",
+    "claim_sha256": "042bb2441b8a578e616682a27119c7102a827d734793e06106015bf29ead7287",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "anciently",
+        "reason": "Long ago expresses the distant historical time denoted by anciently."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-1ac4a13b6c5a5be0b833306eb709ccaa",
+    "row_id": "bebop-extension:N3:1034",
+    "claim_sha256": "116aa9a0719d0ed98f222fb2944bab1af6a22a2c494df9200c7765bf5dabd918",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "to hit (someone)",
+        "reason": "Strike on the same row and the dictionary's recipient qualification identify physical hitting."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-4bf7eeb38530586ba92839e517b28c82",
+    "row_id": "openjlpt:N3:605",
+    "claim_sha256": "a4439c7fdbfb228a1e885256789d06c51f7acd2845f2aa41eb14302cbbc35506",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "seat (esp. in public places or places with assigned seating)",
+        "reason": "The qualification identifies the seat use typical for this noun."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-81a05ecece6d5f1aa56b062d216338e5",
+    "row_id": "bebop-extension:N3:184",
+    "claim_sha256": "5cc698c349632ed21a85ccfe8a6c420f232b23cb784110e18f21413d41fe88cc",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "basket (shopping, etc.)",
+        "reason": "Shopping is one use of the basket referred to by the unqualified source fragment."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-0894a455e7ff5385aa161bc10bacbbf2",
+    "row_id": "bebop-extension:N3:2226",
+    "claim_sha256": "dec7aae32b53ee51c768780c0f8ede16736cfecc79d3d37823ca2036f94ccdcc",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "with each other",
+        "reason": "Each other expresses reciprocity and is paired with mutually on the same row."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-666044c5b0175082baddaad24fd11e60",
+    "row_id": "bebop-extension:N3:2227",
+    "claim_sha256": "8568f47c2c2b74e6056554eb93c0d66b00cbb59080d4bdc36128dad3d7810458",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "inside a car (train, bus, etc.)",
+        "reason": "The main part preserves the interior relation."
+      },
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "inside a car (train, bus, etc.)",
+        "reason": "The source comma separates the listed vehicles automatically, but bus and train are part of the same interior gloss."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-26b55c51db8f5902812388bba7877687",
+    "row_id": "openjlpt:N3:1378",
+    "claim_sha256": "6bc2b52262b23d6b95e1aa6921124bc298313999100714ab0f4ce3fcb3942c37",
+    "equivalences": [
+      {
+        "field": 2,
+        "part": 1,
+        "dictionary_gloss": "adult female",
+        "reason": "Woman on the same row supplies the adult human scope of female."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-9094b1d31ede53da9d24894a09ecb930",
+    "row_id": "openjlpt:N3:1022",
+    "claim_sha256": "8017849986a4ae5cf479e69d4ba5b691223f1cc07cc4160238d1c9beb22bff19",
+    "equivalences": [
+      {
+        "field": 2,
+        "part": 1,
+        "dictionary_gloss": "arriving late",
+        "reason": "Late coming is an alternate wording for arriving late."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-52a75af2f2465f3a99892b685409ad01",
+    "row_id": "bebop-extension:N3:757",
+    "claim_sha256": "1e3634162a5e276f43ae1ee1fb8e5b7e443608841f14f7c3e6555779c390c7dc",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "sense",
+        "reason": "Good sense is practical judgment, paired with wisdom in the same licensed claim."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-7ebd5f6a674d517c931bc4742ebc3356",
+    "row_id": "bebop-extension:N3:1807",
+    "claim_sha256": "80761b2469d4f775e9c58bca56f6c39ba99541e72575fd2f1a3507dfa15bded6",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "exterior",
+        "reason": "Outer side names the exterior part, supported by outside on the same row."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-bbda20d2ec0c53a4baedbb1a87acc5ad",
+    "row_id": "bebop-extension:N3:1348",
+    "claim_sha256": "2c5aaff1bdc826fc68ca111fe8db716d95d57d41701ba8bec981ce89dc3d9a47",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "study by observation",
+        "reason": "Observe alongside to tour identifies the activity of learning through observation on a visit."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-58b7e2d885d753148c81f7b7ef7a8904",
+    "row_id": "bebop-extension:N3:2258",
+    "claim_sha256": "7ead52f8479ec09d81a53a44a3cf63f8141704b7d37d8fa279083293ff4ca13d",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "from the bottom of one's heart",
+        "reason": "Wholeheartedly expresses sincerity from the heart, corroborated by sincerely."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-8c039c27bba957d4a7f957da30316a8d",
+    "row_id": "bebop-extension:N3:1709",
+    "claim_sha256": "2c28c3c26ee9ffa33f37c96653b77b85f476397cea5d7a048ed64b8091266c87",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "to be helpful",
+        "reason": "Help in an objectless property gloss means to be helpful, in agreement with the source's to be useful."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-8d86d90d42095fbe93972e02b054bce8",
+    "row_id": "bebop-extension:N3:721",
+    "claim_sha256": "517759f3def4a8a6b7d7e71ec3ee94c35574f2619849fd1d4371efdf72695aae",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "to pass (of time)",
+        "reason": "The adjacent elapse constrains pass to the passage of time."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-bd3d74cae8545b1983853026eff97051",
+    "row_id": "bebop-extension:N3:1523",
+    "claim_sha256": "d5d1dcfa4b7f93fbd9e631d6ae05af5e1271183989937ea07d6c6b4d60dfe5c7",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "counter",
+        "reason": "Service counter narrows counter to an in-person point of service, reinforced by ticket window."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-061d5ef1c6935fd981679f26e76b533a",
+    "row_id": "openjlpt:N3:170",
+    "claim_sha256": "2ec79ea649f4083ed4b5dfb8b9116be82741ab8626648d33b9490066ab6ead35",
+    "equivalences": [
+      {
+        "field": 2,
+        "part": 1,
+        "dictionary_gloss": "very much",
+        "reason": "The source sets much alongside very and greatly, supporting the degree adverb."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-9364b614c1075abb8c65055da4ae5622",
+    "row_id": "bebop-extension:N3:2074",
+    "claim_sha256": "a568235633f41dc93b79add324b689da9aaf076ff8dd531d95b4d45a3364bafc",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "return favour",
+        "reason": "The participial wording and spelling difference name the same reciprocal favour."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-00e1a39014bc52619fd35192a021c9ab",
+    "row_id": "bebop-extension:N3:1467",
+    "claim_sha256": "f9a2c2396f6e732e32e82c06271311ce067029fb433cff356d64bee68ed86e47",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "climb",
+        "reason": "Uphill qualifies climb in the same direction as ascent on the source row."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-164fec3306f6518fa5d2466677ca3de6",
+    "row_id": "bebop-extension:N3:2666",
+    "claim_sha256": "669b9993b98b02dcf55c2004f25caa2b4e59c3e742db2d891c338c3cfec07d0a",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "eggplant (Solanum melongena)",
+        "reason": "The scientific qualifier identifies the same vegetable."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-3f0ad292f4b25604a799450cabc9a02e",
+    "row_id": "bebop-extension:N3:1335",
+    "claim_sha256": "6b4c09305fc8a2b17b42d2c5db6988c609a3653cf9503784b4fa58818b783f24",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "grade in school",
+        "reason": "Year in school on the same source row restricts grade to a school cohort."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-67092d54ce3459ae8a15ef5d7f077610",
+    "row_id": "openjlpt:N3:1278",
+    "claim_sha256": "727dc2cbeb12bac619494827d177fad647feb7585207dc2bf6dae345b1723085",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "bankruptcy",
+        "reason": "Personal is optional on the source row and names one subtype of the same financial condition."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-6f9fcf29a53b50b28318059b383b0d5c",
+    "row_id": "bebop-extension:N3:1159",
+    "claim_sha256": "7affcfa094ba410bc54884ec2bec546c161d7e617f37cf0ee61911be012b2b59",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "rent (house, apartment, etc.)",
+        "reason": "The parenthetical identifies the housing use of rent."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-1b5b72dc8cb35a8cbd08cd68889cfb68",
+    "row_id": "bebop-extension:N3:669",
+    "claim_sha256": "bffc3fcb31b3229ecf47c515737c17560c092fdb1bb1f5b9a4e83068cf9e53b0",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "moving forward",
+        "reason": "The source infinitive and pinned gerund describe the same movement."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-f2c6795857315d4ca7236e385eb08dcc",
+    "row_id": "bebop-extension:N3:447",
+    "claim_sha256": "1ee118a8d486018a4e751babaa11c1aacd1fdd278781312f59695ba1c4604126",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "to cry (out)",
+        "reason": "Cry out includes the optional particle shown in the exact dictionary gloss."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-0d628967243d5a35916b58bb4e40b69c",
+    "row_id": "bebop-extension:N3:1442",
+    "claim_sha256": "45a08e577e7c49c2f5227aa79435e7ea9a3442588959b3fcde0af1520fb0edf1",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "(pocket) diary",
+        "reason": "The dictionary marks pocket as an optional descriptor of the same portable diary."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-3fd6d96fd93d54aa836f707d73364427",
+    "row_id": "bebop-extension:N3:2315",
+    "claim_sha256": "25ab1d4caee8f9e02f99633edea94a581cb7d3d3a48356491065dda525eaf6bb",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "against one's will",
+        "reason": "Someone's spells out the person whose wishes are overridden in the same construction."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-501b51a1460d59b4917ffd73706caef3",
+    "row_id": "bebop-extension:N3:2313",
+    "claim_sha256": "6c529d05e05758782a0dfcfe77d535530c4b7d2824575096a4ef58c36374d5b8",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "at times",
+        "reason": "At times and sometimes describe the same intermittent occurrence."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-b7a35ed0db7155bc9a64dadc49210d28",
+    "row_id": "bebop-extension:N3:2314",
+    "claim_sha256": "cedca0daba547f2b4b9b0ca9746d08f0b3b22d9ab268b22323bf3ad247820a6c",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 3,
+        "dictionary_gloss": "oat (oats)",
+        "reason": "The plural oats is explicitly given in the parenthetical."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-646af62a0d89553887f2a4708b625409",
+    "row_id": "bebop-extension:N3:2329",
+    "claim_sha256": "6c07cd888777476391e867d25926bf99218dcfa85382c9903a9dd44697f9ddb8",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "a little more (than usual)",
+        "reason": "The first source gloss a little extra gives the small degree in the dictionary qualifier."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-b5c1a1ee87bd5cc6aa7d97a90035f0a7",
+    "row_id": "bebop-extension:N3:1522",
+    "claim_sha256": "c7558e1bea102e28ad6ad9ad733e9ee9d2ca3b175630aff2a27a3d542da3f406",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "to put (it all) together",
+        "reason": "The parenthetical supplies the optional object of the same action."
+      },
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "to collect",
+        "reason": "Compile here means collect and combine material, narrowed by put together on the same row."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-a4580873af9e57119ee7277622ad07b4",
+    "row_id": "bebop-extension:N3:784",
+    "claim_sha256": "296ab6289cfa831dac499ff247be4c9ed016b7ea8896d532b6bf5a3601367501",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "passage (of people or vehicles)",
+        "reason": "Traffic on the same row establishes the movement of people or vehicles."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-4502790761d759f8a53aa1b0dfaeabe7",
+    "row_id": "bebop-extension:N3:2342",
+    "claim_sha256": "ecdca754776c0083f61a54611b12258138ad8641cc5ad6698c81ebe0d68149bd",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "after school (at the end of the day)",
+        "reason": "The parenthetical makes the same post-class timeframe explicit."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-8e801a50fbb95749a37ed6c66f763926",
+    "row_id": "bebop-extension:N3:1223",
+    "claim_sha256": "8acfb1e90bb2f57a135f4792641958802a336f0612fa0e1cdf689eaa22e9d032",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "to divide (into)",
+        "reason": "The dictionary restates the same action with an optional result complement."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-9719f3b66ca75da68f012db4e3ef5703",
+    "row_id": "bebop-extension:N3:1334",
+    "claim_sha256": "070c03b6d7f6b18e4a236006728b4b16fb0c940d4a27da6e255ebfefcd85ba77",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "cheers",
+        "reason": "The source adds exclamation punctuation to the same interjection."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-6c6fddb4cb485f728d9bc1c32d8fbd0a",
+    "row_id": "bebop-extension:N3:734",
+    "claim_sha256": "fe892cff0587c0f60808bf05275ae610e84f7a3d93c5445d554af4c70ad4efbb",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "to try (out)",
+        "reason": "The optional particle specifies the trial sense already reinforced by to test."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-7d6ea3cb58da5858a2a5ba745e62093c",
+    "row_id": "bebop-extension:N3:1527",
+    "claim_sha256": "cf98e1ec8a004923e785e90352faf133356376a1a79df09cd5d15e1b17248d79",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "full (of people)",
+        "reason": "The source explicitly supplies the optional qualification with the same meaning."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-d15ce666b4c454a08c5189ae7e6dfc2a",
+    "row_id": "bebop-extension:N3:2348",
+    "claim_sha256": "80e0fe4c7cd8530f198d7dde99b29d6a1a80bb91b6f46a7e3316f56ab3f148d8",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "aquarium (building)",
+        "reason": "The qualifier selects the public installation sense rather than a single tank."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-da970902b74d559f9b97be751d9fffe8",
+    "row_id": "bebop-extension:N3:680",
+    "claim_sha256": "66ce04996c73559c84079922ef16db65f80904e14af1ea9fed31813cb94b5709",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "to grow (up)",
+        "reason": "The source includes the optional particle shown in the dictionary."
+      },
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "to grow (up)",
+        "reason": "The basic intransitive verb expresses the same growth action."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-41b9e59d3efa50a2ae9c2471f851dffc",
+    "row_id": "bebop-extension:N3:2353",
+    "claim_sha256": "ff8515fad1abe7756006cc5399c77c1d00045d76ef30840e376f5d4c8520d909",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "athletic meet (esp. at a school)",
+        "reason": "The dictionary qualifies the same athletic meet with its usual venue."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-c922dd13ae8d594c96c5a40d5054f571",
+    "row_id": "bebop-extension:N3:2356",
+    "claim_sha256": "a4767b1fbff688e928683a9bbe91bf17fa5c4d93b5d4c8f926e150a47d87b2f5",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "uproar",
+        "reason": "To make a fuss describes producing the uproar named in the adjacent source fragment."
+      }
+    ]
+  }
+]
