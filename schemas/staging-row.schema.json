@@ -1,0 +1,160 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "JLPT Phase 2 source row",
+  "type": "object",
+  "required": [
+    "row_id", "source_record_id", "entry_id", "anki_guid", "level", "status", "expression", "reading", "reading_validation",
+    "comparison_key", "en_glosses", "vi_glosses", "pos", "verb_group", "transitivity", "other_forms",
+    "other_readings", "jmdict", "examples", "frequency", "frequency_rank", "textbook_tags", "exam_evidence",
+    "exam_priority", "review_status", "issues", "provenance"
+  ],
+  "$defs": {
+    "optional_text": {"type": ["string", "null"], "minLength": 1},
+    "optional_texts": {
+      "type": ["array", "null"], "minItems": 1, "items": {"type": "string", "minLength": 1}
+    },
+    "level": {"enum": ["N3", "N4", "N5", "N2", "N1"]},
+    "optional_count": {"type": ["integer", "null"], "minimum": 0},
+    "sentence_attribution": {
+      "type": "object", "required": ["id", "url", "license", "license_url", "attribution"],
+      "properties": {
+        "id": {"type": "integer", "minimum": 1},
+        "url": {"type": "string", "format": "uri"},
+        "license": {"enum": ["CC-BY-2.0-FR", "CC0-1.0"]},
+        "license_url": {"type": "string", "format": "uri"},
+        "attribution": {"type": "string", "minLength": 1}
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {"properties": {"status": {"const": "valid"}}},
+      "then": {"properties": {"comparison_key": {"type": "array"}, "reading_validation": {"properties": {"status": {"const": "valid"}}}}},
+      "else": {"properties": {"comparison_key": {"type": "null"}}}
+    },
+    {
+      "if": {"not": {"required": ["raw"]}},
+      "then": {
+        "required": ["source_example_count", "held_example_count"],
+        "properties": {
+          "status": {"const": "valid"},
+          "level": {"enum": ["N3", "N4", "N5", "N2"]},
+          "source_example_count": {"type": "integer", "minimum": 0},
+          "held_example_count": {"type": "integer", "minimum": 0},
+          "examples": {"items": {
+            "properties": {
+              "license_status": {"const": "verified"},
+              "source": {
+                "type": "object", "required": ["provider", "snapshot_version", "japanese", "english"],
+                "properties": {
+                  "provider": {"const": "Tatoeba"}, "snapshot_version": {"type": "string", "minLength": 1},
+                  "japanese": {"$ref": "#/$defs/sentence_attribution"}, "english": {"$ref": "#/$defs/sentence_attribution"}
+                }
+              }
+            }
+          }},
+          "provenance": {"properties": {"admission_status": {"const": "staging"}}}
+        }
+      }
+    }
+  ],
+  "properties": {
+    "row_id": {"type": "string", "minLength": 1},
+    "source_record_id": {"type": ["string", "null"], "pattern": "^[0-9a-f]{32}$"},
+    "entry_id": {"$ref": "#/$defs/optional_text"},
+    "anki_guid": {"$ref": "#/$defs/optional_text"},
+    "level": {"$ref": "#/$defs/level"},
+    "status": {"enum": ["valid", "unresolved"]},
+    "expression": {"$ref": "#/$defs/optional_text"},
+    "reading": {"$ref": "#/$defs/optional_text"},
+    "reading_validation": {
+      "type": "object", "required": ["status", "kind", "reason"],
+      "properties": {
+        "status": {"enum": ["valid", "abnormal", "unverified"]},
+        "kind": {"enum": ["kana", "prefix_notation", "suffix_notation", null]},
+        "reason": {"$ref": "#/$defs/optional_text"}
+      }
+    },
+    "comparison_key": {
+      "type": ["array", "null"], "minItems": 2, "maxItems": 2, "items": {"type": "string", "minLength": 1}
+    },
+    "en_glosses": {"$ref": "#/$defs/optional_texts"},
+    "vi_glosses": {"$ref": "#/$defs/optional_texts"},
+    "pos": {"$ref": "#/$defs/optional_texts"},
+    "verb_group": {"enum": ["godan", "ichidan", "irregular", "other", null]},
+    "transitivity": {"enum": ["transitive", "intransitive", "both", "not_applicable", null]},
+    "other_forms": {"$ref": "#/$defs/optional_texts"},
+    "other_readings": {"$ref": "#/$defs/optional_texts"},
+    "jmdict": {
+      "type": ["object", "null"], "required": ["entry_id", "sense_index"],
+      "properties": {
+        "entry_id": {"type": "integer", "minimum": 1},
+        "sense_index": {"type": ["integer", "null"], "minimum": 1},
+        "source_id": {"$ref": "#/$defs/optional_text"}
+      }
+    },
+    "examples": {
+      "type": ["array", "null"], "minItems": 1,
+      "items": {
+        "type": "object", "required": ["ja", "en", "vi", "source", "sense_id", "source_position", "license_status", "license_reason"],
+        "properties": {
+          "ja": {"$ref": "#/$defs/optional_text"}, "en": {"$ref": "#/$defs/optional_text"},
+          "vi": {"$ref": "#/$defs/optional_text"}, "sense_id": {"$ref": "#/$defs/optional_text"},
+          "source": {"type": ["object", "null"]},
+          "source_position": {"type": "integer", "minimum": 1},
+          "license_status": {"enum": ["verified", "needs_review"]},
+          "license_reason": {"type": "string", "minLength": 1}
+        }
+      }
+    },
+    "frequency": {
+      "type": ["object", "null"], "required": ["value", "unit", "source_id", "scope"],
+      "properties": {
+        "value": {"type": "number", "minimum": 0}, "unit": {"type": "string", "minLength": 1},
+        "source_id": {"type": "string", "minLength": 1}, "scope": {"type": "string", "minLength": 1}
+      }
+    },
+    "frequency_rank": {"type": ["integer", "null"], "minimum": 1},
+    "textbook_tags": {"$ref": "#/$defs/optional_texts"},
+    "exam_priority": {"enum": ["P1", "P2", "P3", "P4", null]},
+    "exam_evidence": {
+      "type": ["array", "null"], "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["source_id", "kind", "level", "document_id", "token_count", "distinct_document_count",
+                     "match_status", "match_method", "scope", "url", "attribution"],
+        "properties": {
+          "source_id": {"type": "string", "minLength": 1},
+          "kind": {"enum": ["official_exam", "official_sample", "community_unverified", "corpus", "textbook", "other"]},
+          "level": {"enum": ["N3", "N4", "N5", "N2", "N1", null]},
+          "document_id": {"$ref": "#/$defs/optional_text"},
+          "token_count": {"$ref": "#/$defs/optional_count"},
+          "distinct_document_count": {"$ref": "#/$defs/optional_count"},
+          "occurrence": {"enum": ["present", null]},
+          "match_status": {"enum": ["verified", "ambiguous", "unverified"]},
+          "match_method": {"type": "string", "minLength": 1},
+          "scope": {"type": "string", "minLength": 1},
+          "url": {"type": "string", "format": "uri"},
+          "attribution": {"type": "string", "minLength": 1}
+        }
+      }
+    },
+    "review_status": {"enum": ["unreviewed", "needs_review"]},
+    "issues": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+    "provenance": {
+      "type": "object", "required": ["source_id", "source_version", "original_id", "path", "row_number",
+                                       "url", "level", "snapshot_sha256", "admission_status"],
+      "properties": {
+        "source_id": {"type": "string", "minLength": 1},
+        "source_version": {"type": "string", "minLength": 1},
+        "original_id": {"$ref": "#/$defs/optional_text"},
+        "path": {"type": "string", "minLength": 1},
+        "row_number": {"type": "integer", "minimum": 1},
+        "url": {"type": "string", "format": "uri"},
+        "level": {"$ref": "#/$defs/level"},
+        "snapshot_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+        "admission_status": {"$ref": "#/$defs/optional_text"}
+      }
+    }
+  }
+}

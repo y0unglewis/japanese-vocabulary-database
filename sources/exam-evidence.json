@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "status": "word-level-observations-unavailable",
+  "ranking_ready": false,
+  "sources": [
+    {
+      "id": "bebop-v1-sample-aggregates",
+      "kind": "official_sample",
+      "status": "reference-only",
+      "version": "Bebop research v1.0",
+      "url": "https://bebopjapanese.com/jlpt-word-list#evidence",
+      "attribution": "Bebop; official sample materials by Japan Foundation and JEES",
+      "scope": "Publisher reports aggregate coverage from the 2009 sample booklets and 2012 official practice workbook. Word-level counts and document IDs were unavailable."
+    },
+    {
+      "id": "jlpt-published-samples",
+      "kind": "official_sample",
+      "status": "reference-only",
+      "version": null,
+      "url": "https://www.jlpt.jp/e/samples/forlearners.html",
+      "attribution": "Japan Foundation and Japan Educational Exchanges and Services",
+      "scope": "Official sample questions and workbooks. The official pages returned maintenance or HTTP 503 during acquisition. No observed word metadata was admitted."
+    },
+    {
+      "id": "jlpt-administered-exams",
+      "kind": "official_exam",
+      "status": "reference-only",
+      "version": null,
+      "url": "https://www.jlpt.jp/sp/e/faq/",
+      "attribution": "Japan Foundation and Japan Educational Exchanges and Services",
+      "scope": "Existing official workbooks select questions from previous tests. Session-level provenance for specific questions was unavailable."
+    }
+  ],
+  "observations": []
+}
