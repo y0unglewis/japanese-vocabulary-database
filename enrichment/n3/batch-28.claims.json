@@ -1,0 +1,677 @@
+[
+  {
+    "sense_id": "jvd-s-f0f61ed171a15fa4aa8d953ed6fd4771",
+    "row_id": "openjlpt:N3:1495",
+    "claim_sha256": "d5267ec49db9737023d8ea0b5af7da8403d1584d4ef15370f7ca8f3db70175b2",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "inquiry (about someone's health)",
+        "reason": "Enquiry is the spelling variant of inquiry here; the adjacent sympathy and concern restrict it to someone's welfare."
+      },
+      {
+        "field": 3,
+        "part": 1,
+        "dictionary_gloss": "expression of sympathy",
+        "reason": "Concern for someone affected is the sympathy shown by this visit or inquiry."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-668b14f061aa51edb82f9abd1ba12ccb",
+    "row_id": "openjlpt:N3:297",
+    "claim_sha256": "f3a7916af50f17970fe0dd107bd7a9051315d5175cb55d6f6f0385af235d1745",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "Tuesday",
+        "reason": "The parenthetical labels the shortened Japanese form while the weekday remains identical."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-b566268b07175e4b808bdd786ffc96b7",
+    "row_id": "bebop-extension:N3:638",
+    "claim_sha256": "2be2eb8ca43f65605ae29d619618840a2dfd661049c7aae9599a511e178ccda4",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "at the most",
+        "reason": "English at most and at the most express the same upper limit."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-017fc14e0f2151aeaa6a1fbba8695595",
+    "row_id": "bebop-extension:N3:2369",
+    "claim_sha256": "23b7d7185db63458a683f12569a2a5ad1689e555dcb10e1842ba8791e080b4f1",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "whale (Cetacea spp.)",
+        "reason": "The taxonomic qualifier names the group of animals intended by whale."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-88d1f18aea33548caf4747a19c299f5d",
+    "row_id": "bebop-extension:N3:2368",
+    "claim_sha256": "bff73f8052d7d7f95c3edaf7d27b201b03281612d65bd3ed10f5dcbfcaebd788",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "foreigner (esp. a Westerner)",
+        "reason": "The qualifier specifies a frequent referent without changing the category, and the card notes the marked register."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-d205ed5fb97657c7b063fef5b6d1a6cf",
+    "row_id": "bebop-extension:N3:2370",
+    "claim_sha256": "74ee70dc9a65ffa8101e807c6c906a8c1d530f290f355f1ee1e9c2fee850baf4",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "dead of night",
+        "reason": "Middle of the night denotes the hours deep in the night, matching this temporal gloss."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-fe792ec7b7d45d2dac394be6940bd6ba",
+    "row_id": "bebop-extension:N3:2544",
+    "claim_sha256": "846ac6b0c80405657955f101d4836eecd6e756b5be45891e0fba966632cd2356",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "giraffe (Giraffa camelopardalis)",
+        "reason": "The scientific qualifier fixes the ordinary zoo animal meaning."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-0641517e60775e078eb5b07eb2844b0d",
+    "row_id": "bebop-extension:N3:1457",
+    "claim_sha256": "d93423e1b86bc03d95246e52a338eb0315e19af1beec09363188e78e537584ed",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "good friend",
+        "reason": "Good friends pluralizes the same relationship or people described by good friend."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-4f71d28b242f57b2be64476ad5a47e45",
+    "row_id": "bebop-extension:N3:2379",
+    "claim_sha256": "162fa606450cbafec7d2d462c95b7e4ea5060c5f654e34a1359f5d2cf6d68890",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "takeout (food)",
+        "reason": "Takeaway on the same row confirms that takeout means food."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-875e573675505de09b57a415fafbcfdc",
+    "row_id": "bebop-extension:N3:2378",
+    "claim_sha256": "622a7c27269dd481bb23120e9b34eba4453cc6eef0a8be490f70e89e2d5c204d",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "tuna (Thunnus spp.; esp. the Pacific bluefin)",
+        "reason": "The taxonomic scope and typical species describe the same class of fish."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-afde2c053f0655ce838fe212e629ce9f",
+    "row_id": "bebop-extension:N3:1291",
+    "claim_sha256": "0fabcc04c6b948ad1cd896294710b008fb4bc311fabdeebb3a6ee335980995cc",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "sold-out",
+        "reason": "The source and dictionary use hyphenation suited to two English grammatical positions."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-510dfa2eca5b5560a991e7347c0c0990",
+    "row_id": "bebop-extension:N3:1524",
+    "claim_sha256": "0723c92e13d8efcdc7607c2dd9589a11b430866ce72f582dc796677b390c0038",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "(thick) scarf",
+        "reason": "The optional adjective describes the same cold-weather accessory."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-669d6f21bde05be7a2c4b4d9df6dcc44",
+    "row_id": "bebop-extension:N3:2388",
+    "claim_sha256": "6215c754c72fda976ea998a73f9366c216d098840b5f2bc182e7e918f3d1c1a2",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "indoors",
+        "reason": "The Japanese の construction produces the adjectival English indoor from the same spatial noun."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-e4f4c4c652685f58b4e222add78c5e89",
+    "row_id": "openjlpt:N3:1096",
+    "claim_sha256": "5bb0bb0409b6d802e0074d2b636bc007568bf55c7a278c25bb582eee07959ef9",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "moderate (degree)",
+        "reason": "The qualification identifies the same degree of an activity."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-8e98d028800a583ea7c91b0b313cbdfd",
+    "row_id": "bebop-extension:N3:1318",
+    "claim_sha256": "22a091aa9d7f86dc859dc713dbbb6150a161d5c745cafe42ac4b613f9775c259",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "to repeat many times over",
+        "reason": "The shorter verb repeat refers to sustained repeated practice or action, also consistent with accumulate on the row."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-08a04cbf9aae5bf5a095f43636666c94",
+    "row_id": "bebop-extension:N3:1426",
+    "claim_sha256": "fa7079d14fea9c7116bb87de2076235620639e053931de25a7a3b8029deae14a",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "to pile up",
+        "reason": "Build up refers to the gradual increase also conveyed by pile up and accumulate on the row."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-8ced9affe5b958f39209b1316d91b52c",
+    "row_id": "bebop-extension:N3:1116",
+    "claim_sha256": "ab213c293522d0cc68cb061e42514de7e4146b5ab97b6fd25c987d88001fe6b9",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "to turn (towards)",
+        "reason": "The source makes the optional English direction particle explicit."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-988c7e4035e053979c405a2436695c17",
+    "row_id": "bebop-extension:N3:335",
+    "claim_sha256": "8f7d773f0196efa22e28d13a7f59a983ff4d1ee37505912344d83cbcd75fbfa1",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "(sports) ground",
+        "reason": "The source specifies the optional sports qualifier and indicates a playing field."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-28c690c2f7345dccba1d0d3314b9c51d",
+    "row_id": "bebop-extension:N3:1622",
+    "claim_sha256": "4736465e28349544bc5814e794f80258bd60f98772626a37bb83920a52da1ace",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "frequently",
+        "reason": "Frequently conveys the high frequency indicated by very often and constantly on the row."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-88c97f16a7ec5d54bb22eb1774d9d752",
+    "row_id": "openjlpt:N3:203",
+    "claim_sha256": "bacf7fce4f312c2dee892fd00d76693d6f0e8554efb058fa14c2bfb6e512dc8c",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "to exert (influence)",
+        "reason": "The optional object is influence in this source sense."
+      },
+      {
+        "field": 2,
+        "part": 1,
+        "dictionary_gloss": "to cause (e.g. damage)",
+        "reason": "Cause is the result-producing use associated with exert an effect."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-052ea985fda6593e9486129ff166b43f",
+    "row_id": "bebop-extension:N3:2409",
+    "claim_sha256": "11de820aba644b2527e6845df9ec10841766ecd05c634417a33b9c0a33d262e1",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "eel (esp. the Japanese eel, Anguilla japonica)",
+        "reason": "The named species is a typical member of the category eel."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-4b09536b19c4503d969291d90894be9f",
+    "row_id": "openjlpt:N3:86",
+    "claim_sha256": "270dbcf3662e246d5fb5068a2211aacdbbc15f536be133254dec7ce2a041398a",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "even more",
+        "reason": "Much more gives strengthened comparative degree, consistent with still more on the same row."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-e4be8ab4a19859a383717ba88ca56f49",
+    "row_id": "bebop-extension:N3:2412",
+    "claim_sha256": "15c508311e1e2a128b7e6a5f2d1ca8f8717d24dae0472c9f9dc72ba75bece1e8",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "cocoa (beverage, cocoa solids)",
+        "reason": "Hot chocolate on the same row fixes the drink use of cocoa."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-7e1365ad4ab156aeb572a7aa09286055",
+    "row_id": "bebop-extension:N3:592",
+    "claim_sha256": "0b7732e02ff8a281403c6a11be9c618337b33a92b8ffb73359f0ee57c5f217f1",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "top quality",
+        "reason": "High quality and excellent together mark the pinned superior-quality sense."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-7e5e6de40c9f5e8588031da6c845ae0a",
+    "row_id": "bebop-extension:N3:1583",
+    "claim_sha256": "cafdc227ba8563204227d9fbe80dc55aef6774e6537ba2b055d613642db20929",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "to lay (eggs)",
+        "reason": "The source fills the optional object of the same verb."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-7cdb5572739e5f959a0fb6dde34c8931",
+    "row_id": "bebop-extension:N3:2164",
+    "claim_sha256": "5ff7e583d8f0e0e60775a6eec002f99d4b7dc11233d7f3fa2315a19b22a70ae0",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "to hurt someone's feelings (pride, etc.)",
+        "reason": "The parenthetical specifies related emotions included in the exact figurative use."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-2125c7121dda5b07b13116356372c457",
+    "row_id": "bebop-extension:N3:2434",
+    "claim_sha256": "544a38d9dd7bfa87c938e2d386d34ae9f25548e7d407f8544515470cea489987",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "number one",
+        "reason": "The best refers to the top position, already established by number one on the same row."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-23920390b7c5583aa9f9f14ef31008cd",
+    "row_id": "bebop-extension:N3:2432",
+    "claim_sha256": "7282c1e6a7047abce0ac44e6d3357ba2a298785a1dd211188d784eeac2fe092f",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "(turning) round and round",
+        "reason": "The qualifier names the circular motion expressed by the adverb."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-8a244730902c560cb4f41ef737a2fd8e",
+    "row_id": "bebop-extension:N3:1419",
+    "claim_sha256": "ba4dfc2d9a7f01ad1859462171d4f19e99383abef6d115a2a2fb49c29a935832",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "but even so",
+        "reason": "The optional linking word does not change the concessive relation."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-15f3c9763aff591f82ead94b6413f61e",
+    "row_id": "bebop-extension:N3:1790",
+    "claim_sha256": "02eb36a3991182c36e30c1f4fc544809b8696fb875d6f728e65bc8ae136b0f7f",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "(various) nations",
+        "reason": "Various is the optional qualifier present in the source phrase."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-60754a58653158168696c4b46509c720",
+    "row_id": "bebop-extension:N3:2442",
+    "claim_sha256": "916c0ed4b62b0bff26cdbcceb3932266ce87d8c1fcd5c9780b619845ea619bc7",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "among (other things)",
+        "reason": "Among them selects a member within the discussed set, consistent with especially."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-76439fd50dd95f32b67a469f257effec",
+    "row_id": "bebop-extension:N3:2447",
+    "claim_sha256": "ee9c7c25dda1876e124460d06a6caccee31e95d9c52426626770d764fd8a428d",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "wasabi (Wasabia japonica)",
+        "reason": "The scientific name identifies the plant underlying the same condiment name."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-ac45640c5a895ba88923f984603e39ec",
+    "row_id": "openjlpt:N3:95",
+    "claim_sha256": "6714ad3b60e16c7989cf0bde51a6c5dfaa77fa35d022bd64989b87aaaca96351",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "rice plant (Oryza sativa)",
+        "reason": "The hyphen is optional and the scientific qualifier names the same crop."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-fc4f48b61c525e3c8c799277535ed20c",
+    "row_id": "bebop-extension:N3:849",
+    "claim_sha256": "60538cab455f4a1429506e3ce8b75528b0146b1325b18224afd8c78434e93445",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "to close (e.g. book, eyes, meeting, etc.)",
+        "reason": "The parenthetical gives typical direct or intransitive closure contexts for the same verb."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-c33b801ec2a553598886045cb25ca48d",
+    "row_id": "bebop-extension:N3:1401",
+    "claim_sha256": "a3140cc2d55c9058170b8907417bb3e583bd08a4806ec9a574e7b4e353f8144b",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "pickiness (esp. about food)",
+        "reason": "The source and dictionary agree on selectiveness, with food as the common context."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-7afa6819fb4a55898a3d8147a33657cd",
+    "row_id": "bebop-extension:N3:1189",
+    "claim_sha256": "a440ebbb8e322a903c953db69e6b60d814b3a82cfcb856ab804c198f89903045",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "yacht (esp. a sailing boat with one mast)",
+        "reason": "Sailboat on the same row establishes the sailing vessel intended."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-aaf27ed3a46f59258fa52a5578634b4b",
+    "row_id": "bebop-extension:N3:1729",
+    "claim_sha256": "9284fe232f999dbc5a6b519ed2d4db6671ea3ba0f9013e761db7ac3d8c3fb970",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "fly (any insect of infraorder Muscomorpha)",
+        "reason": "The taxonomy narrows the English word to the insect."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-b54c41bd90a95a3c9e3a2f7391a38813",
+    "row_id": "openjlpt:N3:230",
+    "claim_sha256": "8e4ff136277feeb88dcb3fa726999196b5e5b1e23178c44f82de291d2f8acf1c",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "to keep (a pet or other animal)",
+        "reason": "Raise and feed on the same row identify the animal-keeping scope."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-650a347471375e90bbac075c4b9f3367",
+    "row_id": "bebop-extension:N3:1118",
+    "claim_sha256": "7004dc1f8528235e082e6311bc12d10b3acb19650a8562bd8d42068517d5812f",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "dental cavity",
+        "reason": "Decayed tooth on the same row qualifies the cavity as dental."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-097f66b9f7ad5e379b8978027265ea51",
+    "row_id": "bebop-extension:N3:2479",
+    "claim_sha256": "c0d0199ad9fea1ccdf441994381c3b6ed9e2929180beae535eada2ed22770deb",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "pumpkin (Cucurbita sp.)",
+        "reason": "The scientific qualifier names the culinary category intended by pumpkin."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-426259af69725e4f81fc37a1858988b5",
+    "row_id": "bebop-extension:N3:2478",
+    "claim_sha256": "c7576558206ecb12191b22f4bc6c315e58cb72ea8be57717107396deded77d3e",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "bell pepper (esp. green)",
+        "reason": "The companion green pepper supplies the precise emphasis of the qualification."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-17b27813fd565f2f8cdcb307804aed9a",
+    "row_id": "bebop-extension:N3:2484",
+    "claim_sha256": "6466ad0f023fa8244192adc835bea97d1513fa0ef30c24ceeb8d5625fcf0e12a",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "garlic (Allium sativum)",
+        "reason": "The scientific qualifier names the plant used for the same ingredient."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-015adfa0439956aea29ee11ffb51a0d7",
+    "row_id": "bebop-extension:N3:2383",
+    "claim_sha256": "a51d3cc100ea07335157f3504fc158801546692227a7781c2d03b2bee12aae5c",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "dripping nose",
+        "reason": "Runny nose is the equivalent description of a nose dripping with mucus."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-f4880477438d5fceaab233dab89ca9aa",
+    "row_id": "bebop-extension:N3:2487",
+    "claim_sha256": "ad50636d60e7ffb177f4e998e21e155d0c7bd24f5de632f858a32908f5380c5b",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "plain",
+        "reason": "Open plain describes the unobstructed terrain, supported by field."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-3062cf3540dc5927918fbf68c3137d1d",
+    "row_id": "bebop-extension:N3:1430",
+    "claim_sha256": "3d34650d7fb234385cf3d7dcece7328dbd59726003c523a23bd244de7a920406",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "to fall (e.g. blossoms, leaves)",
+        "reason": "The original parenthetical gives the same examples of falling foliage or blossoms."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-92744dffcea758d9a6b6ba3a6dc8bd0e",
+    "row_id": "bebop-extension:N3:1459",
+    "claim_sha256": "fd9b4461ed01cacdafbfacd82387119d2c245b78e471a0e4bb693733bc2806cf",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "to sound",
+        "reason": "To make a sound in this source is to cause something to sound, reinforced by to ring."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-5de5bef9ebce589ab1cb82ad823996b1",
+    "row_id": "bebop-extension:N3:2498",
+    "claim_sha256": "7e600c85cedf26ee59ff254de059a168aa72f073446f7cca7273c494823db41e",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "cucumber (Cucumis sativus)",
+        "reason": "The taxonomy specifies the same culinary plant."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-0d8f82f4e6aa524391866ab1ddee6d54",
+    "row_id": "bebop-extension:N3:1400",
+    "claim_sha256": "0b262e44dfe787299e73e4b65b61859ad7c77693b5a9aa420ec5f5809e7e7c5a",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "scarf (esp. a lightweight summer scarf worn by women)",
+        "reason": "The source and dictionary share scarf, with context distinguishing the lighter accessory."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-5b1e08920dbc5498a8747d7876ed1459",
+    "row_id": "bebop-extension:N3:2509",
+    "claim_sha256": "59a1b6528f5b9e520ea4e01cb707cb4b30620c0a9f08683f4aad4c345d51889c",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "tool",
+        "reason": "Singular and plural describe the same type of working implement."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-df7927a2b1935ebea1c6af7a706ab058",
+    "row_id": "bebop-extension:N3:2503",
+    "claim_sha256": "9ae32012b88dc40f0d2ac25d1a7fd9f353a93203ec5b18b1cc255954a1430a19",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "check-in",
+        "reason": "The English verb and hyphenated noun denote the same registration procedure."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-cf95d179b06c59e98d0c4e60e0dd5d86",
+    "row_id": "bebop-extension:N3:1484",
+    "claim_sha256": "76f39564e8fe395417502285c1ac4cf811e82d6a727e934a927b4ba8815f3a85",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "date (of a planned event, act, etc.)",
+        "reason": "Day on the same row and the noun itself identify a calendared date for an event."
+      }
+    ]
+  }
+]

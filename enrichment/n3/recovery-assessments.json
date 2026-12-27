@@ -1,0 +1,34 @@
+{
+  "held_pairs": {
+    "7d8d9678313d85c4767e0dcbf2826ae0": {
+      "reason": "Two allowed JMdict entries share the reading and writing. The senses overlap around running, and other compatible senses include galloping and flying. The comparator locator gives no independently licensed N3 proof of one sense.",
+      "reopen_condition": "Find an admitted row carrying the exact form, reading and sense distinctions for this comparator case."
+    },
+    "f9f1e9c0da2f917577dad7f4343593d0": {
+      "reason": "The compatible entries include many particle functions, a country-name abbreviation and a shogi term. The bare form does not select a reading-in-context use.",
+      "reopen_condition": "Obtain a licensed example and independent level evidence for the precise particle or lexical meaning."
+    },
+    "0c8f8b2a3a813c02405ec374b0a5a752": {
+      "reason": "JMdict 1007230:1 verifies a different kana form. The independently licensed たった card now uses that verified form. The comparison-only spelling and reading remain uncorroborated.",
+      "reopen_condition": "Find evidence for the exact original pair or a licensed source correction connecting it to the verified form."
+    }
+  },
+  "annotations": {
+    "open-anki-jlpt:N3:78": {
+      "reason": "The independent N3 rows corroborate the clean しまった form and JMdict 1005600:1. The existing exclamation card retains its original GUID.",
+      "reopen_condition": "Reopen only if new evidence identifies a genuinely different sense or reading behind the annotation."
+    },
+    "open-anki-jlpt:N3:246": {
+      "reason": "Independent licensed evidence is at N5. The apology or attention-getting use and the gratitude use have different JMdict sense pointers.",
+      "reopen_condition": "Require separate sense-level review of the two N5 uses and independent licensed evidence for any proposed N3 admission."
+    },
+    "open-anki-jlpt:N3:1154": {
+      "reason": "The verified よろしく form is independently listed in N3 and N5. The duplicated annotation does not establish a new reading or override either estimate.",
+      "reopen_condition": "Review a sense-specific construction if a different meaning is proposed for the annotated record."
+    },
+    "open-anki-jlpt:N3:1736": {
+      "reason": "Independent rows verify the clean はあ interjection form. Four compatible senses prevent assuming that the repeated reading annotation selects a particular reaction.",
+      "reopen_condition": "Require a context showing the relevant response, surprise or sigh before associating another sense."
+    }
+  }
+}

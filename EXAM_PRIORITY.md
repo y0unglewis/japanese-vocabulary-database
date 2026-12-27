@@ -27,6 +27,8 @@ Within a level, sort verified tiers P1 through P4 and keep unknown records after
 
 Emit priority and evidence tags for verified fields. Apply the Phase 3 sort order to new notes in a fresh prototype deck and retain all due reviews, GUIDs and FSRS state on update. Report counts and unresolved evidence per tier and level.
 
+The N3 learning edition introduces new cards in manifest unit order. Each unit keeps the Beta.4 priority and frequency sequence. Existing cards keep their due and FSRS state on update. [N3 study import](N3_STUDY_IMPORT.md)
+
 Phase 2 implements official-evidence tier checks in the [evidence inventory](sources/exam-evidence.json). The owner cancelled all third-party outreach on 2026-12-09. N3 official exam and sample counts remain unknown at word level. Phase 3 uses the independent Japanese wordfreq 3.1.1 surface ranking for P3 at Zipf ≥ 4.00 and P4 below it, where a compatible single lexical entry and reading are identified within staging. Unknown and recovery-only senses have no tier. [N3 evidence report](reports/coverage/phase-3-n3-evidence.md)
 
 Reporting works per vocabulary source, level, official evidence kind and measurement scope. An unmeasured scope or partly measured zero remains null. Zero is visible in its measured scope, and positive observations remain identifiable when measurement is partial. Each scope retains token and distinct-document measurements separately. A canonical document ID by itself only identifies a document. Verification of an occurrence can use a positive count or an explicit attestation. Evidence can be added after canonical normalization without resetting IDs.

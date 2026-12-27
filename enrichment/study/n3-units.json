@@ -1,0 +1,353 @@
+{
+  "schema_version": 1,
+  "checkpoint": {
+    "commit": "b87ecdb489856a686f877552ed8e10414b3411e8",
+    "version": "0.2.0-beta.4",
+    "zip": {
+      "file": "JLPT_Phase_4_N3_v0.2.0-beta.4.zip",
+      "bytes": 9309707,
+      "sha256": "1dac047a590220f323c39ce1d0bb04b6377668ab54a0604b493a3f5355908866"
+    },
+    "apkg": {
+      "file": "Ocean_Ember_N3_Beta.4.apkg",
+      "bytes": 547422,
+      "sha256": "66c9583e2149277f359c732251cc011d1ddb4215871326c7ca4498b26004becc"
+    },
+    "tsv": {
+      "file": "Ocean_Ember_N3_Beta.4.tsv",
+      "bytes": 1186347,
+      "sha256": "45059aed5597963a36260e1d9d91dc4a88c7e2d5abd652349a24045908b3acdf"
+    }
+  },
+  "reference": {
+    "title": "Irodori: Japanese for Life in Japan — Pre-Intermediate (A2/B1)",
+    "publisher": "The Japan Foundation",
+    "edition": "March 2026 online edition. Word list published 2026-10-29.",
+    "lessons_url": "https://www.irodori.jpf.go.jp/en/pre-intermediate/pdf.html",
+    "wordlist_url": "https://www.irodori.jpf.go.jp/assets/data/wordlist_ZZ.pdf",
+    "usage_terms_url": "https://www.irodori.jpf.go.jp/en/privacy.html",
+    "mapping": "Conservative match of writing, reading and approved sense meaning. Chapter labels are original topic summaries.",
+    "page_numbering": "One-based PDF page index, including cover and introduction.",
+    "scope": "Free companion flashcards. Irodori lesson membership is not JLPT level evidence."
+  },
+  "units": [
+    {
+      "id": "irodori-01",
+      "title": "Irodori 01 - Sở thích và vận động",
+      "kind": "textbook_lesson",
+      "lesson": 1,
+      "wordlist_pages": [
+        3,
+        7
+      ],
+      "lesson_url": "https://www.irodori.jpf.go.jp/assets/data/pre-intermediate/pdf/ZZ_L01.pdf"
+    },
+    {
+      "id": "irodori-02",
+      "title": "Irodori 02 - Phim, truyện và hoạt động giải trí",
+      "kind": "textbook_lesson",
+      "lesson": 2,
+      "wordlist_pages": [
+        8,
+        12
+      ],
+      "lesson_url": "https://www.irodori.jpf.go.jp/assets/data/pre-intermediate/pdf/ZZ_L02.pdf"
+    },
+    {
+      "id": "irodori-03",
+      "title": "Irodori 03 - Chuẩn bị chuyển nhà",
+      "kind": "textbook_lesson",
+      "lesson": 3,
+      "wordlist_pages": [
+        13,
+        17
+      ],
+      "lesson_url": "https://www.irodori.jpf.go.jp/assets/data/pre-intermediate/pdf/ZZ_L03.pdf"
+    },
+    {
+      "id": "irodori-04",
+      "title": "Irodori 04 - Đồ đạc và sự cố trong nhà",
+      "kind": "textbook_lesson",
+      "lesson": 4,
+      "wordlist_pages": [
+        18,
+        22
+      ],
+      "lesson_url": "https://www.irodori.jpf.go.jp/assets/data/pre-intermediate/pdf/ZZ_L04.pdf"
+    },
+    {
+      "id": "irodori-05",
+      "title": "Irodori 05 - Chọn quán và gọi món",
+      "kind": "textbook_lesson",
+      "lesson": 5,
+      "wordlist_pages": [
+        23,
+        29
+      ],
+      "lesson_url": "https://www.irodori.jpf.go.jp/assets/data/pre-intermediate/pdf/ZZ_L05.pdf"
+    },
+    {
+      "id": "irodori-06",
+      "title": "Irodori 06 - Nấu ăn trong sinh hoạt",
+      "kind": "textbook_lesson",
+      "lesson": 6,
+      "wordlist_pages": [
+        30,
+        34
+      ],
+      "lesson_url": "https://www.irodori.jpf.go.jp/assets/data/pre-intermediate/pdf/ZZ_L06.pdf"
+    },
+    {
+      "id": "irodori-07",
+      "title": "Irodori 07 - Làm quen và kết bạn",
+      "kind": "textbook_lesson",
+      "lesson": 7,
+      "wordlist_pages": [
+        35,
+        37
+      ],
+      "lesson_url": "https://www.irodori.jpf.go.jp/assets/data/pre-intermediate/pdf/ZZ_L07.pdf"
+    },
+    {
+      "id": "irodori-08",
+      "title": "Irodori 08 - Bắt chuyện và giao tiếp xã hội",
+      "kind": "textbook_lesson",
+      "lesson": 8,
+      "wordlist_pages": [
+        38,
+        42
+      ],
+      "lesson_url": "https://www.irodori.jpf.go.jp/assets/data/pre-intermediate/pdf/ZZ_L08.pdf"
+    },
+    {
+      "id": "irodori-09",
+      "title": "Irodori 09 - Động lực học tiếng Nhật",
+      "kind": "textbook_lesson",
+      "lesson": 9,
+      "wordlist_pages": [
+        43,
+        46
+      ],
+      "lesson_url": "https://www.irodori.jpf.go.jp/assets/data/pre-intermediate/pdf/ZZ_L09.pdf"
+    },
+    {
+      "id": "irodori-10",
+      "title": "Irodori 10 - Cách học và sử dụng tiếng Nhật",
+      "kind": "textbook_lesson",
+      "lesson": 10,
+      "wordlist_pages": [
+        47,
+        52
+      ],
+      "lesson_url": "https://www.irodori.jpf.go.jp/assets/data/pre-intermediate/pdf/ZZ_L10.pdf"
+    },
+    {
+      "id": "irodori-11",
+      "title": "Irodori 11 - Email lừa đảo và phòng tránh rủi ro",
+      "kind": "textbook_lesson",
+      "lesson": 11,
+      "wordlist_pages": [
+        53,
+        59
+      ],
+      "lesson_url": "https://www.irodori.jpf.go.jp/assets/data/pre-intermediate/pdf/ZZ_L11.pdf"
+    },
+    {
+      "id": "irodori-12",
+      "title": "Irodori 12 - Tai nạn và gọi cấp cứu",
+      "kind": "textbook_lesson",
+      "lesson": 12,
+      "wordlist_pages": [
+        60,
+        65
+      ],
+      "lesson_url": "https://www.irodori.jpf.go.jp/assets/data/pre-intermediate/pdf/ZZ_L12.pdf"
+    },
+    {
+      "id": "irodori-13",
+      "title": "Irodori 13 - Hôn nhân và chúc mừng",
+      "kind": "textbook_lesson",
+      "lesson": 13,
+      "wordlist_pages": [
+        66,
+        72
+      ],
+      "lesson_url": "https://www.irodori.jpf.go.jp/assets/data/pre-intermediate/pdf/ZZ_L13.pdf"
+    },
+    {
+      "id": "irodori-14",
+      "title": "Irodori 14 - Tình bạn và cách ứng xử",
+      "kind": "textbook_lesson",
+      "lesson": 14,
+      "wordlist_pages": [
+        73,
+        81
+      ],
+      "lesson_url": "https://www.irodori.jpf.go.jp/assets/data/pre-intermediate/pdf/ZZ_L14.pdf"
+    },
+    {
+      "id": "irodori-15",
+      "title": "Irodori 15 - Lên kế hoạch đi du lịch",
+      "kind": "textbook_lesson",
+      "lesson": 15,
+      "wordlist_pages": [
+        82,
+        92
+      ],
+      "lesson_url": "https://www.irodori.jpf.go.jp/assets/data/pre-intermediate/pdf/ZZ_L15.pdf"
+    },
+    {
+      "id": "irodori-16",
+      "title": "Irodori 16 - Ảnh và trải nghiệm du lịch",
+      "kind": "textbook_lesson",
+      "lesson": 16,
+      "wordlist_pages": [
+        93,
+        99
+      ],
+      "lesson_url": "https://www.irodori.jpf.go.jp/assets/data/pre-intermediate/pdf/ZZ_L16.pdf"
+    },
+    {
+      "id": "irodori-17",
+      "title": "Irodori 17 - Hướng dẫn công việc tại cửa hàng",
+      "kind": "textbook_lesson",
+      "lesson": 17,
+      "wordlist_pages": [
+        100,
+        108
+      ],
+      "lesson_url": "https://www.irodori.jpf.go.jp/assets/data/pre-intermediate/pdf/ZZ_L17.pdf"
+    },
+    {
+      "id": "irodori-18",
+      "title": "Irodori 18 - Ứng tuyển và làm việc ở Nhật",
+      "kind": "textbook_lesson",
+      "lesson": 18,
+      "wordlist_pages": [
+        109,
+        119
+      ],
+      "lesson_url": "https://www.irodori.jpf.go.jp/assets/data/pre-intermediate/pdf/ZZ_L18.pdf"
+    },
+    {
+      "id": "self-study-01",
+      "title": "自習ユニット Self-study 01 - Nối ý, phản hồi và cách tạo từ",
+      "kind": "self_study"
+    },
+    {
+      "id": "self-study-02",
+      "title": "自習ユニット Self-study 02 - Thời gian, ngày tháng và tần suất",
+      "kind": "self_study"
+    },
+    {
+      "id": "self-study-03",
+      "title": "自習ユニット Self-study 03 - Số lượng, đo lường và mức độ",
+      "kind": "self_study"
+    },
+    {
+      "id": "self-study-04",
+      "title": "自習ユニット Self-study 04 - Vị trí, hướng và sắp xếp",
+      "kind": "self_study"
+    },
+    {
+      "id": "self-study-05",
+      "title": "自習ユニット Self-study 05 - Nhà cửa, vật dụng và trang phục",
+      "kind": "self_study"
+    },
+    {
+      "id": "self-study-06",
+      "title": "自習ユニット Self-study 06 - Ăn uống và nấu nướng",
+      "kind": "self_study"
+    },
+    {
+      "id": "self-study-07",
+      "title": "自習ユニット Self-study 07 - Cơ thể, sức khỏe và chăm sóc",
+      "kind": "self_study"
+    },
+    {
+      "id": "self-study-08",
+      "title": "自習ユニット Self-study 08 - Con người, gia đình và vai trò hằng ngày",
+      "kind": "self_study"
+    },
+    {
+      "id": "self-study-09",
+      "title": "自習ユニット Self-study 09 - Cảm xúc, tính cách và ứng xử",
+      "kind": "self_study"
+    },
+    {
+      "id": "self-study-10",
+      "title": "自習ユニット Self-study 10 - Học tập, trường lớp và kỹ năng",
+      "kind": "self_study"
+    },
+    {
+      "id": "self-study-11",
+      "title": "自習ユニット Self-study 11 - Đọc, viết và trao đổi thông tin",
+      "kind": "self_study"
+    },
+    {
+      "id": "self-study-12",
+      "title": "自習ユニット Self-study 12 - Việc làm, phối hợp và tổ chức",
+      "kind": "self_study"
+    },
+    {
+      "id": "self-study-13",
+      "title": "自習ユニット Self-study 13 - Mua bán, dịch vụ và tài chính",
+      "kind": "self_study"
+    },
+    {
+      "id": "self-study-14",
+      "title": "自習ユニット Self-study 14 - Đi lại, phương tiện và du lịch",
+      "kind": "self_study"
+    },
+    {
+      "id": "self-study-15",
+      "title": "自習ユニット Self-study 15 - Tin tức, truyền thông và công nghệ số",
+      "kind": "self_study"
+    },
+    {
+      "id": "self-study-16",
+      "title": "自習ユニット Self-study 16 - Thể thao, nghệ thuật và sinh hoạt văn hóa",
+      "kind": "self_study"
+    },
+    {
+      "id": "self-study-17",
+      "title": "自習ユニット Self-study 17 - Thiên nhiên, thời tiết và sinh vật",
+      "kind": "self_study"
+    },
+    {
+      "id": "self-study-18",
+      "title": "自習ユニット Self-study 18 - Công dân, luật pháp và an toàn",
+      "kind": "self_study"
+    },
+    {
+      "id": "self-study-19",
+      "title": "自習ユニット Self-study 19 - Vật liệu, khoa học và thiết bị",
+      "kind": "self_study"
+    },
+    {
+      "id": "self-study-20",
+      "title": "自習ユニット Self-study 20 - Hành động với đồ vật và chuyển động",
+      "kind": "self_study"
+    },
+    {
+      "id": "self-study-21",
+      "title": "自習ユニット Self-study 21 - Thay đổi, trạng thái và kết quả",
+      "kind": "self_study"
+    },
+    {
+      "id": "self-study-22",
+      "title": "自習ユニット Self-study 22 - Suy nghĩ, lựa chọn và giải quyết vấn đề",
+      "kind": "self_study"
+    },
+    {
+      "id": "self-study-23",
+      "title": "自習ユニット Self-study 23 - So sánh, đặc tính và đánh giá",
+      "kind": "self_study"
+    },
+    {
+      "id": "self-study-24",
+      "title": "自習ユニット Self-study 24 - Màu sắc, hình dạng và cảm quan",
+      "kind": "self_study"
+    }
+  ]
+}

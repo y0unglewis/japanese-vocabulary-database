@@ -1,6 +1,19 @@
 # Changelog
 ## Unreleased
-- Refresh public-facing repository documentation and distinguish the merged Phase 3 baseline from the unmerged Phase 4 Beta.4 study checkpoint (PR #4). No production deck release or new lexical admissions.
+- Refresh public-facing repository documentation and CI; keep Phase 4 N3 study staging distinct from the merged Phase 3 baseline and production release gates.
+- Packaged 2,324 admitted N3 notes into a complete study APKG and 42 unit APKGs. The mapping covers 230 matches across 18 Irodori lessons and 2,094 notes across 24 original self-study units.
+- Preserved Beta.4 card templates, note content, provenance and GUIDs. Verified full and partial imports, repeat import and the tagless TSV update in disposable Anki profiles. Kept the study staging decision separate from Phase 6 and the batch-30 backlog.
+- Added 289 reviewed N3 notes in private beta v0.2.0-beta.4 and kept all 2,035 accepted Beta.3 note rows and GUIDs. The deck contains 2,324 notes.
+- Recorded 92 source-to-existing sense associations and 143 sense-supported other-level candidates, with original identities, qualified evidence and remaining blockers preserved.
+- Added narrowly scoped grammar and lexical binding validation, per-sense held decisions, a separate evidence backlog and repeated Anki update QA from all four baselines.
+- Completed the N3 bilingual queue in private beta v0.2.0-beta.3. Reviewed 800 queued senses, admitted 795 and recorded five editorial holds. Admitted 25 further senses after scoped rechecks, bringing the deck to 2,035 notes while preserving all 1,215 Beta.2 GUIDs and accepted content.
+- Re-screened 2,669 held decisions against the pinned dictionary and licensed form references. Preserved original source claims and hold history, and recorded the evidence still needed for 2,644 unresolved senses.
+- Verified the GUID-keyed Beta.3 update from v0.1.1, Beta.1 and Beta.2 in Anki 25.9.2. Confirmed existing schedules, optional preferences and personal tags survive repeated imports.
+- Continued Phase 4 with cumulative N3 private beta v0.2.0-beta.2. Reviewed 964 queued senses and admitted 958, bringing the beta to 1,215 notes. The append-only checkpoint preserves all 257 Beta.1 note rows.
+- Verified repeatable updates from v0.1.1 and Beta.1, including the original card IDs, due dates, FSRS memory, review logs, personal tags and opt-in fields. Added an optional preview-first command to add managed JLPT, priority and review tags after the TSV import.
+- Added the partial N3 Phase 4 private beta v0.2.0-beta.1 with 207 new bilingual senses, 50 preserved prototype notes and a resumable audit queue.
+- Preserved the owner-approved Ocean & Ember model. The GUID-keyed update TSV leaves local tags and preferences unmapped. The fresh-profile APKG retains project priority tags.
+- Recorded the owner's Phase 3 merge and Desktop prototype experience approval. Desktop TTS playback and human linguistic QA remain on the Phase 6 checklist.
 - Remediated JVD-007–009 in the Phase 3 N3 v0.1.1 handoff. Added per-gloss source adjudication, reviewed merges and splits, baseline identity reports and export collision validation.
 - Updated the 50-note prototype with AI-reviewed sense-specific examples, Vietnamese grammar labels, distinct おろす cues, optional Listening and an APKG for fresh profiles. The TSV update path preserves registered GUIDs, review history and existing Kana preferences.
 - Phase 0 governance, source manifest, proposed lexical schema, reproducible archive audit scaffold and initial tests.

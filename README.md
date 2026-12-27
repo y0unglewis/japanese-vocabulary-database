@@ -10,7 +10,7 @@ The target scope is N5–N1. The active development order is **N3 → N4 → N5 
 |---|---|
 | Phase 0–2: source audit, licensing, schema and coverage | Complete for pinned snapshots |
 | Phase 3: N3 canonical staging and v0.1.1 prototype | Merged; 50 AI-reviewed prototype notes |
-| Phase 4: N3 Beta.4 and study units | In progress in [draft PR #4](https://github.com/y0unglewis/japanese-vocabulary-database/pull/4) |
+| Phase 4: N3 Beta.4 and study units | Current draft branch; in progress in [draft PR #4](https://github.com/y0unglewis/japanese-vocabulary-database/pull/4) |
 | Phase 5–7: production exports, QA and releases | Pending; no published GitHub release |
 
 ### Audited inventory (not a count of unique vocabulary)
@@ -30,9 +30,9 @@ See the [coverage audit](reports/coverage/phase-2-coverage.md), [N3 summary](rep
 
 ### What's next: Ocean & Ember N3
 
-The unmerged [Phase 4 draft](https://github.com/y0unglewis/japanese-vocabulary-database/pull/4) reports a Beta.4 study edition of **2,324 AI-reviewed notes** (2,299 entries), arranged into 42 units: 18 Irodori lesson-aligned units (230 notes) and 24 original self-study units (2,094 notes). It preserves prior Anki identities and supports a full deck, per-unit deck exports and GUID-based updates.
+This [Phase 4 draft](https://github.com/y0unglewis/japanese-vocabulary-database/pull/4) contains the review ledgers and build tooling for a Beta.4 study edition of **2,324 AI-reviewed notes** (2,299 entries), arranged into 42 units: 18 Irodori lesson-aligned units (230 notes) and 24 original self-study units (2,094 notes). It preserves prior Anki identities and supports a full deck, per-unit deck exports and GUID-based updates.
 
-Phase 4 remains open for 2,120 evidence reviews, owner acceptance of study staging before N4, and later human linguistic QA and Japanese TTS playback on Anki Desktop. The beta is not part of the merged baseline and is not a public production deck.
+Phase 4 remains open for 2,120 evidence reviews, owner acceptance of study staging before N4, and later human linguistic QA and Japanese TTS playback on Anki Desktop. The beta is not part of the merged baseline and is not a public production deck. See the [Beta.4 report](reports/coverage/phase-4-n3-beta4.md), [study staging report](reports/coverage/phase-4-n3-study.md), [beta replay guide](N3_BETA_REPRODUCING.md) and [study import and rebuild](N3_STUDY_IMPORT.md).
 
 ## What's in this repository?
 
@@ -44,10 +44,11 @@ Phase 4 remains open for 2,120 evidence reviews, owner acceptance of study stagi
 | [reports/coverage/](reports/coverage/) | Coverage, provenance and review reports |
 | [prototypes/n3/](prototypes/n3/) | 50-note AI-reviewed seed and sense-review TSVs |
 | [templates/anki/](templates/anki/) | Ocean & Ember recognition, optional Kana/listening and native Anki TTS templates |
+| [enrichment/](enrichment/) | N3 AI review batches, evidence ledgers and study-unit assignment data |
 | [tests/](tests/) | Unit, fixture and integration checks |
 | [data/raw/](data/raw/) · [exports/](exports/) | Local input and generated-output instructions |
 
-The repository does not contain the full 29,843-row dataset, raw archives, or generated APKG/ZIP handoffs. These are built separately from pinned inputs; do not commit private Anki collections, unapproved sources or textbook files.
+The repository contains the seed and review ledgers, not the full 29,843-row dataset, raw archives, or generated APKG/ZIP handoffs. These are built separately from pinned inputs; do not commit private Anki collections, unapproved sources or textbook files.
 
 ## Getting started
 
@@ -62,6 +63,8 @@ python -m unittest discover -s tests -v
 To reproduce Phase 2 or Phase 3, obtain the exact retained source snapshots named in the manifests and place them under the ignored `data/raw/` tree. Follow the [Phase 1–2 reproduction guide](REPRODUCING.md) and [Phase 3 N3 reproduction guide](N3_REPRODUCING.md) for checksum, schema, deterministic build and packaging commands. Live upstream downloads may have changed; a matching hash is required for an exact replay.
 
 For the prototype Anki model and safe GUID-keyed update workflow, see the [N3 import guide](prototypes/n3/IMPORT.md). Use a backup or disposable profile for testing. Fresh-profile APKGs and update TSVs serve different purposes. Audio uses the local Japanese TTS voice; actual playback acceptance is still pending.
+
+For this draft branch, also see [Beta import and update](N3_BETA_IMPORT.md), [Beta reproduction and resume](N3_BETA_REPRODUCING.md) and [study import and rebuild](N3_STUDY_IMPORT.md).
 
 ## Project documentation
 

@@ -1,0 +1,187 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Phase 4 N3 enrichment overlay",
+  "type": "object",
+  "required": ["entry_id", "scope", "senses"],
+  "properties": {
+    "entry_id": {"type": "string", "pattern": "^jvd-e-[0-9a-f]{32}$"},
+    "scope": {"const": "N3"},
+    "senses": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/sense"}}
+  },
+  "$defs": {
+    "text": {"type": "string", "minLength": 1},
+    "sense": {
+      "type": "object",
+      "required": ["entry_id", "sense_id", "anki_guid", "n3_evidence_status", "exam_evidence", "enrichment"],
+      "properties": {
+        "entry_id": {"type": "string", "pattern": "^jvd-e-[0-9a-f]{32}$"},
+        "sense_id": {"type": "string", "pattern": "^jvd-s-[0-9a-f]{32}$"},
+        "anki_guid": {"type": "string", "pattern": "^[0-9a-f]{20}$"},
+        "exam_evidence": {"const": {"official_exam": null, "official_sample": null}},
+        "enrichment": {
+          "oneOf": [
+            {"$ref": "#/$defs/eligible"},
+            {"$ref": "#/$defs/pending"},
+            {"$ref": "#/$defs/associationResolution"}
+          ]
+        }
+      }
+    },
+    "eligible": {
+      "type": "object",
+      "required": ["status", "batch", "display_form", "meanings", "pos", "verb_group", "transitivity", "example", "proof", "review"],
+      "properties": {
+        "status": {"const": "eligible_beta"},
+        "batch": {"$ref": "#/$defs/text"},
+        "display_form": {
+          "type": "object", "required": ["expression", "reading"],
+          "properties": {"expression": {"$ref": "#/$defs/text"}, "reading": {"$ref": "#/$defs/text"}}
+        },
+        "meanings": {
+          "type": "object", "required": ["en", "vi"],
+          "properties": {"en": {"$ref": "#/$defs/text"}, "vi": {"$ref": "#/$defs/text"}}
+        },
+        "pos": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/text"}},
+        "verb_group": {"enum": [null, "godan", "ichidan", "irregular"]},
+        "transitivity": {"enum": [null, "transitive", "intransitive", "both"]},
+        "example": {
+          "type": "object",
+          "required": ["ja", "en", "vi", "provenance", "license"],
+          "properties": {
+            "ja": {"$ref": "#/$defs/text"}, "en": {"$ref": "#/$defs/text"}, "vi": {"$ref": "#/$defs/text"},
+            "provenance": {"enum": ["original_ai_authored", "original_ai_authored_for_this_prototype"]},
+            "license": {"$ref": "#/$defs/license"}
+          }
+        },
+        "proof": {
+          "type": "object", "required": ["source_row_id", "reference", "jmdict", "license"],
+          "properties": {
+            "source_row_id": {"$ref": "#/$defs/text"},
+            "license": {"$ref": "#/$defs/license"},
+            "partial_claim_review": {"$ref": "#/$defs/claimReview"},
+            "grammar_review": {"$ref": "#/$defs/grammarReview"},
+            "lexical_binding": {"$ref": "#/$defs/lexicalBinding"}
+          }
+        },
+        "review": {
+          "type": "object", "required": ["status", "reviewer_type", "automated_checks", "human_reviewed", "content_sha256"],
+          "properties": {
+            "status": {"const": "ai_reviewed"},
+            "reviewer_type": {"enum": ["ai_semantic_second_pass", "phase3_ai_review_adopted_verbatim"]},
+            "automated_checks": {"const": "passed"},
+            "human_reviewed": {"const": false},
+            "content_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+          }
+        }
+      }
+    },
+    "grammarReview": {
+      "type": "object",
+      "required": ["sense_id", "row_id", "jmdict", "claim_sha256", "previous_transitivity", "transitivity", "basis", "reference", "reason"],
+      "properties": {
+        "sense_id": {"type": "string", "pattern": "^jvd-s-[0-9a-f]{32}$"},
+        "row_id": {"$ref": "#/$defs/text"},
+        "jmdict": {"type": "array", "items": {"type": "integer", "minimum": 1}, "minItems": 2, "maxItems": 2},
+        "claim_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+        "previous_transitivity": {"enum": [null, "transitive", "intransitive", "both"]},
+        "transitivity": {"enum": [null, "transitive", "intransitive", "both"]},
+        "basis": {"enum": ["independent_dictionary_classification", "lexicalized_potential_predicate"]},
+        "reference": {
+          "type": "object", "required": ["publisher", "locator", "url", "use"],
+          "properties": {
+            "publisher": {"$ref": "#/$defs/text"},
+            "locator": {"$ref": "#/$defs/text"},
+            "url": {"type": "string", "pattern": "^https://"},
+            "use": {"enum": ["reference_only", "CC-BY-SA-4.0"]}
+          }
+        },
+        "reason": {"$ref": "#/$defs/text"},
+        "construction_example": {
+          "type": "object", "required": ["japanese", "english"],
+          "properties": {"japanese": {"type": "integer", "minimum": 1}, "english": {"type": "integer", "minimum": 1}}
+        }
+      }
+    },
+    "claimReview": {"$ref": "#/$defs/claimEvidence", "unevaluatedProperties": false},
+    "lexicalBinding": {
+      "$ref": "#/$defs/claimEvidence",
+      "required": ["jmdict", "reason"],
+      "properties": {
+        "jmdict": {"type": "array", "items": {"type": "integer", "minimum": 1}, "minItems": 2, "maxItems": 2},
+        "reason": {"$ref": "#/$defs/text"}
+      },
+      "unevaluatedProperties": false
+    },
+    "claimEvidence": {
+      "type": "object",
+      "required": ["sense_id", "row_id", "claim_sha256", "equivalences"],
+      "properties": {
+        "sense_id": {"type": "string", "pattern": "^jvd-s-[0-9a-f]{32}$"},
+        "row_id": {"$ref": "#/$defs/text"},
+        "claim_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+        "equivalences": {
+          "type": "array", "minItems": 1,
+          "items": {
+            "type": "object", "required": ["field", "part", "dictionary_gloss", "reason"],
+            "additionalProperties": false,
+            "properties": {
+              "field": {"type": "integer", "minimum": 1},
+              "part": {"type": "integer", "minimum": 1},
+              "dictionary_gloss": {"$ref": "#/$defs/text"},
+              "reason": {"$ref": "#/$defs/text"}
+            }
+          }
+        }
+      }
+    },
+    "license": {
+      "const": {"spdx": "CC-BY-SA-4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0/"}
+    },
+    "identity": {
+      "type": "object",
+      "required": ["entry_id", "sense_id", "anki_guid"],
+      "properties": {
+        "entry_id": {"type": "string", "pattern": "^jvd-e-[0-9a-f]{32}$"},
+        "sense_id": {"type": "string", "pattern": "^jvd-s-[0-9a-f]{32}$"},
+        "anki_guid": {"type": "string", "pattern": "^[0-9a-f]{20}$"}
+      }
+    },
+    "associationResolution": {
+      "type": "object", "required": ["status", "batch", "reason", "association"],
+      "properties": {
+        "status": {"const": "resolved_to_existing"},
+        "batch": {"$ref": "#/$defs/text"},
+        "reason": {"$ref": "#/$defs/text"},
+        "association": {
+          "type": "object",
+          "required": ["source", "target", "relation", "target_exported_at_review", "binding"],
+          "properties": {
+            "source": {"$ref": "#/$defs/identity"},
+            "target": {"$ref": "#/$defs/identity"},
+            "relation": {"enum": ["same_form_sense", "reviewed_writing_variant"]},
+            "target_exported_at_review": {"type": "boolean"},
+            "binding": {
+              "$ref": "#/$defs/claimEvidence",
+              "required": ["jmdict", "target_sense_id", "reason"],
+              "properties": {
+                "jmdict": {"type": "array", "items": {"type": "integer", "minimum": 1}, "minItems": 2, "maxItems": 2},
+                "target_sense_id": {"type": "string", "pattern": "^jvd-s-[0-9a-f]{32}$"},
+                "reason": {"$ref": "#/$defs/text"},
+                "variant": {"type": "object", "required": ["target_pair", "reference"]}
+              },
+              "unevaluatedProperties": false
+            }
+          }
+        }
+      }
+    },
+    "pending": {
+      "type": "object",
+      "required": ["status", "reason"],
+      "properties": {
+        "status": {"enum": ["held_editorial", "held_n3_level", "held_lexical_identity", "held_partial_claims", "queued_bilingual"]},
+        "reason": {"$ref": "#/$defs/text"}
+      }
+    }
+  }
+}

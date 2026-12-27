@@ -1,0 +1,1877 @@
+[
+  {
+    "sense_id": "jvd-s-03363a0a05745aa89949324f9882214f",
+    "row_id": "openjlpt:N3:1570",
+    "jmdict": [
+      1539230,
+      1
+    ],
+    "claim_sha256": "f4aa81b076e126ddb9ab49ee30e8ea671b88c7bbf4dd87fe8b9c22c9230a24f3",
+    "reason": "Superiority is the nominal expression of being superior, supported by the source's noun and na-adjective tags. Excellence is the property of being excellent. Both source meanings describe the same evaluated quality.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "superior",
+        "reason": "Superiority is the nominal expression of being superior, supported by the source's noun and na-adjective tags."
+      },
+      {
+        "field": 2,
+        "part": 1,
+        "dictionary_gloss": "excellent",
+        "reason": "Excellence is the property of being excellent. Both source meanings describe the same evaluated quality."
+      }
+    ],
+    "target_sense_id": "jvd-s-2c6d116fa49158d49bd64e534e725c59"
+  },
+  {
+    "sense_id": "jvd-s-0d7d4a62d6f958088ccb64965dcc4824",
+    "row_id": "bebop-extension:N3:692",
+    "jmdict": [
+      1406150,
+      1
+    ],
+    "claim_sha256": "5a5a0688af2cb714f016034ebf9ca6b448dcf47e652a902c9c757ec164d0fef9",
+    "reason": "To exist is the intransitive action underlying existence, agreeing with the pinned suru entry.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "existence",
+        "reason": "To exist is the intransitive action underlying existence, agreeing with the pinned suru entry."
+      }
+    ],
+    "target_sense_id": "jvd-s-1ce738cdb19a5661bc22605dd08be5ab"
+  },
+  {
+    "sense_id": "jvd-s-0eeb57210662521dbc036555b4caa8ca",
+    "row_id": "bebop-extension:N3:1071",
+    "jmdict": [
+      1523180,
+      1
+    ],
+    "claim_sha256": "6493361159b5672b591cbf9237bf2fe2ef1bc4b5abf8e5423f577e0547574960",
+    "reason": "The definite article adds no semantic distinction.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "real thing",
+        "reason": "The definite article adds no semantic distinction."
+      }
+    ],
+    "target_sense_id": "jvd-s-6b50317582d750118ed22a84fc23249f"
+  },
+  {
+    "sense_id": "jvd-s-16e7a02c3f105546817a665c87a3138c",
+    "row_id": "bebop-extension:N3:749",
+    "jmdict": [
+      1414850,
+      1
+    ],
+    "claim_sha256": "97dd94e96e5c9a99a322041d08c88715b13e83962fffe7f9a57aebdb014b6b0b",
+    "reason": "Most denotes a majority in the proportion sense fixed by the greater part. The definite article leaves the same proportion.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "majority",
+        "reason": "Most denotes a majority in the proportion sense fixed by the greater part."
+      },
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "greater part",
+        "reason": "The definite article leaves the same proportion."
+      }
+    ],
+    "target_sense_id": "jvd-s-2e1c0de7021656249c6ac0df2da55be8"
+  },
+  {
+    "sense_id": "jvd-s-1756571a66a45b739375fad91fc1beab",
+    "row_id": "bebop-extension:N3:377",
+    "jmdict": [
+      1558920,
+      1
+    ],
+    "claim_sha256": "657c1ec3cee773d7b1ba54539ae3d1e0b0d11de316e1c34ffe1bd876d55a692a",
+    "reason": "Romantic partner covers the same romantic relationship as the pinned sweetheart, boyfriend and girlfriend.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "sweetheart",
+        "reason": "Romantic partner covers the same romantic relationship as the pinned sweetheart, boyfriend and girlfriend."
+      }
+    ],
+    "target_sense_id": "jvd-s-783efc28902b52ac8fe0e39fe98ba1ae"
+  },
+  {
+    "sense_id": "jvd-s-18b9576afda55a858a946451c5545fcf",
+    "row_id": "bebop-extension:N3:236",
+    "jmdict": [
+      1203800,
+      1
+    ],
+    "claim_sha256": "64af46222e7c3ddbab14072e767d0b2640e71af4d39ecd197706f764ddf2f51d",
+    "reason": "To go out names the same departure from one's usual place.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "going out",
+        "reason": "To go out names the same departure from one's usual place."
+      }
+    ],
+    "target_sense_id": "jvd-s-e399c25af548536a90b4fdac64b29aa7"
+  },
+  {
+    "sense_id": "jvd-s-232c8ae2d4355d2abcef2e86afa97007",
+    "row_id": "bebop-extension:N3:219",
+    "jmdict": [
+      1212380,
+      1
+    ],
+    "claim_sha256": "c19cfdabac4e9a21b2f49257fa2dbd8cf6291edf8a83383cc91999e9394b77c9",
+    "reason": "To thank expresses thanks in the sourced suru use. To appreciate here means to be thankful, since it occurs with to thank and the Japanese entry denotes gratitude.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "thanks",
+        "reason": "To thank expresses thanks in the sourced suru use."
+      },
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "appreciation",
+        "reason": "To appreciate here means to be thankful, since it occurs with to thank and the Japanese entry denotes gratitude."
+      }
+    ],
+    "target_sense_id": "jvd-s-f4f0f962fd7b5cf3a4c2f33bdd7c8ddd"
+  },
+  {
+    "sense_id": "jvd-s-25300592621151beaf56109dc52f8b8c",
+    "row_id": "openjlpt:N3:888",
+    "jmdict": [
+      1581180,
+      1
+    ],
+    "claim_sha256": "8bf3572037dc82e8c6f3348151575b7aa266b2a58a1835f86af1f3662a3fa3eb",
+    "reason": "Country-wide spans the whole country. Nation-wide is the same scope over the nation. The source omits only the definite article. National gives the nationwide scope here, supported by the other three glosses.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "the whole country",
+        "reason": "Country-wide spans the whole country."
+      },
+      {
+        "field": 2,
+        "part": 1,
+        "dictionary_gloss": "the whole country",
+        "reason": "Nation-wide is the same scope over the nation."
+      },
+      {
+        "field": 3,
+        "part": 1,
+        "dictionary_gloss": "the whole country",
+        "reason": "The source omits only the definite article."
+      },
+      {
+        "field": 4,
+        "part": 1,
+        "dictionary_gloss": "the whole country",
+        "reason": "National gives the nationwide scope here, supported by the other three glosses."
+      }
+    ],
+    "target_sense_id": "jvd-s-edbcc98e51915b5f97dd5b0a6a96c6e9"
+  },
+  {
+    "sense_id": "jvd-s-2589119163bd5ab59c1d80eb278869e7",
+    "row_id": "bebop-extension:N3:673",
+    "jmdict": [
+      1399610,
+      1
+    ],
+    "claim_sha256": "56e2a75c08f95dd5fbaa8ebe2b392804f88810dfd8a76ad560e4892440b1c4c3",
+    "reason": "To imagine denotes exercising imagination in the pinned suru construction.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "imagination",
+        "reason": "To imagine denotes exercising imagination in the pinned suru construction."
+      }
+    ],
+    "target_sense_id": "jvd-s-c650eb91c83c5116ab6995365a6aa79c"
+  },
+  {
+    "sense_id": "jvd-s-28af924179605b6797e8e9d62af63fc7",
+    "row_id": "openjlpt:N3:585",
+    "jmdict": [
+      1579210,
+      1
+    ],
+    "claim_sha256": "5de57fe1f12f7d4241452d2d2dc9685f7e81e8b317c9899743037819bea48137",
+    "reason": "The source explicitly includes the optional English preposition.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "(in) the middle of",
+        "reason": "The source explicitly includes the optional English preposition."
+      }
+    ],
+    "target_sense_id": "jvd-s-90b4771901305368937e66f2fa212586"
+  },
+  {
+    "sense_id": "jvd-s-2bd4fc63adfd57b8b01418134b859c14",
+    "row_id": "openjlpt:N3:316",
+    "jmdict": [
+      1212210,
+      1
+    ],
+    "claim_sha256": "9f5ad8448b063be4c4439c6e8493307760d0dbb4736d59cb45416a6bc1c6784b",
+    "reason": "The indefinite article marks the same person noun.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "patient",
+        "reason": "The indefinite article marks the same person noun."
+      }
+    ],
+    "target_sense_id": "jvd-s-091bbbd68e705f7bb4e8c7caf67e23c3"
+  },
+  {
+    "sense_id": "jvd-s-2eeba62d6f4e58e2ad548767c55a35ad",
+    "row_id": "openjlpt:N3:1003",
+    "jmdict": [
+      1417550,
+      1
+    ],
+    "claim_sha256": "0d7e9613e71ceb8412a3e61ac8bd78abfc5d6039830f155e35c7e81e72f6ab19",
+    "reason": "Simplicity is the noun corresponding to the exact property simple, licensed by the source nominal POS.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "simple",
+        "reason": "Simplicity is the noun corresponding to the exact property simple, licensed by the source nominal POS."
+      }
+    ],
+    "target_sense_id": "jvd-s-47e0ada473a358db940125f490c8d5d1"
+  },
+  {
+    "sense_id": "jvd-s-348abf936db35862800fd7a0e73f7211",
+    "row_id": "bebop-extension:N3:570",
+    "jmdict": [
+      1321020,
+      1
+    ],
+    "claim_sha256": "555e9ab2b07bc72bc6f8661a02ae7b20daa8353d5e1d9f5b7d85be6b3fe64d24",
+    "reason": "To become reality is the intransitive counterpart of the process named materialization. To realize a plan gives the transitive construction in this pinned sense.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "materialization",
+        "reason": "To become reality is the intransitive counterpart of the process named materialization."
+      },
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "realization",
+        "reason": "To realize a plan gives the transitive construction in this pinned sense."
+      }
+    ],
+    "target_sense_id": "jvd-s-d6bfb1e5b3ca5645bf080e3cfc0e38cc"
+  },
+  {
+    "sense_id": "jvd-s-3579b43c255f5027a08125328d60346d",
+    "row_id": "openjlpt:N3:962",
+    "jmdict": [
+      1268770,
+      1
+    ],
+    "claim_sha256": "e72a4d5b54de041f86f7734c8eed7ce21a867ab01b6eb7dd465c4adfa53f50f6",
+    "reason": "互いの uses the noun relationally for mutual relations, as indicated by the source's no-modifier tag. Reciprocal describes the same relation between participants.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "each other",
+        "reason": "互いの uses the noun relationally for mutual relations, as indicated by the source's no-modifier tag."
+      },
+      {
+        "field": 2,
+        "part": 1,
+        "dictionary_gloss": "one another",
+        "reason": "Reciprocal describes the same relation between participants."
+      }
+    ],
+    "target_sense_id": "jvd-s-51a92ae4246456a1894aae781e95927c"
+  },
+  {
+    "sense_id": "jvd-s-3bd0b148fc575edeba7e306f18d79aae",
+    "row_id": "bebop-extension:N3:791",
+    "jmdict": [
+      1597850,
+      1
+    ],
+    "claim_sha256": "ec3e5c32c1182ffab10e856d80e015936754e2ae6623ee2e7b896e2ec9a5ad3e",
+    "reason": "One after another describes successive events, supported by the adverbial POS.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "in succession",
+        "reason": "One after another describes successive events, supported by the adverbial POS."
+      }
+    ],
+    "target_sense_id": "jvd-s-d8ff29bede5d5dd69cce4939f0aeef31"
+  },
+  {
+    "sense_id": "jvd-s-3ec1b5aaf52651f1b91d9278f5787525",
+    "row_id": "bebop-extension:N3:695",
+    "jmdict": [
+      1949190,
+      1
+    ],
+    "claim_sha256": "d7b2c916c40225ec056a9c4dc16e58764d8f596664a70170c389ceb64de711e0",
+    "reason": "The plural English others denotes the same remaining people or things in the nominal use.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "other (esp. people and abstract matters)",
+        "reason": "The plural English others denotes the same remaining people or things in the nominal use."
+      }
+    ],
+    "target_sense_id": "jvd-s-f3730950a46252f5993f9bf8a96e61d7"
+  },
+  {
+    "sense_id": "jvd-s-52ad6b2b0f8b52f1aac606075fbdd194",
+    "row_id": "bebop-extension:N3:318",
+    "jmdict": [
+      1514930,
+      1
+    ],
+    "claim_sha256": "579a233deaa0abafd0a8ae5fd6f398a79183fec6980089c0e43aee0c4f7defde",
+    "reason": "Daily life names the same everyday experience as day-to-day life. The source explicitly includes the optional wording.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "day-to-day life",
+        "reason": "Daily life names the same everyday experience as day-to-day life."
+      },
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "(way of) life",
+        "reason": "The source explicitly includes the optional wording."
+      }
+    ],
+    "target_sense_id": "jvd-s-6c82969c4e48591494162254bae9ebe4"
+  },
+  {
+    "sense_id": "jvd-s-553d148e364a5d9d8504010988edbedc",
+    "row_id": "bebop-extension:N3:508",
+    "jmdict": [
+      1337300,
+      1
+    ],
+    "claim_sha256": "b3cee2909ad775cf3f8b75fdecec36c355e620bfd211e1c751c35133a0c75277",
+    "reason": "To stay overnight is to use lodging, supported by accommodation and the intransitive suru construction.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "lodging",
+        "reason": "To stay overnight is to use lodging, supported by accommodation and the intransitive suru construction."
+      }
+    ],
+    "target_sense_id": "jvd-s-305b8a03b82c5f81a3607447124bb9e3"
+  },
+  {
+    "sense_id": "jvd-s-555042486c32500f9736b060d4ba687b",
+    "row_id": "bebop-extension:N3:466",
+    "jmdict": [
+      1302090,
+      1
+    ],
+    "claim_sha256": "a8e39e8c415fce294bdd880ad5fc05917f16728bae7b3c736e136100986c829c",
+    "reason": "To participate names the action of participation. To join an activity names the same participation event.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "participation",
+        "reason": "To participate names the action of participation."
+      },
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "joining",
+        "reason": "To join an activity names the same participation event."
+      }
+    ],
+    "target_sense_id": "jvd-s-4e37983a0ab55f3b9c0f3939c530084e"
+  },
+  {
+    "sense_id": "jvd-s-55ec287b5e7557569f4a2891b8994519",
+    "row_id": "openjlpt:N3:106",
+    "jmdict": [
+      1587700,
+      1
+    ],
+    "claim_sha256": "9d0d98ffac2b2b2158757cf97c0e5ad4d288fd5fbe4dbc4c3e249abaddb2f638",
+    "reason": "Getting nervous refers here to being on edge, with the adjacent irritation qualifying that tension. Irritation nominalizes the state or reaction of the pinned verb.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "to be on the edge",
+        "reason": "Getting nervous refers here to being on edge, with the adjacent irritation qualifying that tension."
+      },
+      {
+        "field": 2,
+        "part": 1,
+        "dictionary_gloss": "to get irritated",
+        "reason": "Irritation nominalizes the state or reaction of the pinned verb."
+      }
+    ],
+    "target_sense_id": "jvd-s-619d4e246e7258daad455698a8f6abb5"
+  },
+  {
+    "sense_id": "jvd-s-5c8214d75f4e5d4a8c3937de5390af95",
+    "row_id": "openjlpt:N3:1292",
+    "jmdict": [
+      1477500,
+      1
+    ],
+    "claim_sha256": "e382791c32066af15c2b4c3e1053a6377ff030483fdbf678bb6a97ce6b30e1a7",
+    "reason": "Vehicle is the general category covering the train and car qualifier.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "departure (of a train, car, etc.)",
+        "reason": "Vehicle is the general category covering the train and car qualifier."
+      }
+    ],
+    "target_sense_id": "jvd-s-7a9ee7203e56583b9b9e4edfdc3ed182"
+  },
+  {
+    "sense_id": "jvd-s-5c8d65703f425c2db6259e4eb36da8d4",
+    "row_id": "bebop-extension:N3:200",
+    "jmdict": [
+      1487410,
+      1
+    ],
+    "claim_sha256": "8fba27dfa8c18edd5b978e625dd8e9bff779b8263714beff3d30d3d6b54a5bd0",
+    "reason": "The source includes the optional negation that normally accompanies the Japanese phrase. Not always is the exact negative construction represented by the pinned gloss.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "(not) necessarily",
+        "reason": "The source includes the optional negation that normally accompanies the Japanese phrase."
+      },
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "(not) always",
+        "reason": "Not always is the exact negative construction represented by the pinned gloss."
+      }
+    ],
+    "target_sense_id": "jvd-s-bb83b9674f7e50b19486e4a63d8d2c97"
+  },
+  {
+    "sense_id": "jvd-s-5dc1b430451d52819aa03b8d7ca92364",
+    "row_id": "bebop-extension:N3:987",
+    "jmdict": [
+      1575990,
+      1
+    ],
+    "claim_sha256": "fe9a9d95eb96bf7e718378760c483cff897f9f5b1d58c53d4258de9e4cf3ed54",
+    "reason": "A word in this context is one word, consistent with the adjacent brief comment. The English indefinite article does not change the brief utterance.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "single word",
+        "reason": "A word in this context is one word, consistent with the adjacent brief comment."
+      },
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "brief comment",
+        "reason": "The English indefinite article does not change the brief utterance."
+      }
+    ],
+    "target_sense_id": "jvd-s-477102b629355f51a5afdab3a1ffca9e"
+  },
+  {
+    "sense_id": "jvd-s-638f17fb2ef756d2883584fd4e9222cb",
+    "row_id": "openjlpt:N3:512",
+    "jmdict": [
+      1283300,
+      1
+    ],
+    "claim_sha256": "e025b7df6a704a7c78d66b9fe688c5f48b27556f3b7fe1529ddcd0979c428ca5",
+    "reason": "High price names the same high-cost property for the noun and na-adjective uses.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "highly priced",
+        "reason": "High price names the same high-cost property for the noun and na-adjective uses."
+      }
+    ],
+    "target_sense_id": "jvd-s-c6b9d24dd75d5e2aa5d26c91722f72fa"
+  },
+  {
+    "sense_id": "jvd-s-6400e9d92412508f9092f221ff657141",
+    "row_id": "bebop-extension:N3:149",
+    "jmdict": [
+      1589340,
+      1
+    ],
+    "claim_sha256": "34cd7f3ffcbfc0cb1a01814c543dba351282bee70a1b2fed29393458e2eb7791",
+    "reason": "The singular memory refers to recollections here, given the exact Japanese noun and its pinned alternatives.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "memories",
+        "reason": "The singular memory refers to recollections here, given the exact Japanese noun and its pinned alternatives."
+      }
+    ],
+    "target_sense_id": "jvd-s-8045de4018c954fd9de5f14a2a5235cd"
+  },
+  {
+    "sense_id": "jvd-s-64c93c70efe058c4be91aa35dae124aa",
+    "row_id": "bebop-extension:N3:783",
+    "jmdict": [
+      1433090,
+      1
+    ],
+    "claim_sha256": "83b8d6e8160c8860dcd4dbbfb0ceec87e382267397bd9fe3eee7a9bfc3fa8c2e",
+    "reason": "Infinitive and gerund name the same journey to a school or regular attendance.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "commuting to school",
+        "reason": "Infinitive and gerund name the same journey to a school or regular attendance."
+      }
+    ],
+    "target_sense_id": "jvd-s-895fae14f5bd5f169614b1e22a888d21"
+  },
+  {
+    "sense_id": "jvd-s-67624b91dcea5db0ab84346a47dfae4f",
+    "row_id": "bebop-extension:N3:836",
+    "jmdict": [
+      1449870,
+      1
+    ],
+    "claim_sha256": "b115f6824a5a2385247b31dba09081a0e61c81ed4887c75e022223e89db7f0d7",
+    "reason": "The source infinitive names the intransitive event of arriving.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "arrival",
+        "reason": "The source infinitive names the intransitive event of arriving."
+      }
+    ],
+    "target_sense_id": "jvd-s-cfe39bdcc8925221b6addc8080599d1e"
+  },
+  {
+    "sense_id": "jvd-s-69416adacf6b52dc9355e6b5cab2bbcc",
+    "row_id": "openjlpt:N3:686",
+    "jmdict": [
+      1005600,
+      1
+    ],
+    "claim_sha256": "bb1763d8021d252fa295eb444c64214a21d8ac4054fed0a2dc4547641f499e6f",
+    "reason": "Damn it and darn it express the same reaction to an error or mishap, with different intensity of English wording.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "darn it!",
+        "reason": "Damn it and darn it express the same reaction to an error or mishap, with different intensity of English wording."
+      }
+    ],
+    "target_sense_id": "jvd-s-6345c0cca43c52869c6297794361ad20"
+  },
+  {
+    "sense_id": "jvd-s-6e1299d617bb534f9069b2f8d326e74f",
+    "row_id": "bebop-extension:N3:263",
+    "jmdict": [
+      1223330,
+      1
+    ],
+    "claim_sha256": "b4fb19081629b0885319ffc9702e3654c2ff0c4e7955e09fd9242cfffc142a89",
+    "reason": "To fill in a form is the activity named filling in, and form is explicit in the other pinned gloss.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "filling in",
+        "reason": "To fill in a form is the activity named filling in, and form is explicit in the other pinned gloss."
+      }
+    ],
+    "target_sense_id": "jvd-s-ae35f91d17bc59c6b77ba1231536a16c"
+  },
+  {
+    "sense_id": "jvd-s-6fa3c68932d857259a529ca2e04c86bc",
+    "row_id": "openjlpt:N3:1073",
+    "jmdict": [
+      1547530,
+      1
+    ],
+    "claim_sha256": "3711b1713402f08eba6dc11c5163fb7fbcc98598f143d95bdb21a979e7c54a21",
+    "reason": "The plural source label covers the same wing noun with number open in Japanese.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "wing",
+        "reason": "The plural source label covers the same wing noun with number open in Japanese."
+      }
+    ],
+    "target_sense_id": "jvd-s-8c052d458735581aaf6e4049eb2bc9c5"
+  },
+  {
+    "sense_id": "jvd-s-716bc603cef15214992481c105387b42",
+    "row_id": "bebop-extension:N3:1208",
+    "jmdict": [
+      1553820,
+      1
+    ],
+    "claim_sha256": "4d31df1457f4efe487191e130da0636b65f2907d79b0681620ee89ca6dabef16",
+    "reason": "To exchange money performs the action named by the pinned noun.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "money exchange",
+        "reason": "To exchange money performs the action named by the pinned noun."
+      }
+    ],
+    "target_sense_id": "jvd-s-95441e7b8d0358d894523db46bff05e5"
+  },
+  {
+    "sense_id": "jvd-s-775d3616ccc151e597fa1e7fe2bc3ab9",
+    "row_id": "bebop-extension:N3:1211",
+    "jmdict": [
+      1557050,
+      1
+    ],
+    "claim_sha256": "0be6ea8c812d622ffeeca72392b72add6d03f1c38b764f007d400642142ddaa0",
+    "reason": "Calm describes the property of calmness supported by the na-adjective POS. Composed describes the same quality of composure.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "calmness",
+        "reason": "Calm describes the property of calmness supported by the na-adjective POS."
+      },
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "composure",
+        "reason": "Composed describes the same quality of composure."
+      }
+    ],
+    "target_sense_id": "jvd-s-4e5ee31b0b225ab2b257f42b648c5004"
+  },
+  {
+    "sense_id": "jvd-s-776775414c3b5e3382671395e73606b7",
+    "row_id": "bebop-extension:N3:1121",
+    "jmdict": [
+      1530510,
+      1
+    ],
+    "claim_sha256": "76da938e9fae6298ca61e4224d6f9bf9d7966d9e445db15790f6405a911e2eae",
+    "reason": "Useless describes the property expressed by uselessness in the na-adjective use. A waste names an instance of the same waste concept.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "uselessness",
+        "reason": "Useless describes the property expressed by uselessness in the na-adjective use."
+      },
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "waste",
+        "reason": "A waste names an instance of the same waste concept."
+      }
+    ],
+    "target_sense_id": "jvd-s-4b57346937a7598b94c0f29d54a09825"
+  },
+  {
+    "sense_id": "jvd-s-77c3268ad7735897ab6e73a9c551577d",
+    "row_id": "openjlpt:N3:1450",
+    "jmdict": [
+      1522750,
+      1
+    ],
+    "claim_sha256": "edb89527f038d688fad114765ac5aa7c22a999efc04cef8cdb5d36fd3c139a53",
+    "reason": "Himself emphasizes the person in question. The broader Japanese form does not specify gender.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "the person themselves",
+        "reason": "Himself emphasizes the person in question. The broader Japanese form does not specify gender."
+      }
+    ],
+    "target_sense_id": "jvd-s-6e0a649d87e45ed7a91f6fd095d2a7d1"
+  },
+  {
+    "sense_id": "jvd-s-7a18066af0fd5079a302fa28fb244d6d",
+    "row_id": "bebop-extension:N3:231",
+    "jmdict": [
+      1212570,
+      1
+    ],
+    "claim_sha256": "c41707d478e2dd3fd5838b1815d5460406357f315b8d5e1d917e06a968f0dfd5",
+    "reason": "The English infinitive describes the same emotional response as the pinned gerund.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "being deeply moved emotionally",
+        "reason": "The English infinitive describes the same emotional response as the pinned gerund."
+      }
+    ],
+    "target_sense_id": "jvd-s-6da7b64e269f5812b04187ffde702faf"
+  },
+  {
+    "sense_id": "jvd-s-7bb2e3cc6d2a53609d5a95d6f926c588",
+    "row_id": "bebop-extension:N3:914",
+    "jmdict": [
+      1467930,
+      1
+    ],
+    "claim_sha256": "17df488be20da50f495579e50159483e59b01a62bfdfef36883b8f5c3339d043",
+    "reason": "The definite article denotes the same climatic region.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "tropics",
+        "reason": "The definite article denotes the same climatic region."
+      }
+    ],
+    "target_sense_id": "jvd-s-a9d81e62c6f155eb9da4f533c6630b3d"
+  },
+  {
+    "sense_id": "jvd-s-85b9cfd798c957168c6bcec440a4d397",
+    "row_id": "openjlpt:N3:935",
+    "jmdict": [
+      1409250,
+      1
+    ],
+    "claim_sha256": "de662ca0e7ec1f5934e70e575eafa436ca9a2c9b0384ea0fc04e654654c2d714",
+    "reason": "The source parentheses give the measured object's identity and the pin expresses it as a compound.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "body temperature",
+        "reason": "The source parentheses give the measured object's identity and the pin expresses it as a compound."
+      }
+    ],
+    "target_sense_id": "jvd-s-359ee97a7e895ebbb09a8d2d1872afed"
+  },
+  {
+    "sense_id": "jvd-s-89eab8c7276f54828dd075ea9a7637fa",
+    "row_id": "bebop-extension:N3:286",
+    "jmdict": [
+      1232880,
+      1
+    ],
+    "claim_sha256": "803818a5d9ddc55e65a7d19ad0f5e96dcfc16c7d51dbd8b9d0f1d8fdadd18cb6",
+    "reason": "To permit is to grant permission in the sourced transitive construction. To authorize is to give the authorization represented by the selected Japanese noun.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "permission",
+        "reason": "To permit is to grant permission in the sourced transitive construction."
+      },
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "authorization",
+        "reason": "To authorize is to give the authorization represented by the selected Japanese noun."
+      }
+    ],
+    "target_sense_id": "jvd-s-d6020190af5a53a493b33025025cd179"
+  },
+  {
+    "sense_id": "jvd-s-8b9da17d44625d98977161cc8f56af4c",
+    "row_id": "bebop-extension:N3:302",
+    "jmdict": [
+      1226020,
+      1
+    ],
+    "claim_sha256": "97dc067d1fec9878731b8ba4db0c5ae795849ae1aadcf61d01bd2a98e402c6af",
+    "reason": "Assembly member is a reordered wording of member of an assembly. Legislator denotes a member of a body that makes laws, documented by the parliamentary membership glosses.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "member of an assembly",
+        "reason": "Assembly member is a reordered wording of member of an assembly."
+      },
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "member of parliament",
+        "reason": "Legislator denotes a member of a body that makes laws, documented by the parliamentary membership glosses."
+      }
+    ],
+    "target_sense_id": "jvd-s-9c43c6b244505816be6cb573e3b90186"
+  },
+  {
+    "sense_id": "jvd-s-8f5c4921621e5c318c0f9dfd9b763fa3",
+    "row_id": "openjlpt:N3:280",
+    "jmdict": [
+      1206650,
+      1
+    ],
+    "claim_sha256": "c4368130644c18c098ea7511bcc5019cd89592340c34dca62d74978211b0d084",
+    "reason": "The source parentheses qualify which term, directly equivalent to school term.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "school term",
+        "reason": "The source parentheses qualify which term, directly equivalent to school term."
+      }
+    ],
+    "target_sense_id": "jvd-s-6e395a4521ce5780a28d17d1533a9d9f"
+  },
+  {
+    "sense_id": "jvd-s-909c7276d24f5e49a6a0333e4e985c29",
+    "row_id": "bebop-extension:N3:258",
+    "jmdict": [
+      1221430,
+      1
+    ],
+    "claim_sha256": "938dcc7c363b9be2cd72e8ef4930ab423b76e0170f24c28be1e940f0bb2c56a4",
+    "reason": "The infinitive represents the same action as going home. The infinitive conveys the destination's attainment, explicitly covered by getting home.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "going home",
+        "reason": "The infinitive represents the same action as going home."
+      },
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "getting home",
+        "reason": "The infinitive conveys the destination's attainment, explicitly covered by getting home."
+      }
+    ],
+    "target_sense_id": "jvd-s-eba9e59c8e3356198acff09f93f7ee46"
+  },
+  {
+    "sense_id": "jvd-s-92aaf59642b757388613c75c3674d972",
+    "row_id": "bebop-extension:N3:56",
+    "jmdict": [
+      1158450,
+      1
+    ],
+    "claim_sha256": "4cfc4b90adc755e5a7abfdd25acd52afeae23a1168ab1e39f4cb6133ef88e4cb",
+    "reason": "To maintain is the act of maintenance as expressed by the pinned suru POS. To preserve names the same preservation action.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "maintenance",
+        "reason": "To maintain is the act of maintenance as expressed by the pinned suru POS."
+      },
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "preservation",
+        "reason": "To preserve names the same preservation action."
+      }
+    ],
+    "target_sense_id": "jvd-s-46af9a520f395b04a112042a57447efb"
+  },
+  {
+    "sense_id": "jvd-s-940e1669703c57439f40fc665bcde88e",
+    "row_id": "bebop-extension:N3:529",
+    "jmdict": [
+      1351680,
+      1
+    ],
+    "claim_sha256": "b6bb173d1d4501aaaf777c2537c2d6a60020c0acdcbd84d4684c29e6377d12fa",
+    "reason": "To prove describes the action of presenting or establishing proof. To verify names the action represented by verification.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "proof",
+        "reason": "To prove describes the action of presenting or establishing proof."
+      },
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "verification",
+        "reason": "To verify names the action represented by verification."
+      }
+    ],
+    "target_sense_id": "jvd-s-e022a09c26b35c9689794f8d1559c6c4"
+  },
+  {
+    "sense_id": "jvd-s-96649722614c53979b4af67a81c6ea96",
+    "row_id": "bebop-extension:N3:583",
+    "jmdict": [
+      1342380,
+      1
+    ],
+    "claim_sha256": "c040d2d87dd4146ef81346f2b035af2d42ea77d8c739014cf17c9205a229055b",
+    "reason": "Going well describes the progress of activity which is doing well. Smooth here describes favorable progress, anchored by going well on the source row.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "doing well",
+        "reason": "Going well describes the progress of activity which is doing well."
+      },
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "favorable",
+        "reason": "Smooth here describes favorable progress, anchored by going well on the source row."
+      }
+    ],
+    "target_sense_id": "jvd-s-0593a401839d5084bf55a1356c45212e"
+  },
+  {
+    "sense_id": "jvd-s-96b796aa983c5f179e7042bcdc2a96b7",
+    "row_id": "openjlpt:N3:200",
+    "jmdict": [
+      1309460,
+      1
+    ],
+    "claim_sha256": "929cc6f3f1807e149f7a9692aa51167aa4db86bf0def84b4f2908bacaeca489e",
+    "reason": "The adjective gloss labels the manner, and the source adverb tag supports its intended adverbial reading. Spontaneous names the same action quality in adjectival rather than adverbial wording.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "unintentionally",
+        "reason": "The adjective gloss labels the manner, and the source adverb tag supports its intended adverbial reading."
+      },
+      {
+        "field": 2,
+        "part": 1,
+        "dictionary_gloss": "spontaneously",
+        "reason": "Spontaneous names the same action quality in adjectival rather than adverbial wording."
+      }
+    ],
+    "target_sense_id": "jvd-s-30a1abdf469b5fb38daa1a984808126c"
+  },
+  {
+    "sense_id": "jvd-s-99a242fac0dc50e9a472170b623618dc",
+    "row_id": "openjlpt:N3:246",
+    "jmdict": [
+      1205830,
+      1
+    ],
+    "claim_sha256": "1c1929190cbba6245e0a557678f4ee39c092ea1d9c0fa1ab3f80941569722be0",
+    "reason": "Certainty is the nominal state of being certain. Reliability is the property the pinned adjective reliable expresses. Soundness is the nominal quality of being sound.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "certain",
+        "reason": "Certainty is the nominal state of being certain."
+      },
+      {
+        "field": 2,
+        "part": 1,
+        "dictionary_gloss": "reliable",
+        "reason": "Reliability is the property the pinned adjective reliable expresses."
+      },
+      {
+        "field": 3,
+        "part": 1,
+        "dictionary_gloss": "sound",
+        "reason": "Soundness is the nominal quality of being sound."
+      }
+    ],
+    "target_sense_id": "jvd-s-5c290c0baf7357ffb568d268884723d5"
+  },
+  {
+    "sense_id": "jvd-s-9b0514166f8f5970a7f33a5b18b7bbe2",
+    "row_id": "openjlpt:N3:1020",
+    "jmdict": [
+      1420970,
+      1
+    ],
+    "claim_sha256": "d0459c91397b5772049b3e348617e0593bc227f17c09dc322a800c0c12729811",
+    "reason": "The source definite article names the same planet, confirmed by the globe.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "Earth",
+        "reason": "The source definite article names the same planet, confirmed by the globe."
+      }
+    ],
+    "target_sense_id": "jvd-s-75f66e60d9935c45a0e6a1f69ac190a6"
+  },
+  {
+    "sense_id": "jvd-s-9b62a3cf15c85c4a8322db89d2d85315",
+    "row_id": "bebop-extension:N3:428",
+    "jmdict": [
+      1284740,
+      1
+    ],
+    "claim_sha256": "950ee5606611f9e816d738ddce5447b27c912cf4a2352caf0a0ccff810041043",
+    "reason": "Total is the aggregate amount. Sum denotes the outcome of adding the values.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "total amount",
+        "reason": "Total is the aggregate amount."
+      },
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "sum total",
+        "reason": "Sum denotes the outcome of adding the values."
+      }
+    ],
+    "target_sense_id": "jvd-s-675dd7e65d655cd5bf7db38a83a4471a"
+  },
+  {
+    "sense_id": "jvd-s-9ba24fe1e35c5c569194774a6e5ab8a3",
+    "row_id": "bebop-extension:N3:1113",
+    "jmdict": [
+      1604750,
+      1
+    ],
+    "claim_sha256": "bfebde077a3f8554056c052c197f4f4ba6dac73e752e7120bb06e40ccb1b9d53",
+    "reason": "Opposite side refers to the facing side named by the pinned noun. Across from names the same facing relative location, exemplified by a street.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "opposite",
+        "reason": "Opposite side refers to the facing side named by the pinned noun."
+      },
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "across the street",
+        "reason": "Across from names the same facing relative location, exemplified by a street."
+      }
+    ],
+    "target_sense_id": "jvd-s-f9372e6ea51b54759232398c06ff730e"
+  },
+  {
+    "sense_id": "jvd-s-9c0ebf750fe75864bcfaa11b51a1a875",
+    "row_id": "openjlpt:N3:1043",
+    "jmdict": [
+      1429850,
+      1
+    ],
+    "claim_sha256": "4e09f3567ddfbfdacc5aa29f1093f054d83ff811986d726d5b75ec5c53c929f0",
+    "reason": "The noun period and the modifier -term express the same substantial duration in the supported source categories.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "long-term",
+        "reason": "The noun period and the modifier -term express the same substantial duration in the supported source categories."
+      }
+    ],
+    "target_sense_id": "jvd-s-803678dcb34a5b04bafb45a237065b7a"
+  },
+  {
+    "sense_id": "jvd-s-a006c022fb005ef2be08785c1d1cc41b",
+    "row_id": "bebop-extension:N3:1001",
+    "jmdict": [
+      1507670,
+      1
+    ],
+    "claim_sha256": "f135e93c5028130e26891a64cd3ab9a08453dc79e431e05579243b0621dba471",
+    "reason": "Equal describes the property of equality in the na-adjective use. Impartial describes the corresponding absence of favoritism.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "equality",
+        "reason": "Equal describes the property of equality in the na-adjective use."
+      },
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "impartiality",
+        "reason": "Impartial describes the corresponding absence of favoritism."
+      }
+    ],
+    "target_sense_id": "jvd-s-739a3590f83e5bd0817b237f14e510c5"
+  },
+  {
+    "sense_id": "jvd-s-a0c22bb407055d88a241b2d0d3a6a1e1",
+    "row_id": "bebop-extension:N3:779",
+    "jmdict": [
+      1431110,
+      1
+    ],
+    "claim_sha256": "224bc10cf9133dabfb04bc9dc810276ed9dcf2432ba46775376c170ef4d5af8f",
+    "reason": "Directly is the adverbial version of direct, supported by the dictionary's adverb classification.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "direct",
+        "reason": "Directly is the adverbial version of direct, supported by the dictionary's adverb classification."
+      }
+    ],
+    "target_sense_id": "jvd-s-86ef120edf8c5e7dba993513f670b655"
+  },
+  {
+    "sense_id": "jvd-s-a5b98d8a299759329ac66075564a2574",
+    "row_id": "openjlpt:N3:781",
+    "jmdict": [
+      1344200,
+      1
+    ],
+    "claim_sha256": "7d5b323fb5fa6105e36c4b19e1bdecbc0f4cfc29674da2e84cd8dced834a79e5",
+    "reason": "Singular and plural denote the same document entity. Official papers qualify the type of records and correspond to the exact pinned noun.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "document",
+        "reason": "Singular and plural denote the same document entity."
+      },
+      {
+        "field": 2,
+        "part": 1,
+        "dictionary_gloss": "papers",
+        "reason": "Official papers qualify the type of records and correspond to the exact pinned noun."
+      }
+    ],
+    "target_sense_id": "jvd-s-6fbd698fd9e352d2acec73505a504207"
+  },
+  {
+    "sense_id": "jvd-s-a95518d5ea4954cb8c858622121dce52",
+    "row_id": "openjlpt:N3:1369",
+    "jmdict": [
+      1500970,
+      1
+    ],
+    "claim_sha256": "409cc1e35d395db38d9f645837e25a9dfb118c35b0db0c7dc52e734341129e57",
+    "reason": "Garments are clothes, corroborated by attire and clothing at the same dictionary sense.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "clothes",
+        "reason": "Garments are clothes, corroborated by attire and clothing at the same dictionary sense."
+      }
+    ],
+    "target_sense_id": "jvd-s-76562c374eb8541e9f74fe55505e8170"
+  },
+  {
+    "sense_id": "jvd-s-ab91cfc22e2a5ad7a08bc01dcce1aad9",
+    "row_id": "bebop-extension:N3:44",
+    "jmdict": [
+      1586910,
+      1
+    ],
+    "claim_sha256": "82ba34cfb37eac62e3c3514b0df871999974c6b86033db5b556fc7a7b4e4a996",
+    "reason": "To memorize names the learning-by-heart action of memorization.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "memorization",
+        "reason": "To memorize names the learning-by-heart action of memorization."
+      }
+    ],
+    "target_sense_id": "jvd-s-a8aa0c5611d1565ebe3ffe3d8706dfd9"
+  },
+  {
+    "sense_id": "jvd-s-ac68bdc5e1735bd38c3f98f4c6ac9c67",
+    "row_id": "bebop-extension:N3:547",
+    "jmdict": [
+      1365460,
+      1
+    ],
+    "claim_sha256": "f464dbdce05cd6b749c4a1d3c62614b499dbf52954eda884544425cd81f05d0b",
+    "reason": "To examine medically is the action of giving a medical examination.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "medical examination",
+        "reason": "To examine medically is the action of giving a medical examination."
+      }
+    ],
+    "target_sense_id": "jvd-s-047e8598987657c0ae513a85f43bff73"
+  },
+  {
+    "sense_id": "jvd-s-ad2bb99e0cff5a0e9db41fe381b4b37e",
+    "row_id": "bebop-extension:N3:486",
+    "jmdict": [
+      1320170,
+      1
+    ],
+    "claim_sha256": "8d4bdae30c0e6781edd2b1ad1bb4138ad2d87635dfff328475d7b1ec7b242ffc",
+    "reason": "To be disappointed refers to experiencing the emotion named disappointment.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "disappointment",
+        "reason": "To be disappointed refers to experiencing the emotion named disappointment."
+      }
+    ],
+    "target_sense_id": "jvd-s-cb54f74f1efd513fb1990d3ed6b7e2d8"
+  },
+  {
+    "sense_id": "jvd-s-ad31e2aa8ec352479fa46dd8ee41271e",
+    "row_id": "bebop-extension:N3:78",
+    "jmdict": [
+      1231890,
+      1
+    ],
+    "claim_sha256": "f880274f3936bcf76372f7dd1bdddd9298b6eac92a4c03471692d69654da4c7c",
+    "reason": "Doze off is the transition into the same light sleep, also expressed by the adjacent nodding-off gloss.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "dozing",
+        "reason": "Doze off is the transition into the same light sleep, also expressed by the adjacent nodding-off gloss."
+      }
+    ],
+    "target_sense_id": "jvd-s-54de1d92c18950aabed1ef98d12542a8"
+  },
+  {
+    "sense_id": "jvd-s-ae94bad438bf50bb9e153d1babd65eda",
+    "row_id": "bebop-extension:N3:526",
+    "jmdict": [
+      1350290,
+      1
+    ],
+    "claim_sha256": "e6d6544bd6fc38cf263ea9ae8d60efa0dec345d47d4b29bf600efc6088492e38",
+    "reason": "To consume is the action denoted by consumption. To use up describes consumption of available material or resources.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "consumption",
+        "reason": "To consume is the action denoted by consumption."
+      },
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "consumption",
+        "reason": "To use up describes consumption of available material or resources."
+      }
+    ],
+    "target_sense_id": "jvd-s-2e5c7798a6645261a0276ed6343d62ea"
+  },
+  {
+    "sense_id": "jvd-s-aeea1c92773e549eafc8f79cdef16eaa",
+    "row_id": "bebop-extension:N3:552",
+    "jmdict": [
+      1365770,
+      1
+    ],
+    "claim_sha256": "da064e439c56f9bba33959757d189175b09c23c14e4e10a064e6335c8a36e463",
+    "reason": "The words of a person spell out the exact pinned qualification.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "height (of a person)",
+        "reason": "The words of a person spell out the exact pinned qualification."
+      }
+    ],
+    "target_sense_id": "jvd-s-727e76b391de5703955c833cdf2b1efa"
+  },
+  {
+    "sense_id": "jvd-s-b34172232d145dfcbe56d576e7a726a4",
+    "row_id": "bebop-extension:N3:989",
+    "jmdict": [
+      1612530,
+      1
+    ],
+    "claim_sha256": "5c46239e6c1007908fde29a9b7bdc5a890df8e5399ba715baecc26e03ddfcf0b",
+    "reason": "The source includes the person qualifier present in the pinned gloss.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "each (person)",
+        "reason": "The source includes the person qualifier present in the pinned gloss."
+      }
+    ],
+    "target_sense_id": "jvd-s-5fb5432a52615611a88c3769b7e9c4f3"
+  },
+  {
+    "sense_id": "jvd-s-bb5e88b343645afcbd7cc7d60f5f6697",
+    "row_id": "bebop-extension:N3:170",
+    "jmdict": [
+      1609500,
+      1
+    ],
+    "claim_sha256": "ba37801123084872747da4adfae69a73af24cefc3f0e401e1e22718f2c969f52",
+    "reason": "Catch an illness is contract a disease, matching the exact spelling's medical scope.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "to contract (a disease)",
+        "reason": "Catch an illness is contract a disease, matching the exact spelling's medical scope."
+      }
+    ],
+    "target_sense_id": "jvd-s-586c30f552b457e1ad01e585f57af558"
+  },
+  {
+    "sense_id": "jvd-s-c0972912e263532d89d76560dd026ca1",
+    "row_id": "bebop-extension:N3:453",
+    "jmdict": [
+      1297650,
+      1
+    ],
+    "claim_sha256": "7c0d6dd4514c74b3960d01358f4e8f718ff94ea415329a30855a6a445ebeb9d5",
+    "reason": "Composing music names the action or process described by composition of music.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "composition (of music)",
+        "reason": "Composing music names the action or process described by composition of music."
+      }
+    ],
+    "target_sense_id": "jvd-s-0620feb88d1252b9a2b41d710865abfc"
+  },
+  {
+    "sense_id": "jvd-s-c16710a988d4510a9a658802dd417729",
+    "row_id": "openjlpt:N3:324",
+    "jmdict": [
+      1211510,
+      1
+    ],
+    "claim_sha256": "3173f512bf4b5a46bdf17707166bfda5d9c3a581873c83e6207c673b0d44798f",
+    "reason": "Perfection nominalizes the property perfect, supported by the noun tag. Completeness is the property of being complete.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "perfect",
+        "reason": "Perfection nominalizes the property perfect, supported by the noun tag."
+      },
+      {
+        "field": 2,
+        "part": 1,
+        "dictionary_gloss": "complete",
+        "reason": "Completeness is the property of being complete."
+      }
+    ],
+    "target_sense_id": "jvd-s-779c7b3c49cd5282960dde09637a9511"
+  },
+  {
+    "sense_id": "jvd-s-c3baab3defad5018a1807ac1be41bfff",
+    "row_id": "bebop-extension:N3:689",
+    "jmdict": [
+      2396190,
+      1
+    ],
+    "claim_sha256": "a92751a27ec81c0ff67b39c912238fe5aeaee0a292da1249d40ff5379fdf1473",
+    "reason": "And also introduces an addition within the pinned connective use. In addition leaves the previous proposition implicit.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "also",
+        "reason": "And also introduces an addition within the pinned connective use."
+      },
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "in addition to that",
+        "reason": "In addition leaves the previous proposition implicit."
+      }
+    ],
+    "target_sense_id": "jvd-s-e07e1cc26c495665918ac24cd032d4d5"
+  },
+  {
+    "sense_id": "jvd-s-c5854e2a64d755e8a6e6277523031298",
+    "row_id": "bebop-extension:N3:1215",
+    "jmdict": [
+      1561090,
+      1
+    ],
+    "claim_sha256": "a4859f9510a16dfea7bb5fae296ad8870e039b86789d3aee9065935a3193fdcc",
+    "reason": "Older person is the corresponding neutral English description of a senior person.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "old person",
+        "reason": "Older person is the corresponding neutral English description of a senior person."
+      }
+    ],
+    "target_sense_id": "jvd-s-5c53b3acfec757f197bf5aa3fececa5a"
+  },
+  {
+    "sense_id": "jvd-s-c598b852f81f543fa98d13ce711e6605",
+    "row_id": "bebop-extension:N3:376",
+    "jmdict": [
+      1558670,
+      1
+    ],
+    "claim_sha256": "c4c3c4dcde81f9d353da6794b4eb0ea9676db471f8b7e6bca1fd1c14fde96c68",
+    "reason": "The qualifier is supplied explicitly by the source and matches the relationship sense.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "(romantic) love",
+        "reason": "The qualifier is supplied explicitly by the source and matches the relationship sense."
+      }
+    ],
+    "target_sense_id": "jvd-s-8542f1eddd3658bc8007df03427e03f1"
+  },
+  {
+    "sense_id": "jvd-s-c6e2ad002ed35fa6aac8527dec29a407",
+    "row_id": "openjlpt:N3:71",
+    "jmdict": [
+      1155920,
+      1
+    ],
+    "claim_sha256": "70683547953553c74b44ef3a0963b3a6b57bb5f77514838dd3eb3ff468be4f1c",
+    "reason": "Greatness is the English nominal expression of being great, while the source marks the Japanese natively as na-adjectival.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "great",
+        "reason": "Greatness is the English nominal expression of being great, while the source marks the Japanese natively as na-adjectival."
+      }
+    ],
+    "target_sense_id": "jvd-s-fcce4cdac0115722a7ea18fa73ba3e2a"
+  },
+  {
+    "sense_id": "jvd-s-c9e6d475960b5647acfb98dc0308c0fd",
+    "row_id": "bebop-extension:N3:770",
+    "jmdict": [
+      1426910,
+      1
+    ],
+    "claim_sha256": "6a0332835c717f2b1563d7766b0e1cb0fa8bd26f09b2b7725d131f9f883d9fd6",
+    "reason": "The source infinitive and pinned gerund identify the same action and its vehicle.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "parking (a vehicle)",
+        "reason": "The source infinitive and pinned gerund identify the same action and its vehicle."
+      }
+    ],
+    "target_sense_id": "jvd-s-2c3388efbd1755c99b0480e014f7d964"
+  },
+  {
+    "sense_id": "jvd-s-cdb9be9e66095330b23ba2a166f7afbc",
+    "row_id": "bebop-extension:N3:1124",
+    "jmdict": [
+      1531040,
+      1
+    ],
+    "claim_sha256": "314ad1753b9b16e3a4c0183b5c433fca853a1b4cb83008b15b101cdf4bd04a74",
+    "reason": "The source supplies the optional qualification and clearly means zero price.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "free (of charge)",
+        "reason": "The source supplies the optional qualification and clearly means zero price."
+      }
+    ],
+    "target_sense_id": "jvd-s-3b4f4c79d7225eb083aa30f62028902a"
+  },
+  {
+    "sense_id": "jvd-s-cea849724c245ecaa3b28061df307422",
+    "row_id": "bebop-extension:N3:138",
+    "jmdict": [
+      1179040,
+      1
+    ],
+    "claim_sha256": "aea54eb2e9fe11dc8897adb0148fe9b7150f51bb35511cf01d9543be80c699e0",
+    "reason": "To pollute is the verbal action underlying pollution. To contaminate is the action producing contamination.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "pollution",
+        "reason": "To pollute is the verbal action underlying pollution."
+      },
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "contamination",
+        "reason": "To contaminate is the action producing contamination."
+      }
+    ],
+    "target_sense_id": "jvd-s-64c3918652915fa59bbdf4e7307662c8"
+  },
+  {
+    "sense_id": "jvd-s-d33d8282d35c59968fc765f1a5b554ae",
+    "row_id": "bebop-extension:N3:245",
+    "jmdict": [
+      1221950,
+      1
+    ],
+    "claim_sha256": "1428e8618b485135392bfcd4c045ae18eb78aaea97aa3391fe98150d6bc146ef",
+    "reason": "The optional air qualifier is explicit in the source.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "(air) temperature",
+        "reason": "The optional air qualifier is explicit in the source."
+      }
+    ],
+    "target_sense_id": "jvd-s-aae06873d1b65616bd5375125397a9bd"
+  },
+  {
+    "sense_id": "jvd-s-d3e00787253d57ecb74f00513c83dcfb",
+    "row_id": "bebop-extension:N3:562",
+    "jmdict": [
+      1317770,
+      1
+    ],
+    "claim_sha256": "4b03e49b92baba7d13744bedd16178868d3601ebbca42130b881068f27818164",
+    "reason": "The source phrase names the same event as the pinned noun in the intransitive suru construction.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "suicide",
+        "reason": "The source phrase names the same event as the pinned noun in the intransitive suru construction."
+      }
+    ],
+    "target_sense_id": "jvd-s-379cc484c3a651869e00f81e26ffe402"
+  },
+  {
+    "sense_id": "jvd-s-d69dacd07eb45a21a2e229f563637f9e",
+    "row_id": "bebop-extension:N3:1182",
+    "jmdict": [
+      1546310,
+      1
+    ],
+    "claim_sha256": "2c85aae183eb49c17508c28cb34ee18adde651eca71183d9247169f19642a35a",
+    "reason": "To be careful means to exercise caution. To watch out means to take care against a hazard, in the sense shared with the first gloss.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "caution",
+        "reason": "To be careful means to exercise caution."
+      },
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "precaution",
+        "reason": "To watch out means to take care against a hazard, in the sense shared with the first gloss."
+      }
+    ],
+    "target_sense_id": "jvd-s-dc71de28d365568ea55b116ebe53e1ba"
+  },
+  {
+    "sense_id": "jvd-s-e14566bc902a562b9a6e581c049268ca",
+    "row_id": "bebop-extension:N3:512",
+    "jmdict": [
+      1340030,
+      1
+    ],
+    "claim_sha256": "11f4359df35684b8a8422015cda07382a926b54e99fc3776c6d84a17f9bdd395",
+    "reason": "To publish is the action expressed by publication in the transitive suru form.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "publication",
+        "reason": "To publish is the action expressed by publication in the transitive suru form."
+      }
+    ],
+    "target_sense_id": "jvd-s-e1f4c206e0095eaaa02627855521320a"
+  },
+  {
+    "sense_id": "jvd-s-e2be0e334f0f5bfe9197f3eabd5ba3c9",
+    "row_id": "bebop-extension:N3:811",
+    "jmdict": [
+      1436410,
+      1
+    ],
+    "claim_sha256": "1e0819008fe30fc21915ef72c5eaa02c7bcea0e4bfbfe82d5454bcafa4372246",
+    "reason": "To submit is the action of submission, often with an official document. Hand in and turn in are equivalent for delivering the required document.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "submission (of an application, report, etc.)",
+        "reason": "To submit is the action of submission, often with an official document."
+      },
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "turning in",
+        "reason": "Hand in and turn in are equivalent for delivering the required document."
+      }
+    ],
+    "target_sense_id": "jvd-s-4e34dfd317355437a99c3fb5a80650db"
+  },
+  {
+    "sense_id": "jvd-s-e52434e1e4de5e8ea1e6a2f7fad6c07f",
+    "row_id": "openjlpt:N3:427",
+    "jmdict": [
+      1004060,
+      1
+    ],
+    "claim_sha256": "c3905d39bd75b267d89ea202caad36e852493f779a26338b1aa5078a84f23252",
+    "reason": "Sound asleep and sleeping soundly express the same depth of sleep. The optional complement asleep is supplied explicitly by the source.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "soundly (sleeping)",
+        "reason": "Sound asleep and sleeping soundly express the same depth of sleep."
+      },
+      {
+        "field": 2,
+        "part": 1,
+        "dictionary_gloss": "fast (asleep)",
+        "reason": "The optional complement asleep is supplied explicitly by the source."
+      }
+    ],
+    "target_sense_id": "jvd-s-6b8d2e8a82095e5a90a6c1ed8cebeee0"
+  },
+  {
+    "sense_id": "jvd-s-e6fdb6c72c025847b7c3c6a1267e5974",
+    "row_id": "bebop-extension:N3:1025",
+    "jmdict": [
+      1495220,
+      1
+    ],
+    "claim_sha256": "62c14430a1643256521436085ad11ca0995e4b37461b483c81537fd43f00dfb1",
+    "reason": "Disadvantageous is the property of creating or being at a disadvantage. Unfavorable describes the position of disadvantage in this source pairing.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "disadvantage",
+        "reason": "Disadvantageous is the property of creating or being at a disadvantage."
+      },
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "unfavorable position",
+        "reason": "Unfavorable describes the position of disadvantage in this source pairing."
+      }
+    ],
+    "target_sense_id": "jvd-s-1ffad1c2851857caa4ef85471f5139dd"
+  },
+  {
+    "sense_id": "jvd-s-e73834f5b3be57ed9ba997077cb648e9",
+    "row_id": "bebop-extension:N3:193",
+    "jmdict": [
+      1446420,
+      1
+    ],
+    "claim_sha256": "a9a8efca21f175ecaca9395f65ea33d30182ecbadc03defc506fa4be1ab54493",
+    "reason": "The source's cultural qualifier agrees with the exact katana sense.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "sword (esp. Japanese single-edged)",
+        "reason": "The source's cultural qualifier agrees with the exact katana sense."
+      }
+    ],
+    "target_sense_id": "jvd-s-a5d5233f4ed45311bf48f36157e7cd89"
+  },
+  {
+    "sense_id": "jvd-s-eb6fe93d6738585dad911bc7c2dd14e1",
+    "row_id": "openjlpt:N3:741",
+    "jmdict": [
+      1356510,
+      1
+    ],
+    "claim_sha256": "348b9d3ff85412f1d870f66aca8b71fda213bf1ed2cfd37424705f32e5f3fea2",
+    "reason": "The plural source labels the same condition in context. Terms is the plural of the pinned requirement label.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "condition",
+        "reason": "The plural source labels the same condition in context."
+      },
+      {
+        "field": 2,
+        "part": 1,
+        "dictionary_gloss": "term",
+        "reason": "Terms is the plural of the pinned requirement label."
+      }
+    ],
+    "target_sense_id": "jvd-s-14a3aa6b24ca5a9794b1a25b04da0231"
+  },
+  {
+    "sense_id": "jvd-s-ecba882e5c41549389793cf901eaa140",
+    "row_id": "openjlpt:N3:1331",
+    "jmdict": [
+      1486530,
+      1
+    ],
+    "claim_sha256": "f6c40842b048a8ba8c085810b314ebf4dfce365779d5bc7fb09ee63bb8eab63a",
+    "reason": "The parenthetical identifies which beautiful person the source means.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "beautiful woman",
+        "reason": "The parenthetical identifies which beautiful person the source means."
+      }
+    ],
+    "target_sense_id": "jvd-s-6f68e485eef5591ca0d136a9e6860df1"
+  },
+  {
+    "sense_id": "jvd-s-ecee7b56143d518a9ec2ecdfaf36e749",
+    "row_id": "bebop-extension:N3:816",
+    "jmdict": [
+      1328310,
+      1
+    ],
+    "claim_sha256": "72818bd12ccb3825048170597852a52cefe894ca69ba97a896fc6ccdfafbb3f0",
+    "reason": "The plural phrase describes the same illusion or trick type.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "magic trick",
+        "reason": "The plural phrase describes the same illusion or trick type."
+      }
+    ],
+    "target_sense_id": "jvd-s-537b64757990538d8a230d9b28b8fb86"
+  },
+  {
+    "sense_id": "jvd-s-ef92c784b72e5abfa320effe1566b596",
+    "row_id": "bebop-extension:N3:503",
+    "jmdict": [
+      1331670,
+      1
+    ],
+    "claim_sha256": "7c10e88469982a7abc635e33fa7fd4b14af9dfad9f073f4db6e4e3e0f44f41bf",
+    "reason": "Infinitive and gerund describe the same event of gaining employment.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "getting a job",
+        "reason": "Infinitive and gerund describe the same event of gaining employment."
+      }
+    ],
+    "target_sense_id": "jvd-s-b1143483df375c18888aa1ecfbfa139e"
+  },
+  {
+    "sense_id": "jvd-s-f48d6d7c15f25356bb82cf83b8819cd7",
+    "row_id": "bebop-extension:N3:267",
+    "jmdict": [
+      1591400,
+      1
+    ],
+    "claim_sha256": "70fec3759e2882a717997f4b1a7d0870d7cd72dbeaa4ce6203795f2fa7c83e0c",
+    "reason": "To donate corresponds to making a donation in the transitive Japanese form.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "donation",
+        "reason": "To donate corresponds to making a donation in the transitive Japanese form."
+      }
+    ],
+    "target_sense_id": "jvd-s-4f3bcdbab34f5bc08e235a74bc501d38"
+  },
+  {
+    "sense_id": "jvd-s-f7a3648896b158d78de6084df902ae30",
+    "row_id": "openjlpt:N3:1549",
+    "jmdict": [
+      1502420,
+      1
+    ],
+    "claim_sha256": "0275b9601cf41283343570f10214dbaa025ffc5130c8462dfb361fde082c4184",
+    "reason": "The English plural signifies instances of the same audible sound.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "sound",
+        "reason": "The English plural signifies instances of the same audible sound."
+      }
+    ],
+    "target_sense_id": "jvd-s-46d66c5d8c31548f99229dd8f40ce860"
+  },
+  {
+    "sense_id": "jvd-s-fb4d8bac1e4e534d9953570010cee283",
+    "row_id": "bebop-extension:N3:657",
+    "jmdict": [
+      1389780,
+      1
+    ],
+    "claim_sha256": "5254b47d9f0f55db7f0793be404a149a0214e178537257b4b515824245353779",
+    "reason": "The academic qualifier specifies the major course of study, in agreement with major subject.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "major subject",
+        "reason": "The academic qualifier specifies the major course of study, in agreement with major subject."
+      }
+    ],
+    "target_sense_id": "jvd-s-43fd253aea845dc5bdc669dbd5826d11"
+  },
+  {
+    "sense_id": "jvd-s-fcf0103cd9325af696be3b916b4d763b",
+    "row_id": "bebop-extension:N3:232",
+    "jmdict": [
+      1214200,
+      1
+    ],
+    "claim_sha256": "30f48907c789f7bfb08a498c4ba5e8e631a411fbd1c4dfc204016909f6a0fad5",
+    "reason": "The verbal claim names the practice of management, whose institutional form is illustrated by the qualifier.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "management (e.g. of a business)",
+        "reason": "The verbal claim names the practice of management, whose institutional form is illustrated by the qualifier."
+      }
+    ],
+    "target_sense_id": "jvd-s-64ba14dbcf6c5d9aa6f93d9559b49a59"
+  }
+]

@@ -15,6 +15,6 @@ Active build and release order is N3 → N4 → N5 → N2. N1 is deferred and av
 
 ## Next checkpoint
 
-The merged Phase 3 v0.1.1 baseline contains the 50-note AI-reviewed prototype and reproducible canonical staging tools. The unmerged Phase 4 study edition reports 2,324 AI-reviewed notes in 42 units, with 2,120 outstanding evidence reviews and a batch-30 resume checkpoint. Owner acceptance of the N3 study milestone gates N4; do not interpret study staging as production release approval. See [PR #4](https://github.com/y0unglewis/japanese-vocabulary-database/pull/4).
+The merged Phase 3 v0.1.1 baseline contains the 50-note AI-reviewed prototype and reproducible canonical staging tools. This Phase 4 draft study edition reports 2,324 AI-reviewed notes in 42 units, with 2,120 outstanding evidence reviews and a batch-30 resume checkpoint. Owner acceptance of the N3 study milestone gates N4; do not interpret study staging as production release approval. See [PR #4](https://github.com/y0unglewis/japanese-vocabulary-database/pull/4), the [Beta.4 report](reports/coverage/phase-4-n3-beta4.md) and [study staging report](reports/coverage/phase-4-n3-study.md).
 
 The owner cancelled third-party outreach on 2026-12-09. Independently available official evidence can be added when its scope and reuse rights are verified. A licensed corpus supports provisional new-card ordering while normalization continues. [Evidence report](reports/coverage/phase-3-n3-evidence.md)

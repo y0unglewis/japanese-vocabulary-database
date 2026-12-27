@@ -1,0 +1,37 @@
+{
+  "version": "0.2.0-beta.4",
+  "previous_beta": {
+    "version": "0.2.0-beta.3",
+    "filename": "JLPT_Phase_4_N3_v0.2.0-beta.3.zip",
+    "commit": "e5343eaa97d34ec9c4f1d19fe19651cc0fcc52a6",
+    "sha256": "66ca85cbbab43cc5a909104c852c63ab98502578fa0f806b21ea26d68a4590c5",
+    "apkg": {
+      "bytes": 483566,
+      "sha256": "e5418fcd26cfae05a7ee0f47ac915f0a3c96b0182bc209e4b2365f40dbb07bb9"
+    }
+  },
+  "develop_checkpoint": "4119b2678ce541e9fa117736811c405781f15aa8",
+  "phase3_checkpoint": "1db12fd29fbf1f064da09c379a18010932b98d68",
+  "phase3_bundle": {
+    "filename": "JLPT_Phase_3_N3_v0.1.1.zip",
+    "sha256": "4eae25a64096c700d8276ceb1f7bd5e21f6c529236564bd88720518c71baa52b"
+  },
+  "prototype_tsv": {
+    "bytes": 32820,
+    "sha256": "211f6f5fc3bda46ebc76dc63a00bfd442977dc1592dc557f0507a776521807c2"
+  },
+  "prototype_apkg": {
+    "bytes": 72433,
+    "sha256": "acf2962df746dcde4ee1e2d4ff430b255dbf3fc2ac097f28c73334592c6d25c0"
+  },
+  "owner_desktop_prototype": "import_and_study_experience_accepted",
+  "desktop_tts_playback": "pending_phase6",
+  "earlier_beta1_apkg": {
+    "bytes": 123819,
+    "sha256": "eebb8ea94c7c9b264e6c554f573981a3f6c052e20460cc579d599bb9a28704c0"
+  },
+  "earlier_beta2_apkg": {
+    "bytes": 316511,
+    "sha256": "3d7edaffb5df01056604ccaf8b5e1aa274b789b96efd2f11c4a5d9fc29247b6f"
+  }
+}

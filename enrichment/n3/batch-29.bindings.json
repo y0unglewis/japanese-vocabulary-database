@@ -1,0 +1,614 @@
+[
+  {
+    "sense_id": "jvd-s-4df74aa4d73153ffbcf3f02636429fd2",
+    "row_id": "bebop-extension:N3:2192",
+    "jmdict": [
+      1614350,
+      1
+    ],
+    "claim_sha256": "719c8eb538206791570c5f49a4439b944eceedf31333792759552bd0ccc41f55",
+    "reason": "Effort is continued effort in this pairing with perseverance. Perseverance is the endurance expressed by the selected noun in context.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "tenacity",
+        "reason": "Effort is continued effort in this pairing with perseverance."
+      },
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "endurance",
+        "reason": "Perseverance is the endurance expressed by the selected noun in context."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-6210c202086d5039901c332dc68846c7",
+    "row_id": "bebop-extension:N3:1353",
+    "jmdict": [
+      1270010,
+      1
+    ],
+    "claim_sha256": "474d29b9b1aa7b671145978806ca87063af82821b98432411940234d43ce2068",
+    "reason": "The source gives two cases of the junior relationship named by the exact qualification.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "junior (at work, school, etc.)",
+        "reason": "The source gives two cases of the junior relationship named by the exact qualification."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-14873f0e566d5c40be4f6941a617e7cd",
+    "row_id": "bebop-extension:N3:1717",
+    "jmdict": [
+      1559380,
+      1
+    ],
+    "claim_sha256": "47a3138298e97981e7e8e5c4f173e09c769f84ede7edcd3b7e3e24006a84384e",
+    "reason": "Days off across successive dates are the consecutive holidays described by the pin.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "consecutive holidays",
+        "reason": "Days off across successive dates are the consecutive holidays described by the pin."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-4d681b16c3285731b1429dbb83ae3b9e",
+    "row_id": "bebop-extension:N3:2220",
+    "jmdict": [
+      1226390,
+      1
+    ],
+    "claim_sha256": "4625df41399e922e7e0e758bc17aeb79b2b837887457e469a9e1750250b27d72",
+    "reason": "The verb and gerund describe the same smoking action and the source explicitly adds tobacco.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "smoking (tobacco)",
+        "reason": "The verb and gerund describe the same smoking action and the source explicitly adds tobacco."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-c6809b015a245963a15a291ed5e8850b",
+    "row_id": "bebop-extension:N3:2219",
+    "jmdict": [
+      1143240,
+      1
+    ],
+    "claim_sha256": "e937de7ebc73a32d8ed0e604483dbe03790b46524afd2933e192d5e945677b0b",
+    "reason": "The infinitive and gerund identify the same action.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "relaxing",
+        "reason": "The infinitive and gerund identify the same action."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-ce29ddbd60d557b0b0ff86532b068c39",
+    "row_id": "bebop-extension:N3:2221",
+    "jmdict": [
+      1440730,
+      1
+    ],
+    "claim_sha256": "2d5c490c2b848753772bdf0f33221d4f556189cde05c6e67bcc78d18b2d30e0d",
+    "reason": "Store and shop are synonymous in this managerial title.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "shop manager",
+        "reason": "Store and shop are synonymous in this managerial title."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-dd1089364bd55bbfa3766f9452f79dc9",
+    "row_id": "bebop-extension:N3:1266",
+    "jmdict": [
+      1520120,
+      1
+    ],
+    "claim_sha256": "4fe2e20cdb05de0468f26d575d3ccd90c49a71e21973a9a3dc5ccbb33527cc2f",
+    "reason": "The source includes the optional international qualifier specified by the exact gloss.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "(foreign) trade",
+        "reason": "The source includes the optional international qualifier specified by the exact gloss."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-80ee59604ddb50f1b17e6e96a7a6571a",
+    "row_id": "bebop-extension:N3:1616",
+    "jmdict": [
+      1299480,
+      1
+    ],
+    "claim_sha256": "982a7b7aecaebdf4e368ae57aed778b7fcbbe4eb6742cd0227252c3823ee7f48",
+    "reason": "The English infinitive names the activity represented by the gerund.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "chatting",
+        "reason": "The English infinitive names the activity represented by the gerund."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-6786fd19823456e0a52e102f932f14bd",
+    "row_id": "bebop-extension:N3:2234",
+    "jmdict": [
+      1035520,
+      1
+    ],
+    "claim_sha256": "78ce770da08783a7bd98af5a0dc3077debd27cd196249c33503734c7cb64e087",
+    "reason": "The definite article is a normal part of the English country name.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "Netherlands",
+        "reason": "The definite article is a normal part of the English country name."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-8076e6d8fb6d5ccc977fb54cc57bff69",
+    "row_id": "bebop-extension:N3:2240",
+    "jmdict": [
+      1429990,
+      1
+    ],
+    "claim_sha256": "f0f74ca693c86e8175dcd9504d5e118db1dcd89e3f436e7d6dcebe454ff46869",
+    "reason": "The indefinite article does not change the duration.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "long time",
+        "reason": "The indefinite article does not change the duration."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-0a07af1a3aa955bc8ec50d9081ca3598",
+    "row_id": "bebop-extension:N3:2245",
+    "jmdict": [
+      1954390,
+      1
+    ],
+    "claim_sha256": "46e0a79c10741aa563c0ea1b0e231cfba74f9692a444ff13cfde061de78213a8",
+    "reason": "Hairstyle and hair style are orthographic variants for the same arrangement of hair.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "hair style",
+        "reason": "Hairstyle and hair style are orthographic variants for the same arrangement of hair."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-3ef85f06c5ee542ebd2212e785154e04",
+    "row_id": "bebop-extension:N3:1368",
+    "jmdict": [
+      1057960,
+      1
+    ],
+    "claim_sha256": "b944848810754126934201c665fed52f2fe5710b1731c43a1bb79c7957edfd6a",
+    "reason": "The source's office qualifier specifies the typical company employment described by office worker in the same dictionary sense.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "salaried worker",
+        "reason": "The source's office qualifier specifies the typical company employment described by office worker in the same dictionary sense."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-da6a6b57b7b05620b9dd7993db56d49f",
+    "row_id": "bebop-extension:N3:2246",
+    "jmdict": [
+      1469210,
+      1
+    ],
+    "claim_sha256": "e6693f6065db5c1e38b7a1e746455225717ef64e490979405c5b4c93dfffd3a5",
+    "reason": "The rephrased source describes the same period at the end of a year.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "year-end",
+        "reason": "The rephrased source describes the same period at the end of a year."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-ec29c18db0ee5dd09d8b68071f139e98",
+    "row_id": "bebop-extension:N3:1282",
+    "jmdict": [
+      1188850,
+      1
+    ],
+    "claim_sha256": "a238dc4675777c847047c7ac0f1e1324b14317f7884dc7dd622787ef54d468c8",
+    "reason": "The English object it refers to the unobserved event and leaves the adverbial meaning unchanged.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "before one knows",
+        "reason": "The English object it refers to the unobserved event and leaves the adverbial meaning unchanged."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-1ade1a06b4be5702a968b766c45201ff",
+    "row_id": "bebop-extension:N3:2271",
+    "jmdict": [
+      1622100,
+      1
+    ],
+    "claim_sha256": "1d5a04ad566b547c1a4509aaaed159e8a3c4ff81d190da5a8b4362ca79c17a3d",
+    "reason": "The school qualifier specifies extracurricular club activities, also explicitly given as club activities in the same sense.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "extracurricular activities",
+        "reason": "The school qualifier specifies extracurricular club activities, also explicitly given as club activities in the same sense."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-24a84f84c19d5b32ba8f9d0fe1b1e273",
+    "row_id": "bebop-extension:N3:1558",
+    "jmdict": [
+      1548200,
+      1
+    ],
+    "claim_sha256": "3f6bd6b8ce4c38cbfe53aee78d778f4f3560806273cdff50b4685f41cee88a35",
+    "reason": "Infinitive and gerund express exactly that movement.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "coming to Japan",
+        "reason": "Infinitive and gerund express exactly that movement."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-bb60a9037e3f5ce493cee14121a2b085",
+    "row_id": "bebop-extension:N3:2280",
+    "jmdict": [
+      1440780,
+      1
+    ],
+    "claim_sha256": "32f1a189690ac7fa4498d2f89b64cfc8d9515f6cd885cd5f6f2d8ba3f818117a",
+    "reason": "Inside a store is the direct English counterpart of the licensed noun, with venue examples retained.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "inside of a store (restaurant, café, etc.)",
+        "reason": "Inside a store is the direct English counterpart of the licensed noun, with venue examples retained."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-09eeaca386d95a76956fa8f04204495c",
+    "row_id": "bebop-extension:N3:2293",
+    "jmdict": [
+      1605610,
+      1
+    ],
+    "claim_sha256": "cd43c31f54f86fa8b5301d8fe382fd03a69271741583a8fbecb3af85cf530796",
+    "reason": "The source's to do over expresses the same repeated action.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "doing over again",
+        "reason": "The source's to do over expresses the same repeated action."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-4d2bcd5c3dea572ead7bf6a1a79a2b4d",
+    "row_id": "bebop-extension:N3:2292",
+    "jmdict": [
+      1320350,
+      1
+    ],
+    "claim_sha256": "7b94748024fcb0b8a97ad88b2c05e3787f928fc8e4ea2db2279f683eb14b033f",
+    "reason": "Indoors names the same interior location disclosed by the exact noun.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "inside the room",
+        "reason": "Indoors names the same interior location disclosed by the exact noun."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-3bee70ea61fe52f3b8c5fc4a3141b38d",
+    "row_id": "bebop-extension:N3:1487",
+    "jmdict": [
+      1426370,
+      1
+    ],
+    "claim_sha256": "24586eede40ac2627b47344a1fc3e87a790d699f907a51634af2a69dceea9a19",
+    "reason": "Daytime is the period identified by the adjacent sleeping during the day gloss.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "(afternoon) nap",
+        "reason": "Daytime is the period identified by the adjacent sleeping during the day gloss."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-09930809968156c28a2a2b6441ed7123",
+    "row_id": "bebop-extension:N3:1533",
+    "jmdict": [
+      1531810,
+      1
+    ],
+    "claim_sha256": "16131a57695744357e594941c75b4d88d20bafd1b8c832996dcd79ec88e07333",
+    "reason": "The local qualifier narrows the specialty to a product for which a place is known.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "specialty",
+        "reason": "The local qualifier narrows the specialty to a product for which a place is known."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-61e67a830d145373a73942deebd6480a",
+    "row_id": "bebop-extension:N3:2260",
+    "jmdict": [
+      1000390,
+      1
+    ],
+    "claim_sha256": "bd4787fb62314dda7127059b9b32fb06ae1aa852b2625f7c7ed500217798ad32",
+    "reason": "The words at all intensify the same speed. Very quickly is bounded by the companion in no time to a brief interval.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "in no time at all",
+        "reason": "The words at all intensify the same speed."
+      },
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "in an instant",
+        "reason": "Very quickly is bounded by the companion in no time to a brief interval."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-b6a3cf33bbf55e568328aba869a6ea53",
+    "row_id": "bebop-extension:N3:2330",
+    "jmdict": [
+      1499310,
+      1
+    ],
+    "claim_sha256": "95de5541e957c3b32a80b343c4a139721c8522d20db30942dad2e0457fd8e30b",
+    "reason": "The source explicitly selects the club member given by the pinned qualifier.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "member (club, society, etc.)",
+        "reason": "The source explicitly selects the club member given by the pinned qualifier."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-594b3040685a5673b0e3a80e11db27b6",
+    "row_id": "bebop-extension:N3:2367",
+    "jmdict": [
+      1203830,
+      1
+    ],
+    "claim_sha256": "ef67fa1f84249a7dba506d7fcffe54076c79f79c846da0bb5892a1fe83785917",
+    "reason": "The base verb and gerund identify meals away from home, also called dining out.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "eating out",
+        "reason": "The base verb and gerund identify meals away from home, also called dining out."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-44c27888c297501b9117db799e02a055",
+    "row_id": "bebop-extension:N3:1412",
+    "jmdict": [
+      1075160,
+      1
+    ],
+    "claim_sha256": "b04f2b84ba074f997659d8f3ca91bb4c5503222634a50cb8c6709f0f3162bd6d",
+    "reason": "University specifies the academic seminar context typical for the exact loanword.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "seminar",
+        "reason": "University specifies the academic seminar context typical for the exact loanword."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-a05345a9baef5c239b03f816e41342f8",
+    "row_id": "bebop-extension:N3:2395",
+    "jmdict": [
+      1578120,
+      1
+    ],
+    "claim_sha256": "5bc2daca2096ff74a2b116c9401f2f4078b35c2ae6261db4aea97441edee1f5b",
+    "reason": "The source states the dictionary's color qualifier explicitly.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "gold (colour, color)",
+        "reason": "The source states the dictionary's color qualifier explicitly."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-05244c2c66e752ed86f0c91668d6fd51",
+    "row_id": "bebop-extension:N3:1906",
+    "jmdict": [
+      1600030,
+      1
+    ],
+    "claim_sha256": "e125571967cf6a716d931e6e8b43fca3a3383096053758b872e518c6aee278b6",
+    "reason": "To raise prices is the action that brings about the pinned price increase.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "price increase",
+        "reason": "To raise prices is the action that brings about the pinned price increase."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-50b753f3c08c577f8ba8a9c2ac6e513c",
+    "row_id": "bebop-extension:N3:1376",
+    "jmdict": [
+      1311060,
+      1
+    ],
+    "claim_sha256": "ee627974424b6ad89b08219c3871493d7afae19148de7fb66d0994af989ad5bb",
+    "reason": "The source supplies the optional full qualifier without adding another meaning.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "(full) name",
+        "reason": "The source supplies the optional full qualifier without adding another meaning."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-ff198ef34b235505939a09323e024dac",
+    "row_id": "bebop-extension:N3:2429",
+    "jmdict": [
+      1583180,
+      1
+    ],
+    "claim_sha256": "bbfc22fc9f932f95d3abf699aed310830a1f0234b1d2dbbcfac18785d4919b9a",
+    "reason": "The English indefinite article does not change the temporal measure.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "half day",
+        "reason": "The English indefinite article does not change the temporal measure."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-82766e1b65835061b6d37642c2ac9056",
+    "row_id": "bebop-extension:N3:2239",
+    "jmdict": [
+      1221260,
+      1
+    ],
+    "claim_sha256": "1ccb80f7839047f20953f512d027c0a9b3c45eb7fc61de91c0db3bea02946020",
+    "reason": "The source omits the definite article for the same route. The source and pin express returning in the same way.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "the way home",
+        "reason": "The source omits the definite article for the same route."
+      },
+      {
+        "field": 1,
+        "part": 2,
+        "dictionary_gloss": "the way back",
+        "reason": "The source and pin express returning in the same way."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-a78ff5756d845047bf0556bccb692ca2",
+    "row_id": "bebop-extension:N3:2454",
+    "jmdict": [
+      1585000,
+      1
+    ],
+    "claim_sha256": "0856276fa2bf47e4fa313cf396c23b93526b4f21e6052ed8ff70f6346f921795",
+    "reason": "The English definite article simply marks the same relative time.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "next morning",
+        "reason": "The English definite article simply marks the same relative time."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-74cf006cabba5a6498cff7c7fbb7c08b",
+    "row_id": "bebop-extension:N3:2472",
+    "jmdict": [
+      1117060,
+      1
+    ],
+    "claim_sha256": "5196ad112d8e8ead445ca9d0153bb79bfcb28491508020079222bd1909681c11",
+    "reason": "The source explicitly spells out the computer qualifier.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "(computer) programmer",
+        "reason": "The source explicitly spells out the computer qualifier."
+      }
+    ]
+  },
+  {
+    "sense_id": "jvd-s-33317ec76e065287b664db2d367b5efb",
+    "row_id": "openjlpt:N3:778",
+    "jmdict": [
+      1344150,
+      1
+    ],
+    "claim_sha256": "a77163c2211694c47e547e7bfdce2d0cede467026b6898f90fdf1ef266bc0afd",
+    "reason": "The English plural and dictionary singular designate the same type of publication.",
+    "equivalences": [
+      {
+        "field": 1,
+        "part": 1,
+        "dictionary_gloss": "book",
+        "reason": "The English plural and dictionary singular designate the same type of publication."
+      }
+    ]
+  }
+]
