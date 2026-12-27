@@ -1,5 +1,5 @@
 # Attribution and licensing
-The repository contains source metadata, tools and aggregate reports. The separate handoff contains the licensed staging projection.
+The repository contains source metadata, tools, aggregate reports, AI-reviewed prototype seeds and Phase 4 review ledgers. The separately generated handoffs contain the licensed staging projections. Public repository visibility does not establish a blanket license for code or third-party material.
 
 - OpenJLPT, Evan Clan and contributors. Vocabulary comes from Jonathan Waller's Tanos lists, JMdict by James William BREEN and the Electronic Dictionary Research and Development Group, and example sentences from Tatoeba contributors and the Tanaka Corpus. [Upstream notice](https://github.com/evanclan/OpenJLPT/blob/0d1d3410bec90bd4098a7c72de820543cb4f707c/NOTICE.md)
 - Bebop, Heygentic. Word-list attribution includes EDRDG/JMdict, Jonathan Waller/Tanos and Robyn Speer/wordfreq. The published research also uses official sample occurrence data. [Bebop methodology and license](https://bebopjapanese.com/jlpt-word-list)

@@ -1,30 +1,79 @@
 # Japanese Vocabulary Database
 
-Japanese-only vocabulary for JLPT N5–N1, with English and Vietnamese meanings, sense-aligned examples and Anki exports. This is an unofficial study resource, not an official JLPT syllabus.
+A reproducible Japanese vocabulary research and learning-data project for JLPT learners, with English and Vietnamese glosses, sense-aligned examples, source provenance and Anki tooling.
 
-**Status** — Ocean & Ember N3 has a study edition with 2,324 reviewed Beta.4 notes across 42 lessons and self-study units. Outstanding evidence reviews stay in the Phase 4 backlog. The active build order is N3 → N4 → N5 → N2. N1 is deferred and used for comparison only.
+The target scope is N5–N1. The active development order is **N3 → N4 → N5 → N2**; N1 is comparison-only for now. This is an unofficial resource, not an official JLPT syllabus or a complete production-ready dictionary.
 
-## Workflow
-Read AGENTS.md, TASKS.md, DATA_SOURCES.md, DATA_SCHEMA.md and DATA_QUALITY.md before changing data. Place the two ZIPs named in `sources/manifest.json` under `data/raw/`. Verify the ZIPs, acquire the pinned Bebop snapshots, and build local staging with Python 3.11 or newer.
+## Current status
+
+| Milestone | Status |
+|---|---|
+| Phase 0–2: source audit, licensing, schema and coverage | Complete for pinned snapshots |
+| Phase 3: N3 canonical staging and v0.1.1 prototype | Merged; 50 AI-reviewed prototype notes |
+| Phase 4: N3 Beta.4 and study units | Current draft branch; in progress in [draft PR #4](https://github.com/y0unglewis/japanese-vocabulary-database/pull/4) |
+| Phase 5–7: production exports, QA and releases | Pending; no published GitHub release |
+
+### Audited inventory (not a count of unique vocabulary)
+
+| Measure | Count |
+|---|---:|
+| Source rows reconciled across N5–N1 | 29,843 |
+| Active N3/N4/N5/N2 source rows | 18,827 |
+| N1 comparison rows | 11,016 |
+| Approved-source staging rows across active levels | 13,395 |
+| Rights-verified JP/EN example pairs across active levels | 15,619 |
+| N3 canonical entries / senses (including held candidates) | 3,982 / 4,679 |
+| N3 senses with licensed source evidence | 3,619 |
+| AI-reviewed N3 prototype notes (v0.1.1) | 50 |
+
+See the [coverage audit](reports/coverage/phase-2-coverage.md), [N3 summary](reports/coverage/phase-3-n3-summary.json) and [independent review](reports/coverage/phase-3-n3-remediation.md). Source rows, unique written-form/reading pairs, lexical entries, senses and Anki notes are different units. Verified example rights do not imply human linguistic review.
+
+### What's next: Ocean & Ember N3
+
+This [Phase 4 draft](https://github.com/y0unglewis/japanese-vocabulary-database/pull/4) contains the review ledgers and build tooling for a Beta.4 study edition of **2,324 AI-reviewed notes** (2,299 entries), arranged into 42 units: 18 Irodori lesson-aligned units (230 notes) and 24 original self-study units (2,094 notes). It preserves prior Anki identities and supports a full deck, per-unit deck exports and GUID-based updates.
+
+Phase 4 remains open for 2,120 evidence reviews, owner acceptance of study staging before N4, and later human linguistic QA and Japanese TTS playback on Anki Desktop. The beta is not part of the merged baseline and is not a public production deck. See the [Beta.4 report](reports/coverage/phase-4-n3-beta4.md), [study staging report](reports/coverage/phase-4-n3-study.md), [beta replay guide](N3_BETA_REPRODUCING.md) and [study import and rebuild](N3_STUDY_IMPORT.md).
+
+## What's in this repository?
+
+| Path | Purpose |
+|---|---|
+| [sources/](sources/) | Source versions, SHA-256 pins, admission policy and correction records |
+| [schemas/](schemas/) | JSON schemas for lexical data and staging |
+| [scripts/](scripts/) | Source audit, normalization, coverage, identity, validation and Anki build tools |
+| [reports/coverage/](reports/coverage/) | Coverage, provenance and review reports |
+| [prototypes/n3/](prototypes/n3/) | 50-note AI-reviewed seed and sense-review TSVs |
+| [templates/anki/](templates/anki/) | Ocean & Ember recognition, optional Kana/listening and native Anki TTS templates |
+| [enrichment/](enrichment/) | N3 AI review batches, evidence ledgers and study-unit assignment data |
+| [tests/](tests/) | Unit, fixture and integration checks |
+| [data/raw/](data/raw/) · [exports/](exports/) | Local input and generated-output instructions |
+
+The repository contains the seed and review ledgers, not the full 29,843-row dataset, raw archives, or generated APKG/ZIP handoffs. These are built separately from pinned inputs; do not commit private Anki collections, unapproved sources or textbook files.
+
+## Getting started
+
+Use Python 3.11 or newer. Clone the repository and run the dependency-free unit and fixture suite:
 
 ```sh
-python scripts/audit_sources.py --raw-dir data/raw
-python -m scripts.bebop_extension --download
-python -m scripts.collect_bebop
-python -m scripts.support_inputs --download
-python -m scripts.build_coverage --out-dir data/raw/phase-2-local
+git clone https://github.com/y0unglewis/japanese-vocabulary-database.git
+cd japanese-vocabulary-database
 python -m unittest discover -s tests -v
 ```
 
-The build uses local files and the pinned hashes in the manifest. Use `--shareable` with a fresh output directory to produce a vocabulary projection for handoff. The [reproduction guide](REPRODUCING.md) covers exact inputs, schema validation, reproducible builds and ZIP verification. See the [Phase 2 audit](reports/coverage/phase-2-coverage.md) and the [remediation report](reports/coverage/phase-2-remediation.md) for results.
+To reproduce Phase 2 or Phase 3, obtain the exact retained source snapshots named in the manifests and place them under the ignored `data/raw/` tree. Follow the [Phase 1–2 reproduction guide](REPRODUCING.md) and [Phase 3 N3 reproduction guide](N3_REPRODUCING.md) for checksum, schema, deterministic build and packaging commands. Live upstream downloads may have changed; a matching hash is required for an exact replay.
 
-## Outputs
+For the prototype Anki model and safe GUID-keyed update workflow, see the [N3 import guide](prototypes/n3/IMPORT.md). Use a backup or disposable profile for testing. Fresh-profile APKGs and update TSVs serve different purposes. Audio uses the local Japanese TTS voice; actual playback acceptance is still pending.
 
-Phase 2 produces per-level staging JSON and coverage reports. The Phase 3 v0.1.1 handoff adds canonical N3 entries and senses, two registry copies, review reports and the 50-note TSV with native Japanese Anki TTS templates. A separate APKG supports fresh-profile import. [Reproduce Phase 3](N3_REPRODUCING.md) · [Independent review report](reports/coverage/phase-3-n3-remediation.md) · [Anki import guide](prototypes/n3/IMPORT.md)
+For this draft branch, also see [Beta import and update](N3_BETA_IMPORT.md), [Beta reproduction and resume](N3_BETA_REPRODUCING.md) and [study import and rebuild](N3_STUDY_IMPORT.md).
 
-The Phase 4 handoff includes the enriched N3 dataset, held-sense decisions and evidence, identity associations, and Anki exports for a new profile or a GUID-based update. [Beta.4 results](reports/coverage/phase-4-n3-beta4.md) · [Beta import and update](N3_BETA_IMPORT.md) · [Phase 4 replay](N3_BETA_REPRODUCING.md)
+## Project documentation
 
-The N3 study edition provides a complete APKG, one APKG per unit and a GUID-keyed tagless update for existing profiles. Its first 18 units follow confirmed lesson matches from Irodori Pre-Intermediate. Its 24 self-study units cover supplemental vocabulary. [Study import and rebuild](N3_STUDY_IMPORT.md) · [Study staging report](reports/coverage/phase-4-n3-study.md)
+- [Roadmap](ROADMAP.md) · [Task backlog](TASKS.md) · [Changelog](CHANGELOG.md) · [Work log](WORK_LOG.md)
+- [Data sources](DATA_SOURCES.md) · [Data schema](DATA_SCHEMA.md) · [Quality gates](DATA_QUALITY.md) · [Exam-first priority](EXAM_PRIORITY.md)
+- [Testing](TESTING.md) · [Contributing](CONTRIBUTING.md) · [Agent rules](AGENTS.md)
 
-## Licensing
-See NOTICE.md. Upstream data terms apply. Code licensing is pending owner approval. No textbook scans or unapproved datasets are redistributed.
+The project retains wordfreq corpus-based priority estimates where supported. Official word-level JLPT exam and sample occurrence counts remain unknown.
+
+## Attribution and licensing
+
+See [NOTICE.md](NOTICE.md) and the [source inventory](reports/coverage/phase-2-source-inventory.md). Upstream terms apply to the relevant data and derived material. Code licensing is pending owner approval; a publicly visible GitHub repository does not by itself grant an open-source license. No blanket license is asserted for third-party material.

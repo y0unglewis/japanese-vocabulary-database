@@ -1,5 +1,6 @@
 # Changelog
 ## Unreleased
+- Refresh public-facing repository documentation and CI; keep Phase 4 N3 study staging distinct from the merged Phase 3 baseline and production release gates.
 - Packaged 2,324 admitted N3 notes into a complete study APKG and 42 unit APKGs. The mapping covers 230 matches across 18 Irodori lessons and 2,094 notes across 24 original self-study units.
 - Preserved Beta.4 card templates, note content, provenance and GUIDs. Verified full and partial imports, repeat import and the tagless TSV update in disposable Anki profiles. Kept the study staging decision separate from Phase 6 and the batch-30 backlog.
 - Added 289 reviewed N3 notes in private beta v0.2.0-beta.4 and kept all 2,035 accepted Beta.3 note rows and GUIDs. The deck contains 2,324 notes.
@@ -17,8 +18,8 @@
 - Updated the 50-note prototype with AI-reviewed sense-specific examples, Vietnamese grammar labels, distinct おろす cues, optional Listening and an APKG for fresh profiles. The TSV update path preserves registered GUIDs, review history and existing Kana preferences.
 - Phase 0 governance, source manifest, proposed lexical schema, reproducible archive audit scaffold and initial tests.
 - Phase 1 preliminary source research and explicit admission gates; no additional data ingested.
-- No validated or released vocabulary decks yet.
-- Added exam-first new-card priority policy, provenance rules and planned Anki tags; no ranking engine or word-level evidence imported yet.
+- No production deck or public GitHub release yet; prototype and draft backend verification are separate from human QA.
+- Added exam-first new-card priority policy, provenance rules and planned Anki tags. Official word-level evidence remains unknown; corpus ranking was added in Phase 3.
 - Reordered active build and releases to N3 → N4 → N5 → N2; N1 deferred.
 - Audited both supplied ZIPs, the Bebop 0.1.39 Chrome package and its matching web inventory. Added SHA-256 and source versions to the manifest.
 - Added per-level vocabulary staging and deterministic coverage, candidate overlap, JLPT conflict, missing-field and exam evidence reports.
