@@ -1,0 +1,34 @@
+{
+  "vocabulary.tsv": {
+    "bytes": 165474,
+    "sha256": "73d4af7f9264746583300deccf109e44c8f450d9d297a93b1ba8401c379c3f25"
+  },
+  "audio_manifest.tsv": {
+    "bytes": 171585,
+    "sha256": "c32802e3383e705e329540ba33e2d684f785561a97547aa344da33cf66538f97"
+  },
+  "corrections.tsv": {
+    "bytes": 12141,
+    "sha256": "e3e97810d24ad60bc9af3fcd2873fd307b316def04e12de953d8698cd3cf7622"
+  },
+  "review_queue.tsv": {
+    "bytes": 445,
+    "sha256": "818cdcba8852c0a1a506871b908ec5afa7b3378a9d11c97db63810deb4ed49e1"
+  },
+  "source_issues.tsv": {
+    "bytes": 2641,
+    "sha256": "4491f086554bcce18a6ecaa3ccdff99984953d73dfeae1f6400b9cc8bfc6f3b1"
+  },
+  "ocean-and-ember-jlpt-n5-v0.5.0.apkg": {
+    "bytes": 3401078,
+    "sha256": "5f2e7c2b9838a9dd4d519cfb49b415e92392f90cb2256593da91261844f65cdc"
+  },
+  "base/open-anki-jlpt-n5-deck-v0.3.0.apkg": {
+    "bytes": 274650,
+    "sha256": "3bcea76953606905a48d8d4dee35bc72b013e98e0436072cea12f63f79b5fa7d"
+  },
+  "Ocean_Ember_N5_v0_5_0_Checkpoint.zip": {
+    "bytes": 9448906,
+    "sha256": "cc4737f60ed77132be84cfe25fa06c4923fdd07002f82b31a1c09cd4c6916f4b"
+  }
+}

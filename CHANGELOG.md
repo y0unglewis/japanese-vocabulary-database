@@ -16,3 +16,4 @@
 - Added N3 canonical staging, recovery and sense-adjudication reports, dictionary restriction checks, an explicit correction log and persistent Anki identities.
 - Recorded the owner's cancellation of third-party outreach. Added a pinned wordfreq Japanese surface ranking for provisional new-card tiers and preserved official word-level evidence as unknown.
 - Added a versioned Phase 3 handoff and 50-note Ocean & Ember TSV prototype with native Japanese TTS templates and optional Kana recognition. Verified a GUID-keyed backend update preserves review scheduling and FSRS state.
+- Record the separate N5 English study checkpoint v0.5.0 (718 notes, examples and vocabulary clips), with reproducibility scripts and validation reports; no public APKG or new canonical source admission.

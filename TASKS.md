@@ -38,3 +38,8 @@ See [PR #4](https://github.com/y0unglewis/japanese-vocabulary-database/pull/4) f
 - [ ] Attach eligible public official occurrence metadata when available. Verify reading and sense identities, document scope and distinct counts.
 - [ ] P5: Export priority tags and deterministic new-card ordering without affecting due reviews or GUIDs.
 - [ ] P6: Test ranking, missing evidence, conflicting levels and scheduling preservation; report priority counts per level.
+
+## Separate N5 English study edition (owner-directed)
+- [x] Record v0.5.0 progress: 718 recognition notes, JP/EN examples and vocabulary clips; 38 Anki and 20 static checks reported in the handoff.
+- [ ] v0.6.0: generate sentence audio, verify media references and preserve vocabulary clip bytes and scheduling.
+- [ ] Human linguistic and listening QA, Desktop/AnkiDroid playback and publication-rights review. Keep full handoff private until approved.
