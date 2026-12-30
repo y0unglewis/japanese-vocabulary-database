@@ -10,10 +10,15 @@ Owner-directed separate learning checkpoint, not a canonical lexical admission o
 
 ## Resume
 
-This directory is a public progress snapshot with original build/validation scripts. Scripts require the full private checkpoint from the owner's Library. Extract that ZIP into a local working directory and follow its HANDOFF.md. Do not run against a live Anki collection. Source inputs, lexical data, original audio manifest, generated media and APKG/ZIP files remain in the private checkpoint until source-specific publication rights are verified under the repository's existing policy.
+This directory is a public progress snapshot with original build/validation scripts. Scripts require the full private checkpoint from the owner's Library. Extract that ZIP into a local working directory and follow its HANDOFF.md. Do not run against a live Anki collection. Source inputs, lexical data, original audio manifest and full APKG/checkpoint remain private. At the owner's explicit request, the generated vocabulary MP3s are also committed separately in a single ZIP archive.
 
 See ARTIFACTS.json for the exact size and SHA-256 of the full checkpoint, usable APKG and key retained data files.
 
 PROGRESS.json and HANDOFF.md are verbatim historical records. The progress JSON retains earlier Sino-Vietnamese counters (560 filled); the current TSV independently counts 562. The handoff ends the vocabulary audio milestone, not the whole project. The public audio manifest omits lexical and synthesis text. Original code and reports are not a public release or an assertion that the dependencies are installed here.
 
 Next: pilot sentence TTS, preserve the 718 vocabulary files byte-for-byte, checkpoint each batch, verify 1,436 media references and preserve card state. Test manual-only example playback on the actual target clients before claiming compatibility. No N4 or public release in this checkpoint.
+
+
+## Vocabulary audio archive
+
+[N5-v0.5.0-vocabulary-audio.zip](audio/N5-v0.5.0-vocabulary-audio.zip) contains all 718 original MP3 files, the public checksum manifest and CREDIT.txt. The clips match their checkpoint SHA-256 values byte-for-byte. Archive SHA-256: `396784490d604cba7bfc68fa025435f140562322e4b19765679eda601c83dca3`. Extract into the private checkpoint root to restore `audio/`. VOICEVOX:四国めたん. No sentence audio yet.
