@@ -41,5 +41,7 @@ See [PR #4](https://github.com/y0unglewis/japanese-vocabulary-database/pull/4) f
 
 ## Separate N5 English study edition (owner-directed)
 - [x] Record v0.5.0 progress: 718 recognition notes, JP/EN examples and vocabulary clips; 38 Anki and 20 static checks reported in the handoff.
-- [ ] v0.6.0: generate sentence audio, verify media references and preserve vocabulary clip bytes and scheduling.
-- [ ] Human linguistic and listening QA, Desktop/AnkiDroid playback and publication-rights review. Keep full handoff private until approved.
+- [x] v0.6.0: generate 718 sentence clips, verify all 1,436 media references and preserve the vocabulary bytes. Handoff reports scheduling preservation in 46 Anki backend checks; independent static audit and fallback build recorded separately.
+- [x] Owner accepted the N5 v0.6.0 tablet study experience; stable for private study. All generated audio archived with hashes and credit.
+- [ ] Human linguistic/listening QA, pitch accent, systematic Desktop/mobile compatibility and publication-rights review. Keep the full handoff private until approved.
+- [ ] Next separate study milestone: N4 English edition, once the N5 progress PR is merged and the owner starts N4. Canonical N3 roadmap unchanged.

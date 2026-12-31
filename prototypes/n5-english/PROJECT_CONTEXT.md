@@ -45,3 +45,7 @@ Definitions, readings, one expression pair (曲がる, 終わる), sentences and
 v0.3.0 (`base/vocabulary-v0.3.0.tsv`) is in `corrections.tsv`; `checkpoint.py` enforces this. Build: `bash release.sh OUT.apkg`.
 `apply_examples.py` and `examples/` are historical (the validator's overwrite-guard test still uses batch 1); `enrich.py` is retired.
 Suru nouns keep "(する)" in the reading field, as before.
+
+## v0.6.0
+Example-sentence audio: `gen_sentences.py` -> `audio_sentences/` + `sentence_manifest.tsv`; readings in `sentence_readings.tsv`, fixes in
+`sentence_overrides.tsv`. example_audio is an `<audio controls>` element (manual play), never `[sound:]`. Build: `bash release.sh OUT.apkg`.

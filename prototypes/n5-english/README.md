@@ -1,24 +1,33 @@
-# Ocean & Ember N5 — English study edition (v0.5.0)
+# Ocean & Ember N5 — English study edition (v0.6.0)
 
-Owner-directed separate learning checkpoint, not a canonical lexical admission or a public production release. The N3 and EN/VI canonical project remains unchanged.
+**Stable for the owner's private study; not a canonical or public production deck.** Owner accepted the tablet study experience on 2026-12-31. The existing N3 canonical roadmap and EN/VI data model remain unchanged.
 
-- 718 notes / 718 Japanese-to-English cards; 718 JP/EN examples; 562 of 563 Kanji-containing notes with Sino-Vietnamese readings.
-- 718 embedded vocabulary MP3s; example audio pending (v0.6.0).
-- VOICEVOX:四国めたん (normal), Core 0.17.2 / 0.vvm 0.17.1. Keep credit if sharing.
-- The supplied report records 38/38 Anki 26.11 tests and 20/20 static checks. On 2026-12-31 this sync independently verified ZIP CRC, SQLite integrity, card/note counts, 718 media references and all 718 checkpoint audio SHA-256 values. Full Anki tests and playback were not rerun.
-- Three Sino-Vietnamese review items remain. Human linguistic QA, listening and actual Desktop/AnkiDroid acceptance are pending. No claim of official JLPT coverage.
+- 718 notes and Japanese-to-English recognition cards; 718 English meanings and JP/EN example pairs.
+- 562 of 563 kanji-containing notes have Sino-Vietnamese readings; 155 kana-only notes intentionally blank. Three open reading review items, one left blank (see private review queue).
+- 1,436 embedded MP3s: 718 unchanged vocabulary clips and 718 manual-play sentence clips. Front silent; word autoplays on back; sentence playback manually controlled.
+- VOICEVOX:四国めたん (normal), Core 0.17.2 / 0.vvm 0.17.1. Keep credit when sharing.
+- Supplied validation: 46/46 Anki 26.11 tests and 21/21 static fallback tests. Independent audit: shipped APKG 19/21 strict static checks, with the two differences explained; new disposable fallback build 21/21; three public archive tests pass. [Audit](STABLE_STUDY_AUDIT.md).
 
-## Resume
+## Audio archives
 
-This directory is a public progress snapshot with original build/validation scripts. Scripts require the full private checkpoint from the owner's Library. Extract that ZIP into a local working directory and follow its HANDOFF.md. Do not run against a live Anki collection. Source inputs, lexical data, original audio manifest and full APKG/checkpoint remain private. At the owner's explicit request, the generated vocabulary MP3s are also committed separately in a single ZIP archive.
+All 1,436 clips are present in the public snapshot at the owner's explicit request. Extract the MP3 directories from these archives into the corresponding private checkpoint folders. Do not overwrite the full private manifests with the subset public manifests.
 
-See ARTIFACTS.json for the exact size and SHA-256 of the full checkpoint, usable APKG and key retained data files.
+- [Vocabulary audio (718; unchanged v0.5.0)](audio/N5-v0.5.0-vocabulary-audio.zip)
+- [Sentence audio part 01 (180)](audio/N5-v0.6.0-sentence-audio-part01.zip)
+- [Sentence audio part 02 (180)](audio/N5-v0.6.0-sentence-audio-part02.zip)
+- [Sentence audio part 03 (180)](audio/N5-v0.6.0-sentence-audio-part03.zip)
+- [Sentence audio part 04 (178)](audio/N5-v0.6.0-sentence-audio-part04.zip)
 
-PROGRESS.json and HANDOFF.md are verbatim historical records. The progress JSON retains earlier Sino-Vietnamese counters (560 filled); the current TSV independently counts 562. The handoff ends the vocabulary audio milestone, not the whole project. The public audio manifest omits lexical and synthesis text. Original code and reports are not a public release or an assertion that the dependencies are installed here.
+Each archive contains its own credit and a source-minimized checksum manifest. [Artifact pins](ARTIFACTS.json) record exact bytes and SHA-256. All audio has been matched against the supplied checkpoint and all references in the package.
 
-Next: pilot sentence TTS, preserve the 718 vocabulary files byte-for-byte, checkpoint each batch, verify 1,436 media references and preserve card state. Test manual-only example playback on the actual target clients before claiming compatibility. No N4 or public release in this checkpoint.
+## Private study import
 
+Use the owner's original `ocean-and-ember-jlpt-n5-v0.6.0.apkg`. Back up and sync first. The supplied backend report found default update settings sufficient over v0.5.0. For an older original deck or inconsistent prior updates, enable Merge note types and set Update notes and Update note types to Always; this can overwrite local note edits/tags. Verify existing study history and a few cards; do not remove the old deck to force an import.
 
-## Vocabulary audio archive
+## Resume and limitations
 
-[N5-v0.5.0-vocabulary-audio.zip](audio/N5-v0.5.0-vocabulary-audio.zip) contains all 718 original MP3 files, the public checksum manifest and CREDIT.txt. The clips match their checkpoint SHA-256 values byte-for-byte. Archive SHA-256: `396784490d604cba7bfc68fa025435f140562322e4b19765679eda601c83dca3`. Extract into the private checkpoint root to restore `audio/`. VOICEVOX:四国めたん. No sentence audio yet.
+The public repository keeps progress, scripts, reports and audio, not the full lexical source, raw reference inputs, full private manifests or APKG/checkpoint. Obtain the exact private checkpoint (see ARTIFACTS.json), extract it locally, and follow HANDOFF.md. The previous vocabulary and examples are frozen. Never run builder scripts against a live collection.
+
+PROGRESS.json and HANDOFF.md remain upstream historical records; the earlier Sino-Vietnamese counters in PROGRESS.json are stale (actual TSV independently counts 562 populated). No new human review or listening was performed; systematic Desktop/AnkiDroid/AnkiMobile playback and publication-rights review remain open. No official JLPT coverage claim.
+
+Next separate study milestone: N4 English edition using the same card design and workflow. Do not alter the N5 package or the N3 canonical branch unless specifically requested.

@@ -31,21 +31,27 @@ check("GUIDs identical to v0.1, previous release and TSV", set(N) == set(V) == s
 check("card IDs, GUID links and ordinals identical to v0.1", link(new) == link(v01))
 check("cards, review log, note types, decks and config tables identical to previous release",
       new["cards"] == prev["cards"] and new["revlog"] == prev["revlog"] and new["col"][0] == prev["col"][0] and new["col"][2:] == prev["col"][2:]
-      and {(d["name"], d["desc"].split("<p style=\"text-align:center\">Vocabulary audio")[0]) for d in json.loads(new["col"][1]).values()}
-          == {(d["name"], d["desc"]) for d in json.loads(prev["col"][1]).values()})
+      and {(d["name"], d["desc"].split("<p style=\"text-align:center\">Vocabulary")[0]) for d in json.loads(new["col"][1]).values()}
+          == {(d["name"], d["desc"].split("<p style=\"text-align:center\">Vocabulary")[0]) for d in json.loads(prev["col"][1]).values()})
 check("note type name, fields, templates and CSS identical to v0.1", nt(new) == nt(v01) and all(v[2] == 2000494194 for v in N.values()))
 man = {m["filename"]: m["sha256"] for m in csv.DictReader(open("audio_manifest.tsv", encoding="utf-8"), delimiter="\t")}
-med = json.loads(new["z"]["media"])
+sman = {m["filename"]: m["sha256"] for m in csv.DictReader(open("sentence_manifest.tsv", encoding="utf-8"), delimiter="\t", quoting=csv.QUOTE_NONE)}
+med = json.loads(new["z"]["media"]); pmed = json.loads(prev["z"]["media"])
+check("718 vocabulary MP3s byte-identical to previous release",
+      len(pmed) == 718 and {n: new["z"][i] for i, n in med.items() if n in man} == {n: prev["z"][i] for i, n in pmed.items()})
 check("meta and stub database identical to previous release", all(new["z"][k] == prev["z"][k] for k in ("meta", "collection.anki2") if k in prev["z"]))
 check("media map is exactly the manifest files with matching checksums",
-      sorted(med.values()) == sorted(man) and len(man) == 718 and all(hashlib.sha256(new["z"][i]).hexdigest() == man[n] for i, n in med.items()))
+      sorted(med.values()) == sorted([*man, *sman]) and len(man) == len(sman) == 718 and len(med) == 1436\
+      and all(hashlib.sha256(new["z"][i]).hexdigest() == {**man, **sman}[n] for i, n in med.items()))
 L = {(c["guid"], c["field"]): c["new"] for c in csv.DictReader(open("corrections.tsv", encoding="utf-8"), delimiter="\t")}
 FIELDS = "expression reading meaning sino_vietnamese example_ja example_en".split()
 check("tags unchanged; first three fields equal TSV; sort field follows expression",
       all(N[g][0][:3] == [rows[g][k] for k in FIELDS[:3]] and N[g][1] == V[g][1] and str(N[g][5]) == N[g][0][0] for g in N))
 F = nt(new)[1]
 check("enrichment fields equal TSV", all(N[g][0][3:] == [rows[g][k] for k in F[3:]] for g in N))
-check("vocabulary audio referenced on 718 notes; example audio empty", all(v[0][6].startswith("[sound:oe5_") and not v[0][7] for v in N.values()))
+check("vocabulary audio unchanged on 718 notes; 718 manual-play sentence references, no autoplay",
+      all(v[0][6] == P_[g][0][6] and v[0][6].startswith("[sound:oe5_") and re.fullmatch(r'<audio controls [^<>]*src="oe6s_[0-9a-f]+\.mp3"></audio>', v[0][7])
+          and "autoplay" not in v[0][7] for g, v in N.items()))
 check("filled fields changed only as logged", all(not x or x == y or L.get((g, FIELDS[i])) == y for g in N for i, (x, y) in enumerate(zip(P_[g][0], N[g][0]))))
 check("changed notes have a newer modification time, others are untouched",
       all((N[g][3] > P_[g][3]) if N[g][0] != P_[g][0] else (N[g][3] == P_[g][3]) for g in N))

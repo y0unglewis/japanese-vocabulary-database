@@ -23,19 +23,23 @@ with tempfile.TemporaryDirectory() as d, zipfile.ZipFile(SRC) as zin:
             first = html.unescape(re.sub(r"<[^>]+>", "", new[0])).strip()
             c.execute("update notes set flds=?, sfld=?, csum=?, mod=?, usn=-1 where id=?",
                       ("\x1f".join(new), first, int(hashlib.sha1(first.encode()).hexdigest()[:8], 16), now, nid)); changed += 1
-    names = [r["expression_audio"][7:-1] for r in rows.values() if r["expression_audio"]]
-    credit = '<p style="text-align:center">Vocabulary audio: VOICEVOX:四国めたん</p>'
+    files = {r["expression_audio"][7:-1]: "audio" for r in rows.values()}
+    files.update({re.search(r'src="([^"]+)"', r["example_audio"]).group(1): "audio_sentences" for r in rows.values()})
+    old = '<p style="text-align:center">Vocabulary audio: VOICEVOX:四国めたん</p>'
+    credit = '<p style="text-align:center">Vocabulary and sentence audio: VOICEVOX:四国めたん</p>'
     decks = json.loads(c.execute("select decks from col").fetchone()[0])
     for deck in decks.values():
-        if names and deck["name"] == "Open Anki JLPT N5 Deck" and credit not in deck["desc"]:
-            deck.update(desc=deck["desc"] + credit, mod=now, usn=-1); c.execute("update col set decks=?", (json.dumps(decks),))
+        if deck["name"] == "Open Anki JLPT N5 Deck" and credit not in deck["desc"]:
+            deck.update(desc=deck["desc"].replace(old, "") + credit, mod=now, usn=-1); c.execute("update col set decks=?", (json.dumps(decks),))
     c.commit(); c.close()
-    assert json.loads(zin.read("media")) == {}, "base package already has media"
+    media = json.loads(zin.read("media"))          # keep the base package's files, append the new ones
+    add = [n for n in files if n not in set(media.values())]
+    first = max(map(int, media), default=-1) + 1
     with zipfile.ZipFile(OUT, "w", zipfile.ZIP_DEFLATED) as zout:
         for i in zin.infolist():
             if i.filename != "media":
                 zout.writestr(i.filename, open(db, "rb").read() if i.filename == "collection.anki21" else zin.read(i.filename))
-        zout.writestr("media", json.dumps({str(k): n for k, n in enumerate(names)}))
-        for k, n in enumerate(names):
-            zout.write(os.path.join("audio", n), str(k))
+        zout.writestr("media", json.dumps({**media, **{str(first + k): n for k, n in enumerate(add)}}))
+        for k, n in enumerate(add):
+            zout.write(os.path.join(files[n], n), str(first + k))
 print("built", OUT, "notes changed:", changed)

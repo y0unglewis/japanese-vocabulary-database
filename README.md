@@ -47,7 +47,7 @@ Phase 4 remains open for 2,120 evidence reviews, owner acceptance of study stagi
 | [tests/](tests/) | Unit, fixture and integration checks |
 | [data/raw/](data/raw/) · [exports/](exports/) | Local input and generated-output instructions |
 
-The repository does not contain the full 29,843-row dataset, raw archives, or generated APKG/ZIP handoffs. These are built separately from pinned inputs; do not commit private Anki collections, unapproved sources or textbook files.
+The repository does not contain the full 29,843-row dataset, raw archives, or generated APKG/ZIP handoffs. The separate N5 study snapshot includes owner-authorized generated audio-only archives. These are built separately from pinned inputs; do not commit private Anki collections, unapproved sources or textbook files.
 
 ## Getting started
 
@@ -77,4 +77,4 @@ See [NOTICE.md](NOTICE.md) and the [source inventory](reports/coverage/phase-2-s
 
 ## Separate N5 English study checkpoint
 
-An owner-directed N5 English-only study edition is tracked separately in [prototypes/n5-english/](prototypes/n5-english/). v0.5.0 contains 718 notes, 718 JP/EN examples and 718 embedded vocabulary clips in the private handoff. This progress snapshot is neither a canonical-data admission nor a public production deck. Sentence audio and human/device QA are pending; the N3 roadmap remains unchanged.
+An owner-directed N5 English-only study edition is tracked separately in [prototypes/n5-english/](prototypes/n5-english/). v0.6.0 contains 718 recognition cards, 718 JP/EN examples and 1,436 embedded clips (718 vocabulary + 718 sentences). The owner accepted the tablet study experience; the full APKG and source checkpoint remain private. The public progress snapshot includes all generated clips and validation records, not a canonical-data admission or public production deck. Human linguistic/listening QA, Desktop/iOS playback and publication-rights review remain open. The N3 canonical roadmap is unchanged.

@@ -10,3 +10,5 @@ The repository contains source metadata, tools, aggregate reports and an AI-revi
 - The 50 prototype examples and their EN/VI translations were written for this prototype and AI-reviewed. Playback uses the learner's local Anki TTS voice. The templates use static HTML and CSS.
 
 Code license selection is pending owner approval. See the [source inventory](reports/coverage/phase-2-source-inventory.md) for the scope of each data admission.
+
+- Separate N5 English study edition: generated Japanese speech in the public audio archives uses VOICEVOX:四国めたん (normal; Core 0.17.2 / 0.vvm 0.17.1). Retain the credit when sharing. These are synthetic clips, not human recordings. Full lexical source and APKG remain private; see [N5 study snapshot](prototypes/n5-english/).

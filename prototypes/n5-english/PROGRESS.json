@@ -1,5 +1,5 @@
 {
- "version": "0.5.0",
+ "version": "0.6.0",
  "milestones_completed": [
   "v0.1 cards and interface",
   "v0.2.1 Sino-Vietnamese enrichment (3 words held for review)",
@@ -11,7 +11,8 @@
   "v0.2.7 example sentences, 650/718",
   "v0.3.0 example sentences, 718/718",
   "v0.4.0 linguistic review 718/718",
-  "v0.5.0 vocabulary audio 718/718"
+  "v0.5.0 vocabulary audio 718/718",
+  "v0.6.0 example-sentence audio 718/718"
  ],
  "coverage": {
   "notes": 718,
@@ -1488,7 +1489,7 @@
   ],
   "pending_guids": []
  },
- "next_task": "v0.5.0 released; nothing pending (human listening check optional)",
+ "next_task": "v0.6.0 built and validated; open: human listening check and playback test on Anki Desktop / AnkiDroid",
  "frozen_sha256": "067b4dfcec8a961999822b2cad0c6ce28cdcb15d087d79ddc60ea08dc1fb3e49",
  "next_pending": null,
  "apkg_examples": 718,
@@ -1575,6 +1576,13 @@
   "generated": 718,
   "total": 718,
   "embedded": 718,
+  "released": true
+ },
+ "example_audio": {
+  "generated": 718,
+  "total": 718,
+  "embedded": 718,
+  "overrides": 40,
   "released": true
  }
 }
