@@ -1,11 +1,23 @@
 {
   "vocabulary.tsv": {
-    "bytes": 165474,
-    "sha256": "73d4af7f9264746583300deccf109e44c8f450d9d297a93b1ba8401c379c3f25"
+    "bytes": 268148,
+    "sha256": "19717ec4ef84d11839d6e86d913ef5dd39536a3a73dfa3f0598bf03cdf3ae3a9"
   },
   "audio_manifest.tsv": {
     "bytes": 171585,
     "sha256": "c32802e3383e705e329540ba33e2d684f785561a97547aa344da33cf66538f97"
+  },
+  "sentence_manifest.tsv": {
+    "bytes": 232097,
+    "sha256": "e25f0d81b4150f524b62d95519b126883afbbf8d694ce01427e38f5af8b8f6b9"
+  },
+  "sentence_readings.tsv": {
+    "bytes": 98653,
+    "sha256": "3bd28afd4d131b2c31ea553f3436a11d071adbb8c5eb259b9947f70bd17e6d41"
+  },
+  "sentence_overrides.tsv": {
+    "bytes": 3234,
+    "sha256": "01383b0d7bb5899be006aa29dfbaba018e367fbda9263e198216d417bc0e5e1d"
   },
   "corrections.tsv": {
     "bytes": 12141,
@@ -19,16 +31,43 @@
     "bytes": 2641,
     "sha256": "4491f086554bcce18a6ecaa3ccdff99984953d73dfeae1f6400b9cc8bfc6f3b1"
   },
-  "ocean-and-ember-jlpt-n5-v0.5.0.apkg": {
-    "bytes": 3401078,
-    "sha256": "5f2e7c2b9838a9dd4d519cfb49b415e92392f90cb2256593da91261844f65cdc"
+  "ocean-and-ember-jlpt-n5-v0.6.0.apkg": {
+    "bytes": 12190139,
+    "sha256": "bdb01d70809a9337ff6885b50aea61169751286b9d64fc4085dc6703f6ab4f48"
   },
   "base/open-anki-jlpt-n5-deck-v0.3.0.apkg": {
     "bytes": 274650,
     "sha256": "3bcea76953606905a48d8d4dee35bc72b013e98e0436072cea12f63f79b5fa7d"
   },
-  "Ocean_Ember_N5_v0_5_0_Checkpoint.zip": {
-    "bytes": 9448906,
-    "sha256": "cc4737f60ed77132be84cfe25fa06c4923fdd07002f82b31a1c09cd4c6916f4b"
+  "Ocean_Ember_N5_v0_6_0_Checkpoint.zip": {
+    "bytes": 30686035,
+    "sha256": "112c549ae5878b4cb42fc1f6f9a31ce1b50ce1ff29860966def12f9d2e8bf28a"
+  },
+  "public_archives": {
+    "N5-v0.5.0-vocabulary-audio.zip": {
+      "bytes": 2836418,
+      "sha256": "396784490d604cba7bfc68fa025435f140562322e4b19765679eda601c83dca3",
+      "clips": 718
+    },
+    "N5-v0.6.0-sentence-audio-part01.zip": {
+      "bytes": 2135724,
+      "sha256": "c1f6dd0fdf7d1f6d1f4bc46b8ba8089d9a477c0a1c03c4726f1f2258c6a03bb4",
+      "clips": 180
+    },
+    "N5-v0.6.0-sentence-audio-part02.zip": {
+      "bytes": 2114651,
+      "sha256": "455c599570a570f7b402ee3452eef866371b0893946de7f1dd8c54feba1959ad",
+      "clips": 180
+    },
+    "N5-v0.6.0-sentence-audio-part03.zip": {
+      "bytes": 2066027,
+      "sha256": "23f479612f0f9c2f5fe84bde4ddc2ad6ae1b181e8aed57cfd10518271b9515b1",
+      "clips": 180
+    },
+    "N5-v0.6.0-sentence-audio-part04.zip": {
+      "bytes": 2011504,
+      "sha256": "d6e582e28184604c35f00ab3ade9ef657af3859bacaeaaedc6f8281051f9aae2",
+      "clips": 178
+    }
   }
 }

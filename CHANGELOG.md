@@ -17,3 +17,4 @@
 - Recorded the owner's cancellation of third-party outreach. Added a pinned wordfreq Japanese surface ranking for provisional new-card tiers and preserved official word-level evidence as unknown.
 - Added a versioned Phase 3 handoff and 50-note Ocean & Ember TSV prototype with native Japanese TTS templates and optional Kana recognition. Verified a GUID-keyed backend update preserves review scheduling and FSRS state.
 - Record the separate N5 English study checkpoint v0.5.0 (718 notes, examples and vocabulary clips), with reproducibility scripts and validation reports; no public APKG or new canonical source admission.
+- Complete the separate N5 English study v0.6.0, with 718 original vocabulary clips and 718 sentence clips, owner tablet acceptance, audio-only archives, updated reproducibility scripts and independent archive tests. Private study milestone, not a production release.
