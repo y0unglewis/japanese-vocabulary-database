@@ -74,3 +74,7 @@ The project retains wordfreq corpus-based priority estimates where supported. Of
 ## Attribution and licensing
 
 See [NOTICE.md](NOTICE.md) and the [source inventory](reports/coverage/phase-2-source-inventory.md). Upstream terms apply to the relevant data and derived material. Code licensing is pending owner approval; a publicly visible GitHub repository does not by itself grant an open-source license. No blanket license is asserted for third-party material.
+
+## Separate N5 English study checkpoint
+
+An owner-directed N5 English-only study edition is tracked separately in [prototypes/n5-english/](prototypes/n5-english/). v0.5.0 contains 718 notes, 718 JP/EN examples and 718 embedded vocabulary clips in the private handoff. This progress snapshot is neither a canonical-data admission nor a public production deck. Sentence audio and human/device QA are pending; the N3 roadmap remains unchanged.
