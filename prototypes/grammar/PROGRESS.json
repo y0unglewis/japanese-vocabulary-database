@@ -1,8 +1,8 @@
 {
-  "version": "0.1.0",
-  "status": "v0.1.0_owner_acceptance_gate",
+  "version": "0.2.0",
+  "status": "v0.2.0_owner_acceptance_gate",
   "updated_at": "2027-01-02",
-  "branch": "feat/grammar-foundation-v0.1.0",
+  "branch": "feat/grammar-n5-v0.2.0",
   "base_branch": "develop",
   "note_type_id": 2047100001,
   "inventory": {
@@ -13,40 +13,28 @@
     "provisional_meta_review": 2
   },
   "implemented": {
-    "pilot_lessons": [1, 2, 3, 4, 5],
-    "pilot_notes": 27,
-    "pilot_cards": 27,
-    "qa_fixture_ids": [
-      "oe-grm-072",
-      "oe-grm-091",
-      "oe-grm-124",
-      "oe-grm-160",
-      "oe-grm-171",
-      "oe-grm-183"
-    ],
-    "qa_fixture_notes": 6,
-    "qa_fixture_cards": 6
+    "n5_lessons": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25],
+    "n5_pilot_notes": 27,
+    "n5_new_notes": 91,
+    "n5_total_notes": 118,
+    "n5_total_cards": 118,
+    "promoted_qa_fixtures": ["oe-grm-072", "oe-grm-091"],
+    "remaining_qa_fixture_ids": ["oe-grm-124", "oe-grm-160", "oe-grm-171", "oe-grm-183"],
+    "qa_fixture_notes": 4,
+    "qa_fixture_cards": 4
   },
   "audio_generated": 0,
-  "missing_local_references": [
-    "JLPT_Learning_Collection_Master_Prompt*.md",
-    "JLPT_Mode_B_Starter_01.zip",
-    "NGBB20PH81P20THBA20L8A%20JP.apkg"
-  ],
   "tests": {
     "validate_grammar_py": "PASS",
     "unittest_suite": "55/55 passed (Python 3.12.10)",
-    "anki_backend_import": "22/22 passed (official anki==26.11 in isolated venv; see test_results_v0.1.0_anki_backend.txt)",
+    "anki_backend_import": "26/26 passed (official anki==26.11 in isolated venv, incl. leading-# GUID TSV import fix for oe-grm-079; see test_results_v0.2.0_anki_backend.txt)",
+    "human_native_qa": "pending",
     "real_device_qa": "pending"
   },
   "acceptance_pack": {
-    "path": "C:\\Users\\LEWIS\\Downloads\\Ocean_Ember_Grammar_v0.1.0_Acceptance_Pack.zip",
-    "linguistic_remediations": 22,
-    "final_editorial_remediations": 7,
-    "pilot_fixes": 17,
-    "qa_fixture_fixes": 5,
-    "preview_cards": 11
+    "path": "C:\\Users\\LEWIS\\Downloads\\Ocean_Ember_Grammar_N5_v0.2.0_Acceptance_Pack.zip",
+    "preview_cards": 23
   },
-  "local_checkpoint": "C:\\Users\\LEWIS\\.gemini\\antigravity\\scratch\\grammar-checkpoints\\v0.1.0",
-  "next_resume_point": "After owner accepts v0.1.0, begin v0.2.0 Batch 1: author Minna Lessons 6-10 (oe-grm-028..oe-grm-054, 27 notes) using data/inventory.json GUIDs."
+  "local_checkpoint": "C:\\Users\\LEWIS\\.gemini\\antigravity\\scratch\\grammar-checkpoints\\v0.2.0",
+  "next_resume_point": "After owner accepts v0.2.0, begin v0.3.0 Batch 1: author N4 Minna Lessons 26-30 (oe-grm-119..oe-grm-139, 21 notes), preserving existing GUIDs and promoting N4 QA fixtures as their lessons are authored."
 }

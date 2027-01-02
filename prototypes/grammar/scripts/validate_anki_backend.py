@@ -20,7 +20,7 @@ SCRIPTS_DIR = Path(__file__).resolve().parent
 if str(SCRIPTS_DIR) not in sys.path:
     sys.path.insert(0, str(SCRIPTS_DIR))
 
-from build_grammar import export_apkg, load_entries
+from build_grammar import export_apkg, export_tsv, load_entries
 from ids import CONFIG, deck_id_for_lesson, qa_fixture_deck
 
 ROOT = SCRIPTS_DIR.parent
@@ -147,6 +147,29 @@ def main() -> int:
             )
         finally:
             c1.close()
+
+        # --- Test 2b: Real TSV import (ensures leading-'#' GUIDs like oe-grm-079 are preserved) ---
+        if any(e["guid"].startswith("#") for e in n5_all):
+            from anki.import_export_pb2 import ImportCsvRequest
+            n5_tsv = td_path / "n5_full.tsv"
+            export_tsv(n5_all, inv_lookup, n5_tsv)
+            ctsv = Collection(str(td_path / "tsv_check.anki2"))
+            try:
+                # Seed note type without notes via minimal schema import
+                seed_apkg = td_path / "seed1.apkg"
+                export_apkg(n5_all[:1], inv_lookup, seed_apkg)
+                import_pkg(ctsv, seed_apkg)
+                md = ctsv.get_csv_metadata(str(n5_tsv), None)
+                rtsv = ctsv.import_csv(ImportCsvRequest(path=str(n5_tsv), metadata=md))
+                tsv_guids = {ctsv.get_note(nid).guid for nid in ctsv.find_notes("")}
+                hash_guids = [e["guid"] for e in n5_all if e["guid"].startswith("#")]
+                check(
+                    f"TSV import preserves all {n5_count} notes including leading-'#' GUIDs",
+                    len(tsv_guids) == n5_count and all(g in tsv_guids for g in hash_guids),
+                    f"notes={len(tsv_guids)}, hash_guids={hash_guids}, new={len(rtsv.log.new)}",
+                )
+            finally:
+                ctsv.close()
 
         # --- Test 3: Pilot (v0.1.0) -> cumulative N5 upgrade preserving scheduling & revlog ---
         print("\n--- Pilot v0.1.0 -> cumulative N5 upgrade ---")

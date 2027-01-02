@@ -172,10 +172,16 @@ def export_tsv(
             deck_name, _ = _deck_assignment(entry, use_qa_deck)
             fields = entry_to_fields(entry, inv_lookup)
             tags = " ".join(entry_to_tags(entry, inv_lookup.get(entry["grammar_id"])))
-            row = [entry["guid"], CONFIG["note_type_name"], deck_name]
-            row.extend(fields[name] for name in FIELD_NAMES)
-            row.append(tags)
-            w.writerow(row)
+            guid = entry["guid"]
+            # Anki's TSV importer treats unquoted lines starting with '#' as comments.
+            if guid.startswith("#"):
+                f.write(f'"{guid}"\t')
+                w.writerow([CONFIG["note_type_name"], deck_name, *[fields[name] for name in FIELD_NAMES], tags])
+            else:
+                row = [guid, CONFIG["note_type_name"], deck_name]
+                row.extend(fields[name] for name in FIELD_NAMES)
+                row.append(tags)
+                w.writerow(row)
 
 
 def export_apkg(

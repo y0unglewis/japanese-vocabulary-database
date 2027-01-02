@@ -1,0 +1,115 @@
+python : test_archive (test_audit_sources.SourceAuditTests.test_archive) ... ok
+At line:7 char:12
++ $unitTxt = python -m unittest discover -s tests -v 2>&1 | Out-String
++            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (test_archive (t...archive) ... ok:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+test_manifest (test_audit_sources.SourceAuditTests.test_manifest) ... ok
+test_schema_json (test_audit_sources.SourceAuditTests.test_schema_json) ... ok
+test_aggregate_tokens_or_unsourced_document_counts_support_at_most_p2 
+(test_exam_evidence.ExamEvidenceTests.test_aggregate_tokens_or_unsourced_document_counts_support_at_most_p2) ... ok
+test_attach_requires_approved_source_and_canonical_document 
+(test_exam_evidence.ExamEvidenceTests.test_attach_requires_approved_source_and_canonical_document) ... ok
+test_community_and_ambiguous_evidence_cannot_promote_exam_priority 
+(test_exam_evidence.ExamEvidenceTests.test_community_and_ambiguous_evidence_cannot_promote_exam_priority) ... ok
+test_document_identity_and_token_counts_remain_separate_across_mirrors 
+(test_exam_evidence.ExamEvidenceTests.test_document_identity_and_token_counts_remain_separate_across_mirrors) ... ok
+test_p1_requires_distinct_canonical_documents_at_relevant_levels 
+(test_exam_evidence.ExamEvidenceTests.test_p1_requires_distinct_canonical_documents_at_relevant_levels) ... ok
+test_unmeasured_buckets_and_incomplete_zero_remain_unknown 
+(test_exam_evidence.ExamEvidenceTests.test_unmeasured_buckets_and_incomplete_zero_remain_unknown) ... ok
+test_all_25_lessons_and_full_n5_import_compat_simulation 
+(test_grammar_foundation.GrammarFoundationTests.test_all_25_lessons_and_full_n5_import_compat_simulation) ... ok
+test_front_no_leakage_and_back_no_empty_sections 
+(test_grammar_foundation.GrammarFoundationTests.test_front_no_leakage_and_back_no_empty_sections) ... ok
+test_full_n5_and_remaining_qa_fixture_schema 
+(test_grammar_foundation.GrammarFoundationTests.test_full_n5_and_remaining_qa_fixture_schema) ... ok
+test_full_n5_apkg_integrity_and_deterministic_rebuild 
+(test_grammar_foundation.GrammarFoundationTests.test_full_n5_apkg_integrity_and_deterministic_rebuild) ... ok
+test_inventory_and_coverage_matrix (test_grammar_foundation.GrammarFoundationTests.test_inventory_and_coverage_matrix) 
+... ok
+test_offline_css_no_external_resources 
+(test_grammar_foundation.GrammarFoundationTests.test_offline_css_no_external_resources) ... ok
+test_offline_html_previews (test_grammar_foundation.GrammarFoundationTests.test_offline_html_previews) ... ok
+test_qa_fixture_apkg_separate_deck (test_grammar_foundation.GrammarFoundationTests.test_qa_fixture_apkg_separate_deck) 
+... ok
+test_stable_ids_and_duplicate_detection 
+(test_grammar_foundation.GrammarFoundationTests.test_stable_ids_and_duplicate_detection) ... ok
+test_unicode_nfc_and_no_vocab_id_collisions 
+(test_grammar_foundation.GrammarFoundationTests.test_unicode_nfc_and_no_vocab_id_collisions) ... ok
+test_sentence_audio (test_n5_public_audio.PublicN5AudioTests.test_sentence_audio) ... ok
+test_vocabulary_audio (test_n5_public_audio.PublicN5AudioTests.test_vocabulary_audio) ... ok
+test_word_sentence_identity_alignment (test_n5_public_audio.PublicN5AudioTests.test_word_sentence_identity_alignment) 
+... ok
+test_bebop_collection_checks_declared_counts_and_robots 
+(test_phase2_integration.PipelineIntegrationTests.test_bebop_collection_checks_declared_counts_and_robots) ... ok
+test_fixture_audit_reconciles_and_filters_for_sharing 
+(test_phase2_integration.PipelineIntegrationTests.test_fixture_audit_reconciles_and_filters_for_sharing) ... ok
+test_anki_tsv_guid_is_separate_from_field_updates 
+(test_phase3_n3.Phase3Tests.test_anki_tsv_guid_is_separate_from_field_updates) ... ok
+test_build_distinguishes_attested_senses_from_unresolved_source_claims 
+(test_phase3_n3.Phase3Tests.test_build_distinguishes_attested_senses_from_unresolved_source_claims) ... ok
+test_canonical_rebuild_reports_a_reviewed_provisional_to_dictionary_migration 
+(test_phase3_n3.Phase3Tests.test_canonical_rebuild_reports_a_reviewed_provisional_to_dictionary_migration) ... ok
+test_dictionary_respects_orthographic_reading_and_sense_restrictions 
+(test_phase3_n3.Phase3Tests.test_dictionary_respects_orthographic_reading_and_sense_restrictions) ... ok
+test_frequency_keeps_unmeasured_and_shared_surface_unknown 
+(test_phase3_n3.Phase3Tests.test_frequency_keeps_unmeasured_and_shared_surface_unknown) ... ok
+test_front_collisions_require_distinguishing_cues_and_suppress_kana_only 
+(test_phase3_n3.Phase3Tests.test_front_collisions_require_distinguishing_cues_and_suppress_kana_only) ... ok
+test_global_registry_reuses_recovery_and_edition_aliases_in_next_level 
+(test_phase3_n3.Phase3Tests.test_global_registry_reuses_recovery_and_edition_aliases_in_next_level) ... ok
+test_inventory_distinguishes_forms_reading_keys_and_recovery_status 
+(test_phase3_n3.Phase3Tests.test_inventory_distinguishes_forms_reading_keys_and_recovery_status) ... ok
+test_lexical_recovery_preserves_unverified_n3_level 
+(test_phase3_n3.Phase3Tests.test_lexical_recovery_preserves_unverified_n3_level) ... ok
+test_partial_overlap_keeps_order_original_qualifiers_and_conflicting_glosses 
+(test_phase3_n3.Phase3Tests.test_partial_overlap_keeps_order_original_qualifiers_and_conflicting_glosses) ... ok
+test_prototype_requires_reviewed_content_and_explicit_restricted_valency 
+(test_phase3_n3.Phase3Tests.test_prototype_requires_reviewed_content_and_explicit_restricted_valency) ... ok
+test_registry_alias_preserves_all_existing_identities 
+(test_phase3_n3.Phase3Tests.test_registry_alias_preserves_all_existing_identities) ... ok
+test_reviewed_merge_keeps_survivor_and_retired_guids_and_blocks_implicit_rebinding 
+(test_phase3_n3.Phase3Tests.test_reviewed_merge_keeps_survivor_and_retired_guids_and_blocks_implicit_rebinding) ... ok
+test_reviewed_split_keeps_old_guid_and_allocates_only_new_sense 
+(test_phase3_n3.Phase3Tests.test_reviewed_split_keeps_old_guid_and_allocates_only_new_sense) ... ok
+test_semantic_screen_still_holds_licensed_polysense_examples 
+(test_phase3_n3.Phase3Tests.test_semantic_screen_still_holds_licensed_polysense_examples) ... ok
+test_shared_dictionary_id_and_shared_gloss_do_not_resolve_ambiguity 
+(test_phase3_n3.Phase3Tests.test_shared_dictionary_id_and_shared_gloss_do_not_resolve_ambiguity) ... ok
+test_unresolved_homographs_retain_independent_source_claims 
+(test_phase3_n3.Phase3Tests.test_unresolved_homographs_retain_independent_source_claims) ... ok
+test_candidate_counts_distinguish_same_level_from_global_license_coverage 
+(test_remediation.RemediationTests.test_candidate_counts_distinguish_same_level_from_global_license_coverage) ... ok
+test_jmdict_lookup_honors_reading_restrictions_and_affix_evidence 
+(test_remediation.RemediationTests.test_jmdict_lookup_honors_reading_restrictions_and_affix_evidence) ... ok
+test_openjlpt_example_without_verified_pair_keeps_the_vocabulary 
+(test_remediation.RemediationTests.test_openjlpt_example_without_verified_pair_keeps_the_vocabulary) ... ok
+test_sentence_match_requires_unique_bilingual_link_and_consistent_declared_id 
+(test_remediation.RemediationTests.test_sentence_match_requires_unique_bilingual_link_and_consistent_declared_id) ... 
+ok
+test_verify_pins_and_zip_member_hashes_detect_same_size_changes 
+(test_remediation.RemediationTests.test_verify_pins_and_zip_member_hashes_detect_same_size_changes) ... ok
+test_abnormal_and_unverified_readings_never_produce_match_keys 
+(test_vocabulary_rows.VocabularyRowTests.test_abnormal_and_unverified_readings_never_produce_match_keys) ... ok
+test_bebop_additions_consider_n1_and_surface_variant_candidates 
+(test_vocabulary_rows.VocabularyRowTests.test_bebop_additions_consider_n1_and_surface_variant_candidates) ... ok
+test_distinct_readings_homophones_and_different_senses_are_retained 
+(test_vocabulary_rows.VocabularyRowTests.test_distinct_readings_homophones_and_different_senses_are_retained) ... ok
+test_missing_reading_is_explicit (test_vocabulary_rows.VocabularyRowTests.test_missing_reading_is_explicit) ... ok
+test_original_identity_stays_stable_after_correction_or_reordering 
+(test_vocabulary_rows.VocabularyRowTests.test_original_identity_stays_stable_after_correction_or_reordering) ... ok
+test_preserve_affix_and_phonetic_extension_notation 
+(test_vocabulary_rows.VocabularyRowTests.test_preserve_affix_and_phonetic_extension_notation) ... ok
+test_staging_disposition_equals_projection_admission 
+(test_vocabulary_rows.VocabularyRowTests.test_staging_disposition_equals_projection_admission) ... ok
+test_web_corroboration_counts_kana_and_typography 
+(test_vocabulary_rows.VocabularyRowTests.test_web_corroboration_counts_kana_and_typography) ... ok
+test_width_nfc_and_kana_folding_preserve_the_source 
+(test_vocabulary_rows.VocabularyRowTests.test_width_nfc_and_kana_folding_preserve_the_source) ... ok
+
+----------------------------------------------------------------------
+Ran 55 tests in 3.398s
+
+OK

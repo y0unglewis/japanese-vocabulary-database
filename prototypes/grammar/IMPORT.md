@@ -1,19 +1,17 @@
-# Import Guide: Ocean & Ember JLPT Grammar (v0.1.0)
+# Import Guide: Ocean & Ember JLPT N5 Grammar (v0.2.0)
 
 ## Safety first
 - Back up and sync your Anki collection before importing.
-- Use a disposable test profile for initial review.
-- **Do not** merge note types with `Ocean & Ember JLPT` (vocabulary). Grammar uses its own independent note type `Ocean & Ember JLPT Grammar` (ID `2047100001`).
+- Keep **Merge note types unticked**. Grammar uses its own independent note type `Ocean & Ember JLPT Grammar` (ID `2047100001`), separate from vocabulary (`2000494194`).
 
-## Generated local artifacts (outside git)
-In `C:\Users\LEWIS\.gemini\antigravity\scratch\grammar-checkpoints\v0.1.0\artifacts\`:
-- `ocean-ember-grammar-n5-pilot-l01-l05-v0.1.0.apkg` (27 notes / 27 cards, Lessons 01–05)
-- `lessons/ocean-ember-grammar-l01-v0.1.0.apkg` .. `l05-v0.1.0.apkg` (individual lesson decks: 6, 5, 5, 6, 5 notes)
-- `ocean-ember-grammar-qa-fixture-v0.1.0.apkg` (6 preview notes in separate deck `日本語::QA Fixture::Grammar Preview`)
-- Matching UTF-8 TSV exports for inspection or GUID-keyed updates.
+## Artifacts (outside git)
+Inside `Ocean_Ember_Grammar_N5_v0.2.0_Acceptance_Pack.zip`:
+- `ocean-ember-grammar-n5-v0.2.0.apkg` (118 notes / 118 recognition cards, Lessons 01–25)
+- `lessons/ocean-ember-grammar-l01-v0.2.0.apkg` .. `l25-v0.2.0.apkg` (25 individual lesson decks)
+- `ocean-ember-grammar-qa-fixture-v0.2.0.apkg` (4 remaining N4 preview notes in `日本語::QA Fixture::Grammar Preview`)
+- Matching UTF-8 TSV & JSON exports.
 
-## Importing individual lessons followed by a full deck
-Every note keeps the exact same immutable `guid`, `note_id`, `card_id`, `model_id`, and primary lesson `deck_id` across individual and full exports.
-1. Import any subset of `l01`–`l05` APKGs using default settings.
-2. When later importing the full pilot APKG (or a future v0.2.0 N5 full APKG), keep **Merge note types unticked** and allow note updates by GUID.
-3. Existing cards update in place with **zero duplicates** and preserved scheduling/review history.
+## Upgrading from v0.1.0 pilot or individual lessons
+1. Import `ocean-ember-grammar-n5-v0.2.0.apkg` using default settings (v0.2.0 `build_mod` is strictly newer than v0.1.0).
+2. Existing 27 pilot notes update in place with **zero duplicates** and preserved scheduling/review history; the 91 new entries are added cleanly.
+3. **Promoted QA fixtures (`oe-grm-072`, `oe-grm-091`):** if you previously imported the v0.1.0 QA fixture APKG, importing v0.2.0 updates those two notes by GUID with **zero duplicates** and preserves scheduling/revlog (use *Update notes: Always* only if you edited them locally after v0.1.0).
