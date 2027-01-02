@@ -246,3 +246,25 @@ class GrammarFoundationTests(unittest.TestCase):
             qa_did = str(CONFIG["deck_hierarchy"]["qa_fixture"]["id"])
             self.assertIn(qa_did, info["decks"])
             self.assertEqual({c[2] for c in info["cards"]}, {int(qa_did)})
+
+    def test_offline_html_previews(self) -> None:
+        from build_previews import PREVIEW_GROUPS, build_previews
+
+        with tempfile.TemporaryDirectory() as td:
+            paths = build_previews(Path(td))
+            for key in ("index", "desktop", "mobile"):
+                html_text = paths[key].read_text(encoding="utf-8")
+                self.assertNotIn("http://", html_text)
+                self.assertNotIn("https://", html_text)
+                self.assertNotIn("<script", html_text.lower())
+                self.assertNotIn("{{", html_text)
+            desktop = paths["desktop"].read_text(encoding="utf-8")
+            mobile = paths["mobile"].read_text(encoding="utf-8")
+            for group_name, gids in PREVIEW_GROUPS:
+                self.assertIn(group_name, desktop)
+                self.assertIn(group_name, mobile)
+                for gid in gids:
+                    self.assertIn(gid, desktop)
+                    self.assertIn(gid, mobile)
+            self.assertIn("width: 900px;", desktop)
+            self.assertIn("width: 390px;", mobile)
