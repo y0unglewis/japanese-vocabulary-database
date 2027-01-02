@@ -1,7 +1,7 @@
 python : test_archive (test_audit_sources.SourceAuditTests.test_archive) ... ok
-At line:4 char:8
-+ $res = python -m unittest discover -s tests -v 2>&1 | Out-String
-+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+At line:8 char:13
++ $unitText = python -m unittest discover -s tests -v 2>&1 | Out-String
++             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
     + CategoryInfo          : NotSpecified: (test_archive (t...archive) ... ok:String) [], RemoteException
     + FullyQualifiedErrorId : NativeCommandError
  
@@ -111,6 +111,6 @@ test_width_nfc_and_kana_folding_preserve_the_source
 (test_vocabulary_rows.VocabularyRowTests.test_width_nfc_and_kana_folding_preserve_the_source) ... ok
 
 ----------------------------------------------------------------------
-Ran 55 tests in 1.458s
+Ran 55 tests in 1.404s
 
 OK

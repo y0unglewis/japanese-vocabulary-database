@@ -286,8 +286,8 @@
       "explanation_vi": "Gắn người hoặc chức danh với công ty, trường học hay nhóm mà họ trực thuộc. Danh từ bổ nghĩa luôn đứng trước danh từ chính.",
       "usage_conditions_en": "Use when introducing someone's workplace, university, or team affiliation.",
       "usage_conditions_vi": "Dùng khi giới thiệu nơi làm việc, trường học hoặc nhóm của ai đó.",
-      "restrictions_en": "Order is opposite of English 'student of X': Japanese puts organization first (X の 学生).",
-      "restrictions_vi": "Trật tự ngược với tiếng Việt ('sinh viên của X'): tiếng Nhật đặt tổ chức trước (X の 学生).",
+      "restrictions_en": "In N₁ の N₂, the modifier (N₁: organization/group) always precedes the head noun (N₂: person/role), e.g., さくら商事の社員 (an employee of Sakura Trading).",
+      "restrictions_vi": "Trong cụm danh từ N₁ の N₂, danh từ bổ nghĩa (N₁: tổ chức, trường, công ty) luôn đứng trước danh từ chính (N₂: người, chức danh), ví dụ: さくら商事の社員 (nhân viên công ty Sakura).",
       "register": "polite",
       "related_grammar_ids": [
         "oe-grm-010",
@@ -336,7 +336,7 @@
       "revision": {
         "version": "0.1.0",
         "updated_at": "2027-01-02",
-        "notes": "Initial v0.1.0 original authoring."
+        "notes": "v0.1.0 final editorial: replaced overgeneralized word-order claim with precise N₁ の N₂ noun-modification rule."
       },
       "future_card_slots": {
         "cloze_prompt_ja": "私は青葉銀行＿＿社員です。",
@@ -697,8 +697,8 @@
       "explanation_vi": "Hỏi người nghe chọn giữa hai khả năng. Khi trả lời, nêu thẳng lựa chọn đúng — không trả lời bằng はい hay いいえ.",
       "usage_conditions_en": "Use when clarifying between two distinct nouns or states.",
       "usage_conditions_vi": "Dùng khi cần xác nhận một trong hai lựa chọn cụ thể.",
-      "restrictions_en": "Never begin the answer with はい or いいえ; simply state the correct choice (e.g., B です).",
-      "restrictions_vi": "Không mở đầu câu trả lời bằng はい hoặc いいえ; chỉ cần nêu trực tiếp lựa chọn đúng.",
+      "restrictions_en": "Do not begin the answer with はい or いいえ; simply state the chosen option (e.g., コーヒーです). Structurally, attach ですか to both alternatives in the question.",
+      "restrictions_vi": "Không mở đầu câu trả lời bằng はい hoặc いいえ; hãy nêu trực tiếp lựa chọn (ví dụ: コーヒーです). Về cấu trúc, gắn ですか vào cả hai vế lựa chọn trong câu hỏi.",
       "register": "polite",
       "related_grammar_ids": [
         "oe-grm-003"
@@ -708,10 +708,10 @@
       "contrast_notes_vi": "Khác với câu hỏi có/không 〜ですか vì người nghe phải chọn một phương án.",
       "common_mistakes": [
         {
-          "wrong_ja": "はい、コーヒーです。",
-          "correct_ja": "コーヒーです。",
-          "note_en": "Do not answer choice questions with はい.",
-          "note_vi": "Không dùng はい để trả lời câu hỏi lựa chọn."
+          "wrong_ja": "コーヒーですか、お茶です。",
+          "correct_ja": "コーヒーですか、お茶ですか。",
+          "note_en": "Attach か to both options when forming an alternative choice question.",
+          "note_vi": "Gắn か vào cả hai lựa chọn khi đặt câu hỏi chọn một trong hai."
         }
       ],
       "examples": [
@@ -745,7 +745,7 @@
       "revision": {
         "version": "0.1.0",
         "updated_at": "2027-01-02",
-        "notes": "Initial v0.1.0 original authoring."
+        "notes": "v0.1.0 final editorial: separated discourse rule (はい/いいえ) from genuine structural error (missing か on second clause)."
       },
       "future_card_slots": {
         "cloze_prompt_ja": "それはボールペン＿＿、シャーペン＿＿。",
@@ -1113,8 +1113,8 @@
       "explanation_vi": "Chỉ hướng, địa điểm hoặc dùng rất lịch sự để hỏi về đất nước, công ty hay giới thiệu người (ví dụ お国はどちらですか).",
       "usage_conditions_en": "Use in customer service, offices, and polite introductions.",
       "usage_conditions_vi": "Dùng trong môi trường công sở, dịch vụ hoặc khi giao tiếp trang trọng.",
-      "restrictions_en": "Also means 'which one of two' in L12 comparison questions.",
-      "restrictions_vi": "Ở Bài 12, どちら còn dùng để hỏi 'bên nào' trong câu so sánh hai đối tượng.",
+      "restrictions_en": "Also means 'which one of two' in L12 comparison questions. Note on register: お国はどこですか。 is grammatically correct, while お国はどちらですか。 is more polite and preferred in formal or client settings.",
+      "restrictions_vi": "Ở Bài 12, どちら còn dùng để hỏi 'bên nào' trong câu so sánh hai đối tượng. Lưu ý sắc thái lịch sự: お国はどこですか。 đúng về mặt ngữ pháp, còn お国はどちらですか。 lịch sự hơn và phù hợp hơn khi giao tiếp trang trọng hoặc với khách hàng.",
       "register": "polite_formal",
       "related_grammar_ids": [
         "oe-grm-012",
@@ -1127,10 +1127,10 @@
       "contrast_notes_vi": "Nên dùng どちら thay cho どこ khi hỏi lịch sự về quê quán hay công ty.",
       "common_mistakes": [
         {
-          "wrong_ja": "お国はどこですか。",
-          "correct_ja": "お国はどちらですか。",
-          "note_en": "When speaking to a client or elder, prefer どちら over どこ.",
-          "note_vi": "Khi nói với khách hàng hoặc người lớn tuổi, nên dùng どちら thay cho どこ."
+          "wrong_ja": "こちら本は私のです。",
+          "correct_ja": "この本は私のです。",
+          "note_en": "こちら cannot directly modify a noun without の; use この before a noun.",
+          "note_vi": "こちら không bổ nghĩa trực tiếp cho danh từ nếu thiếu の; dùng この trước danh từ."
         }
       ],
       "examples": [
@@ -1164,7 +1164,7 @@
       "revision": {
         "version": "0.1.0",
         "updated_at": "2027-01-02",
-        "notes": "v0.1.0 QA: removed English parenthetical from wrong_ja."
+        "notes": "v0.1.0 final editorial: separated politeness/register (どこ vs どちら) from genuine grammar error."
       },
       "future_card_slots": {
         "cloze_prompt_ja": "受付は＿＿です。",
@@ -1195,8 +1195,8 @@
       "explanation_vi": "Nêu xuất xứ (quốc gia/vùng) hoặc thương hiệu/hãng sản xuất của đồ vật.",
       "usage_conditions_en": "Use when shopping, asking about brands, or describing regional specialties.",
       "usage_conditions_vi": "Dùng khi mua sắm, hỏi về hãng sản xuất hoặc đặc sản vùng miền.",
-      "restrictions_en": "Ask origin with どこ の (not なに の) when asking which country or brand made something.",
-      "restrictions_vi": "Dùng どこの (không phải なにの) khi hỏi sản phẩm của nước nào hoặc hãng nào.",
+      "restrictions_en": "Both 何の + N and どこの + N are grammatically valid but ask different things: 何のカメラ asks about type or purpose (e.g., film vs. digital camera), while どこのカメラ asks about origin, country, or brand.",
+      "restrictions_vi": "Cả 何の + N và どこの + N đều đúng ngữ pháp nhưng hỏi khác nhau: 何のカメラ hỏi về loại/mục đích (ví dụ: máy phim hay máy kỹ thuật số), còn どこのカメラ hỏi về xuất xứ, quốc gia hoặc thương hiệu.",
       "register": "polite",
       "related_grammar_ids": [
         "oe-grm-004",
@@ -1204,14 +1204,14 @@
         "oe-grm-011"
       ],
       "contrasting_grammar_ids": [],
-      "contrast_notes_en": "Same の structure as L01 affiliation and L02 content/possession; context distinguishes origin.",
-      "contrast_notes_vi": "Cùng cấu trúc の như Bài 1–2; ngữ cảnh cho biết quan hệ là xuất xứ/hãng.",
+      "contrast_notes_en": "Same の structure as L01 affiliation and L02 content/possession; context distinguishes origin. Compare 何の (type/content) vs. どこの (origin/brand).",
+      "contrast_notes_vi": "Cùng cấu trúc の như Bài 1–2; ngữ cảnh cho biết quan hệ là xuất xứ/hãng. Phân biệt 何の (loại/nội dung) với どこの (xuất xứ/hãng sản xuất).",
       "common_mistakes": [
         {
-          "wrong_ja": "このカメラは何のカメラですか。",
-          "correct_ja": "このカメラはどこのカメラですか。",
-          "note_en": "Use どこの (not 何の) when asking for a product's country or brand.",
-          "note_vi": "Dùng どこの (không dùng 何の) khi hỏi nước sản xuất hoặc thương hiệu."
+          "wrong_ja": "これはカメラの日本です。",
+          "correct_ja": "これは日本のカメラです。",
+          "note_en": "Place the origin/brand (N₁) before の and the product (N₂) after の.",
+          "note_vi": "Đặt quốc gia/hãng sản xuất (N₁) trước の và tên sản phẩm (N₂) sau の."
         }
       ],
       "examples": [
@@ -1245,7 +1245,7 @@
       "revision": {
         "version": "0.1.0",
         "updated_at": "2027-01-02",
-        "notes": "v0.1.0 QA: removed English parenthetical from wrong_ja."
+        "notes": "v0.1.0 final editorial: distinguished 何のカメラ vs どこのカメラ without calling either wrong; replaced mistake with word-order error."
       },
       "future_card_slots": {
         "cloze_prompt_ja": "これはイタリア＿＿ワインです。",
@@ -1282,8 +1282,8 @@
       "explanation_vi": "Nói hoặc hỏi giá bằng đơn vị yên. Lưu ý biến âm khi đọc số lớn (300 さんびゃく, 600 ろっぴゃく, 800 はっぴゃく, 3,000 さんぜん, 8,000 はっせん).",
       "usage_conditions_en": "Use when shopping, ordering food, or budgeting.",
       "usage_conditions_vi": "Dùng khi mua sắm, gọi món hoặc hỏi chi phí.",
-      "restrictions_en": "Use いくら (not 何円) in everyday questions for price.",
-      "restrictions_vi": "Trong giao tiếp hằng ngày, hỏi giá bằng いくら thay vì 何円.",
+      "restrictions_en": "何円ですか is grammatically possible, though いくらですか is the natural everyday way to ask for prices.",
+      "restrictions_vi": "何円ですか vẫn đúng ngữ pháp, nhưng いくらですか là cách hỏi giá tự nhiên và thông dụng nhất trong giao tiếp hằng ngày.",
       "register": "polite",
       "related_grammar_ids": [
         "oe-grm-006",
@@ -1294,10 +1294,10 @@
       "contrast_notes_vi": "Thuộc hệ thống số đếm và lượng từ nền tảng N5.",
       "common_mistakes": [
         {
-          "wrong_ja": "このケーキは何円ですか。",
-          "correct_ja": "このケーキはいくらですか。",
-          "note_en": "Use いくらですか for natural price questions.",
-          "note_vi": "Dùng いくらですか sẽ tự nhiên hơn."
+          "wrong_ja": "三百円（さんひゃくえん）です。",
+          "correct_ja": "三百円（さんびゃくえん）です。",
+          "note_en": "Read 300 as さんびゃく (voiced びゃく), not さんひゃく.",
+          "note_vi": "Đọc 300 là さんびゃく (biến âm), không đọc さんひゃく."
         }
       ],
       "examples": [
@@ -1331,7 +1331,7 @@
       "revision": {
         "version": "0.1.0",
         "updated_at": "2027-01-02",
-        "notes": "Initial v0.1.0 original authoring."
+        "notes": "v0.1.0 final editorial: separated natural phrasing (いくら vs 何円) from genuine reading error (300円)."
       },
       "future_card_slots": {
         "cloze_prompt_ja": "この本は＿＿ですか。",
@@ -1707,8 +1707,8 @@
       "explanation_vi": "Dạng động từ lịch sự nền tảng cho thói quen, sự thật chung và dự định tương lai. Ngữ cảnh và trạng từ thời gian cho biết nghĩa hiện tại hay tương lai.",
       "usage_conditions_en": "Use in everyday polite conversation.",
       "usage_conditions_vi": "Dùng trong giao tiếp lịch sự hằng ngày.",
-      "restrictions_en": "Do not confuse with 〜ています (action in progress right now, L14).",
-      "restrictions_vi": "Đừng nhầm với 〜ています (hành động đang diễn ra ngay lúc này, Bài 14).",
+      "restrictions_en": "Do not confuse with 〜ています (action in progress right now, L14). Note on tense: 毎晩テレビを見ました is grammatically valid for a past habit, whereas a current habit uses non-past ます.",
+      "restrictions_vi": "Đừng nhầm với 〜ています (hành động đang diễn ra ngay lúc này, Bài 14). Lưu ý về thì: 毎晩テレビを見ました đúng ngữ pháp khi nói thói quen trong quá khứ; thói quen hiện tại dùng thể hiện tại ます.",
       "register": "polite",
       "related_grammar_ids": [
         "oe-grm-022"
@@ -1721,10 +1721,10 @@
       "contrast_notes_vi": "Vます dùng cho thói quen/tương lai; Vました dùng cho quá khứ; Vています dùng cho hành động đang diễn ra.",
       "common_mistakes": [
         {
-          "wrong_ja": "私は毎晩テレビを見ました。",
-          "correct_ja": "私は毎晩テレビを見ます。",
-          "note_en": "For a current habit (毎晩), use non-past ます instead of past ました.",
-          "note_vi": "Với thói quen hiện tại (毎晩), dùng thể hiện tại ます thay vì quá khứ ました."
+          "wrong_ja": "毎日コーヒーを飲みますです。",
+          "correct_ja": "毎日コーヒーを飲みます。",
+          "note_en": "Do not add です after polite verb forms ending in ます.",
+          "note_vi": "Không thêm です sau động từ đã ở thể lịch sự ます."
         }
       ],
       "examples": [
@@ -1758,7 +1758,7 @@
       "revision": {
         "version": "0.1.0",
         "updated_at": "2027-01-02",
-        "notes": "v0.1.0 QA: removed English parenthetical from wrong_ja; replaced L08 あまり〜ない example with L04 sentence."
+        "notes": "v0.1.0 final editorial: separated tense/context (past vs present habit) from genuine grammar error (ますです)."
       },
       "future_card_slots": {
         "cloze_prompt_ja": "明日、友達に会い＿＿。",

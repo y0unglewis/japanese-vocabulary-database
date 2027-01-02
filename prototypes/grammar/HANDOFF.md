@@ -10,9 +10,9 @@
 - **Separate QA fixture (6 notes / 6 cards):** `data/qa_fixture.json` (`〜てもいいですか`, `〜たことがある`, `N が + 可能形`, `Vば`, `人 に + 受身形`, `〜ので`).
 - Regression test suite: `tests/test_grammar_foundation.py` (10 tests). Full suite: **55/55 passed** (`test_results_v0.1.0_unittest.txt`).
 - **Acceptance pack ready (2027-01-02):**
-  - AI linguistic QA completed across all 27 pilot entries + 6 QA fixtures: **22 remediations applied** (17 pilot + 5 QA fixture; see `LINGUISTIC_REVIEW_v0.1.0.md`), 100% ID/GUID invariance preserved.
+  - AI linguistic QA completed across all 27 pilot entries + 6 QA fixtures: 22 initial remediations + 7 final editorial refinements separating register/context/politeness from genuine grammar errors (see `LINGUISTIC_REVIEW_v0.1.0.md`), 100% ID/GUID invariance preserved.
   - Real **Anki 26.11** backend verification: **22/22 passed** (`test_results_v0.1.0_anki_backend.txt`), covering clean import, rendering, DB/media checks, repeated import, L01–L05 → full-deck upgrade with preserved scheduling & revlog, separate QA fixture deck, and coexistence/isolation with 1,386 N5+N4 vocabulary notes.
-  - Offline Desktop (900px) & Mobile (390px) HTML previews generated for 11 representative cards across all 7 categories (`scripts/build_previews.py`).
+  - Offline Desktop (900px) & Mobile (390px) HTML previews regenerated for 11 representative cards across all 7 categories (`scripts/build_previews.py`).
   - Acceptance pack ZIP written to `C:\Users\LEWIS\Downloads\Ocean_Ember_Grammar_v0.1.0_Acceptance_Pack.zip`.
 - Local resumable checkpoint generated outside git at `C:\Users\LEWIS\.gemini\antigravity\scratch\grammar-checkpoints\v0.1.0\`.
 

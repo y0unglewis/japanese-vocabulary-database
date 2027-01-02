@@ -214,8 +214,8 @@
       "explanation_vi": "Diễn tả khả năng cá nhân hoặc khả năng theo hoàn cảnh bằng thể khả năng (ngắn gọn hơn 〜ことができる).",
       "usage_conditions_en": "Use with skills (languages, instruments, sports) or situational availability (can buy, can enter).",
       "usage_conditions_vi": "Dùng khi nói về năng lực (ngoại ngữ, nhạc cụ) hoặc điều kiện cho phép (mua được, vào được).",
-      "restrictions_en": "Group 2 verbs take 〜られる (食べる→食べられる; casual 食べれる exists). Group 1 shifts -u to -e + る (読む→読める). する→できる, 来る→こられる.",
-      "restrictions_vi": "Nhóm 2 thêm 〜られる (食べる→食べられる). Nhóm 1 đổi đuôi -u sang -e + る (読む→読める). する→できる, 来る→こられる.",
+      "restrictions_en": "Group 2 verbs take 〜られる (食べる→食べられる). Group 1 shifts -u to -e + る (読む→読める). する→できる, 来る→こられる. Register notes: both を with potential verbs (日本語を話せます) and ら-omission (食べれます) occur in colloquial modern speech, though が and 〜られる are the standard forms in formal writing and JLPT exams.",
+      "restrictions_vi": "Nhóm 2 thêm 〜られる (食べる→食べられる). Nhóm 1 đổi đuôi -u sang -e + る (読む→読める). する→できる, 来る→こられる. Lưu ý văn phong: cả を đi với thể khả năng (日本語を話せます) lẫn lược bỏ ら (食べれます) đều xuất hiện trong khẩu ngữ hiện đại, nhưng が và 〜られる là dạng chuẩn trong văn viết trang trọng và kỳ thi JLPT.",
       "register": "polite_and_plain",
       "related_grammar_ids": [
         "oe-grm-123",
@@ -228,16 +228,10 @@
       "contrast_notes_vi": "見られる là có thể xem (có điều kiện); 見える là tự nhiên lọt vào tầm mắt.",
       "common_mistakes": [
         {
-          "wrong_ja": "私は日本語を話せます。",
-          "correct_ja": "私は日本語が話せます。",
-          "note_en": "Although を is sometimes heard in modern speech, prefer が in standard N4 usage.",
-          "note_vi": "Dù khẩu ngữ đôi khi nghe を, ở trình độ N4 chuẩn nên ưu tiên が."
-        },
-        {
-          "wrong_ja": "私はなっとうが食べれます。",
-          "correct_ja": "私はなっとうが食べられます。",
-          "note_en": "Avoid ら-omission in formal writing and JLPT exams; keep られる.",
-          "note_vi": "Tránh lược bỏ ら (ら抜き言葉) trong văn viết chuẩn và kỳ thi JLPT."
+          "wrong_ja": "私は漢字が読められます。",
+          "correct_ja": "私は漢字が読めます。",
+          "note_en": "Group 1 verbs form the potential by shifting -u to -e + る only; do not add られる on top.",
+          "note_vi": "Động từ Nhóm 1 chia khả năng bằng cách đổi đuôi -u sang -e + る; không gắn thêm られる."
         }
       ],
       "examples": [
@@ -271,7 +265,7 @@
       "revision": {
         "version": "0.1.0",
         "updated_at": "2027-01-02",
-        "notes": "v0.1.0 QA: added Group 1/2/Irregular formation rows; cleaned wrong_ja; added ら抜き caution."
+        "notes": "v0.1.0 final editorial: separated colloquial を/ら抜き register notes from genuine double-conjugation error (読められる)."
       },
       "future_card_slots": {
         "cloze_prompt_ja": "私はピアノ＿＿弾けます。",

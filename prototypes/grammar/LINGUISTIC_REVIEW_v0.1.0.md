@@ -45,3 +45,19 @@ All `grammar_id`, `guid`, `minna_lesson`, `note_type_id` (`2047100001`), and dec
 
 ## Guard added
 Updated `scripts/validate_grammar.py` to reject ASCII parenthetical meta-text inside `common_mistakes[*].wrong_ja`.
+
+## Final editorial remediation (2027-01-02)
+Principle applied across all 33 entries (27 pilot + 6 QA fixture): keep **genuine grammatical/reading/structural errors** in `common_mistakes`, and place **politeness, register, tense-context, discourse, and colloquial variation notes** in `restrictions` / `contrast_notes` instead of labeling valid Japanese sentences inherently wrong.
+
+| ID | Lesson | Change |
+|---|---|---|
+| `oe-grm-004` | L01 | Replaced overgeneralized English/Vietnamese word-order statement with precise `N₁ の N₂` noun-modification rule (modifier `N₁` precedes head noun `N₂`). |
+| `oe-grm-009` | L02 | Moved `はい/いいえ` discourse rule to `restrictions`; replaced `common_mistakes` with genuine structural error (`コーヒーですか、お茶です。` → `コーヒーですか、お茶ですか。`). |
+| `oe-grm-014` | L03 | Clarified in `restrictions` that `お国はどこですか。` is grammatically correct while `お国はどちらですか。` is more polite for formal/client settings; replaced `common_mistakes` with genuine grammar error (`こちら本は私のです。` → `この本は私のです。`). |
+| `oe-grm-015` | L03 | Clarified in `restrictions` & `contrast_notes` that `何のカメラ` (type/purpose) and `どこのカメラ` (origin/brand) are both grammatically valid for different questions; replaced `common_mistakes` with word-order error (`これはカメラの日本です。` → `これは日本のカメラです。`). |
+| `oe-grm-016` | L03 | Noted `何円ですか` is grammatically possible though `いくらですか` is the natural everyday phrasing; replaced `common_mistakes` with reading error (`さんひゃくえん` → `さんびゃくえん`). |
+| `oe-grm-021` | L04 | Noted `毎晩テレビを見ました` is grammatically valid for a past habit (vs present habit `ます`); replaced `common_mistakes` with genuine error (`飲みますです。` → `飲みます。`). |
+| `oe-grm-124` | L27 | Moved colloquial `を` and `ら抜き言葉` (`食べれます`) into `restrictions` as register/JLPT-standard notes; replaced `common_mistakes` with genuine double-conjugation error (`読められます。` → `読めます。`). |
+
+Remaining `common_mistakes` entries across all other pilot and QA fixture items were audited and confirmed to represent genuine grammatical, particle, conjugation, reading, or tense-mismatch errors.
+
