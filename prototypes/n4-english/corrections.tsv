@@ -1,0 +1,58 @@
+batch	no	guid	expression	field	old_value	new_value	reason	evidence
+1	98	QEWE{hX5.8	落る	expression	落る	落ちる	nonstandard okurigana	Agency for Cultural Affairs, 送り仮名の付け方, https://www.bunka.go.jp/kokugo_nihongo/sisaku/joho/joho/kijun/naikaku/okurikana/pdf/94380801_02.pdf (落る is not among the permitted short forms)
+1	101	o@F6a}&sDT	中学校	meaning	junior high school pupil	junior high school	中学校 is the school; a pupil is 中学生	word structure (学校 = school); the card example already says junior high school
+1	128	dxA,$K8Jjo	捕まえる	sino_vietnamese		BỘ	was held blank for lack of a source	https://www.romajidesu.com/kanji/捕吏 lists 捕 Hán-Việt: bộ
+1	228	brNC9/_sI`	辞典	meaning	encyclopedia, reference book	dictionary	辞典 is a dictionary; an encyclopedia is 事典	デジタル大辞泉 via https://kotobank.jp/word/%E4%BA%8B%E5%85%B8
+1	235	J*KGnzk|Z2	いただく	reading	頂く	いただく	reading field held the Kanji spelling 頂く	reading must match the kana expression
+1	302	iCe:{Xn-6L	楽む	expression	楽む	楽しむ	nonstandard okurigana	Agency for Cultural Affairs, 送り仮名の付け方, https://www.bunka.go.jp/kokugo_nihongo/sisaku/joho/joho/kijun/naikaku/okurikana/pdf/94380801_02.pdf (通則2: 形容詞の語幹を含む語; 楽む not permitted)
+1	309	k(j]!OR1gM	ごらんになる	reading		ごらんになる	reading was empty	reading must match the kana expression
+1	361	r2m3z~%1s]	～ちゃん	meaning	suffix for familiar (female) person	familiar suffix for a name (mainly children and girls)	ちゃん is not limited to females	standard usage, e.g. 赤ちゃん, お兄ちゃん; no external source fetched
+1	434	H?Z`hWb&65	お金持ち	reading	かねもち; おかねもち	おかねもち	かねもち lacks the お written in the expression	reading must match the kana expression
+1	506	oX|5UGkIW2	下る	expression	下る	下がる	reading さがる belongs to 下がる; 下る reads くだる	Agency for Cultural Affairs, 送り仮名の付け方, https://www.bunka.go.jp/kokugo_nihongo/sisaku/joho/joho/kijun/naikaku/okurikana/pdf/94380801_02.pdf (short forms only where no misreading is possible)
+1	552	l%US3Ov|)s	かまう	reading		かまう	reading was empty	reading must match the kana expression
+1	653	tgSB[Csamk	輸出	reading	ゆしゅつする	ゆしゅつ (する)	reading carried する that the written expression does not have; kept as an annotation	annotation style of N5 (べんきょう (する))
+1	18	tNueVeWq/i	テキスト	meaning	text; text book	text; textbook	English spelling: textbook is one word	English orthography
+1	30	=pK+M[-/J	運動	reading	うんどうする	うんどう (する)	reading carried する that the written expression does not have; kept as an annotation	annotation style of N5 (べんきょう (する))
+1	37	reB^;ntMm;	心配	reading	しんぱいする	しんぱい (する)	reading carried する that the written expression does not have; kept as an annotation	annotation style of N5 (べんきょう (する))
+2	119	GF+@f2CV$T	申し上げる	meaning	(humble)to say, to tell	(humble) to say, to tell	missing space after the parenthesis	English typography
+2	121	veUCYD:#[?	出席	reading	しゅっせきする	しゅっせき (する)	reading carried する that the written expression does not have; kept as an annotation	annotation style of N5 (べんきょう (する)), same fix as batch 1
+2	146	kiGyZq*rIU	品物	example_en	That shop sells good <u>goods</u>.	That shop sells quality <u>goods</u>.	"""good goods"" is unnatural English"	editorial judgement; いい品物 = goods of good quality
+2	158	mP~NCidGL7	故障	reading	こしょうする	こしょう (する)	reading carried する that the written expression does not have; kept as an annotation	annotation style of N5 (べんきょう (する)), same fix as batch 1
+2	171	h&P$N~U6-[	準備	reading	じゅんびする	じゅんび (する)	reading carried する that the written expression does not have; kept as an annotation	annotation style of N5 (べんきょう (する)), same fix as batch 1
+3	247	DS5y_+4p`Y	以下	meaning	less than, below	or less, not more than; below	"以下 includes the stated number; ""less than"" excludes it"	"meaning of 以〜 (inclusive boundary), as in the card example ""six and under"""
+3	254	h|NjvFq!b]	挨拶	reading	あいさつする	あいさつ (する)	reading carried する that the written expression does not have; kept as an annotation	annotation style of N5 (べんきょう (する)), same fix as batches 1-2
+3	277	r!zv#R0ur*	運転	reading	うんてんする	うんてん (する)	reading carried する that the written expression does not have; kept as an annotation	annotation style of N5 (べんきょう (する)), same fix as batches 1-2
+4	290	DO_nJ<yYaJ	案内	reading	あんないする	あんない (する)	reading carried する that the written expression does not have; kept as an annotation	annotation style of N5 (べんきょう (する)), same fix as batches 1-2
+4	297	c$Y~;QF){;	招待	reading	しょうたいする	しょうたい (する)	reading carried する that the written expression does not have; kept as an annotation	annotation style of N5 (べんきょう (する)), same fix as batches 1-2
+4	311	IbHq#Ubd>&	泊まる	meaning	to stay (over night) (v.i.)	to stay (overnight) (v.i.)	"""over night"" is misspelled"	English orthography
+4	333	uqPUmCD*1n	遠慮	reading	えんりょする	えんりょ (する)	reading carried する that the written expression does not have; kept as an annotation	annotation style of N5 (べんきょう (する)), same fix as batches 1-2
+4	342	P~)7jIfH{m	凄い	example_en	Yesterday's typhoon was <u>terrific</u>.	Yesterday's typhoon was <u>tremendous</u>.	"""terrific"" reads as praise; 凄い here means tremendous"	sense of 凄い with 台風 (intensity, not approval)
+4	343	jo:/>1,9uU	入学	reading	にゅうがくする	にゅうがく (する)	reading carried する that the written expression does not have; kept as an annotation	annotation style of N5 (べんきょう (する)), same fix as batches 1-2
+4	356	pm+O;C4U:>	生産	reading	せいさんする	せいさん (する)	reading carried する that the written expression does not have; kept as an annotation	annotation style of N5 (べんきょう (する)), same fix as batches 1-2
+5	402	s2fE.u9}xk	計画	reading	けいかくする	けいかく (する)	reading carried する that the written expression does not have; kept as an annotation	annotation style of N5 (べんきょう (する)), same fix as batches 1-2
+5	417	O8zue,3OP7	遊び	example_en	This is a game that Japanese children <u>play</u>.	This is a <u>game</u> that Japanese children play.	"underline marked the verb ""play"", not the word that translates 遊び"	"sentence structure: 遊び is the noun ""game"""
+5	418	QsqU&|{INc	支度	reading	したくする	したく (する)	reading carried する that the written expression does not have; kept as an annotation	annotation style of N5 (べんきょう (する)), same fix as batches 1-2
+5	440	kbfzlR:5u>	以上	meaning	more than; this is all	or more, not less than; above; this is all	"以上 includes the stated number; ""more than"" excludes it"	"inclusive boundary of 以〜, consistent with the batch 3 correction to 以下 and the card example ""eighteen and over"""
+5	465	HT(fAub[.Z	放送	reading	ほうそうする	ほうそう (する)	reading carried する that the written expression does not have; kept as an annotation	annotation style of N5 (べんきょう (する)), same fix as batches 1-2
+5	481	H:BcaGHLGe	承知	reading	しょうちする	しょうち (する)	reading carried する that the written expression does not have; kept as an annotation	annotation style of N5 (べんきょう (する)), same fix as batches 1-2
+6	517	E-^*b8-xhX	退院	reading	たいいんする	たいいん (する)	reading carried する that the written expression does not have; kept as an annotation	annotation style of N5 (べんきょう (する)), same fix as batches 1-2
+6	522	rDxLnq^]Ph	遅れる	meaning	to (be) become late	to be late; to become late	"malformed English ""to (be) become late"""	English grammar
+6	538	u{y[j%Z9W2	世話	reading	せわする	せわ (する)	reading carried する that the written expression does not have; kept as an annotation	annotation style of N5 (べんきょう (する)), same fix as batches 1-2
+6	541	iX-FN@Kj?p	億	example_en	Japan's population is more than one <u>hundred million</u>.	Japan has a population of at least one <u>hundred million</u>.	"一億人以上 includes one hundred million; ""more than"" excludes it"	inclusive boundary of 以〜, consistent with the corrections to 以下 and 以上
+6	545	v)1shr#hf=	習慣	meaning	custom (in reference to culture)	habit; custom	"習慣 primarily means a habit, as in the card example; ""in reference to culture"" is too narrow"	https://jisho.org/search/habit (習慣: habit; social custom)
+6	556	hH4(GI}wN&	出発	reading	しゅっぱつする	しゅっぱつ (する)	reading carried する that the written expression does not have; kept as an annotation	annotation style of N5 (べんきょう (する)), same fix as batches 1-2
+6	557	udBE2Kt)`=	拝見	reading	はいけんする	はいけん (する)	reading carried する that the written expression does not have; kept as an annotation	annotation style of N5 (べんきょう (する)), same fix as batches 1-2
+6	562	OXe]%sDun3	回る、回す	meaning	to go around, to revolve	to go around, to revolve; to turn, to spin (something)	meaning covered only intransitive 回る although the expression also lists transitive 回す	回る (intransitive) / 回す (transitive) pair; standard usage, no external source fetched
+6	591	gfbdYDbw~Y	優しい	meaning	kind (person), gentle (person), easy (problem)	kind (person), gentle (person)	"""easy (problem)"" is 易しい, a different word from 優しい"	https://jisho.org/search/%E3%82%84%E3%81%95%E3%81%97%E3%81%84 (易しい: easy; 優しい: kind, gentle)
+7	597	f+zL`Y7buD	経験	reading	けいけんする	けいけん (する)	reading carried する that the written expression does not have; kept as an annotation	annotation style of N5 (べんきょう (する)), same fix as batches 1-2
+7	610	cr{2h{c->	もうすぐ	meaning	very soon; in a few moments; days	very soon; in a few moments or days	"garbled list ending in a bare ""days"""	English grammar
+7	622	iB?^g:!ksb	入院	reading	にゅういんする	にゅういん (する)	reading carried する that the written expression does not have; kept as an annotation	annotation style of N5 (べんきょう (する)), same fix as batches 1-2
+7	629	h,~$1#Tmi]	相談	reading	そうだんする	そうだん (する)	reading carried する that the written expression does not have; kept as an annotation	annotation style of N5 (べんきょう (する)), same fix as batches 1-2
+7	635	K<!4=Wx(&)	食事	reading	しょくじする	しょくじ (する)	reading carried する that the written expression does not have; kept as an annotation	annotation style of N5 (べんきょう (する)), same fix as batches 1-2
+7	642	dj|VykRm7g	集まる	example_en	A lot of people are <u>gathering</u> in front of the station.	A lot of people have <u>gathered</u> in front of the station.	集まっています here is the resulting state, not people still arriving	～ている with a change-of-state verb (集まる); grammar judgement, no external source fetched
+7	644	w`Fz_<nW/g	生活	reading	せいかつする	せいかつ (する)	reading carried する that the written expression does not have; kept as an annotation	annotation style of N5 (べんきょう (する)), same fix as batches 1-2
+R	14	uKv@@b~bnv	やはり; やっぱり	meaning	as I thought, absolutely	as expected, as I thought; after all; still	"""absolutely"" is not a sense of やはり/やっぱり"	https://jisho.org/search/やっぱり (as expected; after all; too; still; all the same)
+R	125	O;BgWj4xcP	建て	meaning	~ storied, separate housing	~ storied (building); -built, as in 一戸建て (detached house)	"""separate housing"" was unclear"	https://www.tkgje.jp/entries/02000/02455_date.html (建て: -storied; detached, as in 一戸建て)
+R	173	fPoS$h^c(u	住所	sino_vietnamese	TRÚ SỞ	TRỤ SỞ	compound reading of 住所	Wiktionary: trụ sở is the Sino-Vietnamese word from 住所 (https://kaweah.freedombox.rocks/kiwix/wiktionary_en_all_maxi_2023-04/tr%E1%BB%A5_s%E1%BB%9F, mirror); Thiều Chửu gives 住 trụ
+R	421	vgB;={Nvrv	十分	sino_vietnamese	THẬP PHÂN	THẬP PHẦN	"compound reading of 十分; ""thập phân"" means decimal"	https://hvdic.thivien.net/hv/th%E1%BA%ADp%20ph%E1%BA%A7n (十分: thập phần, thập phân listed second)
+R	429	c#?sbZfFpt	輸入	sino_vietnamese	THÂU NHẬP	DU NHẬP	compound reading of 輸入	https://hvdic.thivien.net/hv/nh%E1%BA%ADp (compound list: du nhập 輸入)

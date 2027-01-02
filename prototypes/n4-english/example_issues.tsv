@@ -1,0 +1,11 @@
+guid	expression	reading	meaning	issue	handling
+KbFf,NH{5y	～軒	～けん	counter for houses	EN: the counter 軒 has no English equivalent; the number is underlined	accepted in v0.4.0: no direct English equivalent
+QEWE{hX5.8	落る	おちる	to fall, to drop	落る: nonstandard okurigana on the front; the usual spelling is 落ちる	corrected in v0.4.0 (corrections.tsv): expression
+o@F6a}&sDT	中学校	ちゅうがっこう	junior high school pupil	"中学校: meaning says ""junior high school pupil""; the word names the school (a pupil is 中学生)"	corrected in v0.4.0 (corrections.tsv): meaning
+brNC9/_sI`	辞典	じてん	encyclopedia, reference book	"辞典: meaning says ""encyclopedia, reference book""; 辞典 normally means a dictionary"	corrected in v0.4.0 (corrections.tsv): meaning
+iCe:{Xn-6L	楽む	たのしむ	to enjoy	楽む: nonstandard okurigana on the front; the usual spelling is 楽しむ	corrected in v0.4.0 (corrections.tsv): expression
+r2m3z~%1s]	～ちゃん	～ちゃん	suffix for familiar (female) person	"～ちゃん: meaning says ""(female)""; ちゃん is also used for boys and pets"	corrected in v0.4.0 (corrections.tsv): meaning
+oX|5UGkIW2	下る	さがる	to descend, to drop, to fall	下る: listed reading さがる belongs to 下がる; 下る is normally read くだる	corrected in v0.4.0 (corrections.tsv): expression
+b?YXE$9w]A	御～	ご～	honorable ~	"EN: the honorific ご has no English equivalent; ""your"" is underlined"	accepted in v0.4.0: no direct English equivalent
+p0#ZhzpH-}	落す	おとす	to drop, to lose	落す: nonstandard okurigana on the front; the usual spelling is 落とす	accepted in v0.4.0: 落す is a permitted short spelling (通則2 許容)
+Mvt??7-[{v	看護婦	かんごふ	(female) nurse	看護婦: dated term for a female nurse; the current word is 看護師	accepted in v0.4.0: dated term, meaning is correct

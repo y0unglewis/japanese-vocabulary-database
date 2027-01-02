@@ -1,0 +1,11 @@
+<main class="card-body">
+  <div class="headword" lang="ja">{{expression}}</div>
+  {{#reading}}<div class="reading" lang="ja">{{reading}} {{^expression_audio}}{{tts ja_JP:reading}}{{/expression_audio}}</div>{{/reading}}
+  {{#expression_audio}}<div class="audio">{{expression_audio}}</div>{{/expression_audio}}
+  {{#sino_vietnamese}}<div class="sino" lang="vi">{{sino_vietnamese}}</div>{{/sino_vietnamese}}
+  <div class="meanings"><div class="english" lang="en">{{meaning}}</div></div>
+  {{#example_ja}}<section class="example">
+    <div class="sentence" lang="ja">{{example_ja}} {{example_audio}}</div>
+    <div class="english" lang="en">{{example_en}}</div>
+  </section>{{/example_ja}}
+</main>

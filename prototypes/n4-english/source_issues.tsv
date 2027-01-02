@@ -1,0 +1,6 @@
+guid	expression	reading	meaning	issue	handling
+J*KGnzk|Z2	いただく	頂く	-- extra-modest expression for たべる and のむ; humble expression for もらう --	reading contains Kanji (reading and expression fields look swapped)	corrected in v0.4.0 (corrections.tsv): reading
+k(j]!OR1gM	ごらんになる		-- honorific expression for みる --	empty reading (no reading line or text-to-speech on the card)	corrected in v0.4.0 (corrections.tsv): reading
+H?Z`hWb&65	お金持ち	かねもち; おかねもち	rich person	different number of alternatives in expression and reading	corrected in v0.4.0 (corrections.tsv): reading
+Qr]]OTGag7	堅; 硬; 固い	かたい	solid, hard, firm	different number of alternatives in expression and reading	accepted in v0.4.0: one reading applies to all three spellings
+l%US3Ov|)s	かまう		to mind, to care about, to be concerned about	empty reading (no reading line or text-to-speech on the card)	corrected in v0.4.0 (corrections.tsv): reading

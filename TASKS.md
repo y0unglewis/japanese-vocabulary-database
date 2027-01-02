@@ -44,4 +44,18 @@ See [PR #4](https://github.com/y0unglewis/japanese-vocabulary-database/pull/4) f
 - [x] v0.6.0: generate 718 sentence clips, verify all 1,436 media references and preserve the vocabulary bytes. Handoff reports scheduling preservation in 46 Anki backend checks; independent static audit and fallback build recorded separately.
 - [x] Owner accepted the N5 v0.6.0 tablet study experience; stable for private study. All generated audio archived with hashes and credit.
 - [ ] Human linguistic/listening QA, pitch accent, systematic Desktop/mobile compatibility and publication-rights review. Keep the full handoff private until approved.
-- [ ] Next separate study milestone: N4 English edition, once the N5 progress PR is merged and the owner starts N4. Canonical N3 roadmap unchanged.
+- [x] Next separate study milestone: integrate N4 English edition v0.6.0 checkpoint separately from canonical N3.
+
+## Separate N4 English study edition (owner-directed)
+- [x] Integrate v0.6.0 checkpoint (`prototypes/n4-english/`): 668 recognition notes/cards, 540 populated Sino-Vietnamese fields, 668 JP/EN example pairs, 57 linguistic corrections, 4 vocabulary + 28 sentence pronunciation overrides, templates/CSS, scripts, validation reports, artifact hashes, and 5 public audio-only archives (668 vocab + 668 sentence MP3s).
+- [x] Record reported historical tests (15/15 static, 91/91 Anki 26.11 backend) separately from locally rerun independent verification (ZIP/SQLite/GUID/media/lock/rebuild + public archive regression tests).
+- [ ] Resolve or disposition the 6 open Sino-Vietnamese review items in `prototypes/n4-english/review_queue.tsv` (`4 filled_but_check`, `2 held_blank`).
+- [ ] Real-device acceptance on Anki Desktop and AnkiDroid (offline playback and layout).
+- [ ] Human listening, naturalness, pitch-accent QA, and public lexical redistribution-rights review. Keep complete APKG and private checkpoint offline until approved.
+
+## Future vocabulary expansion (N5–N4; not performed in this PR)
+- [ ] Audit N5 (718) and N4 (668) coverage — 1,386 combined notes, not exhaustive N5–N4 coverage — against all 50 Minna no Nihongo lessons and the repository's existing vocabulary datasets.
+- [ ] Identify missing vocabulary, duplicate entries, spelling variants, and lexical/level conflicts.
+- [ ] Verify source licensing and reuse rights before admitting any new lexical items or textbook tags.
+- [ ] Preserve all existing note GUIDs, card identities, and study progress during any future expansion.
+- [ ] Do **not** perform expansion as part of the N4 v0.6.0 integration PR.

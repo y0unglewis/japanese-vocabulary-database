@@ -1,0 +1,14 @@
+guid	expression	old_ja	old_en	new_ja	new_en	reason
+CYHizo6/]:	西洋	この建物は<u>西洋</u>の形をしています。	This building is built in the style of the <u>West</u>.	祖父は<u>西洋</u>の絵が好きです。	My grandfather likes paintings from the <u>West</u>.	previous Japanese sentence was unnatural
+O8zue,3OP7	遊び	これは日本の子供の<u>遊び</u>です。	This is a form of <u>play</u> for Japanese children.	これは日本の子供の<u>遊び</u>です。	This is a game that Japanese children <u>play</u>.	unnatural English
+j#zKPMXsT3	～まま	窓を開けた<u>まま</u>、出かけました。	I went out, leaving the window open <u>just as it was</u>.	窓を開けた<u>まま</u>、出かけました。	I went out, <u>leaving</u> the window open.	unnatural English
+c>u.i{BBMW	忘れ物	電車に<u>忘れ物</u>をしました。	I left a <u>forgotten item</u> on the train.	電車に<u>忘れ物</u>をしました。	I <u>left something behind</u> on the train.	unnatural English
+TJ2Lm-F`{	最も	富士山は日本で<u>最も</u>高い山です。	Of Japan's mountains, Mt. Fuji stands <u>the highest of all</u>.	これが<u>最も</u>大切な問題です。	This is the <u>most</u> important problem.	English did not map onto 最も
+vGMwhqQc%{	割合	この大学は女の学生の<u>割合</u>が高いです。	The <u>proportion</u> of female students at this university is high.	この大学は女子学生の<u>割合</u>が高いです。	The <u>proportion</u> of female students at this university is high.	女子学生 is the natural wording
+dT=BbRaUvW	紹介	皆さんに新しい友達を<u>紹介</u>します。	Let me give you an <u>introduction</u> to my new friend.	皆さんに新しい友達を<u>紹介</u>します。	Everyone, let me <u>introduce</u> my new friend.	unnatural English
+bsnv=TM#%{	楽しみ	来週の旅行が<u>楽しみ</u>です。	Next week's trip is a <u>pleasure</u> I am looking forward to.	来週の旅行が<u>楽しみ</u>です。	I am <u>looking forward</u> to next week's trip.	unnatural English
+kiGyZq*rIU	品物	あの店はいい<u>品物</u>を売っています。	That shop sells good <u>goods</u>.	あの店はいい<u>品物</u>を売っています。	That shop sells quality <u>goods</u>.	unnatural English (v0.4.0 QA batch 2)
+P~)7jIfH{m	凄い	昨日の台風は<u>凄かった</u>です。	Yesterday's typhoon was <u>terrific</u>.	昨日の台風は<u>凄かった</u>です。	Yesterday's typhoon was <u>tremendous</u>.	"terrific" reads as praise; 凄い here means tremendous (v0.4.0 QA batch 4)
+O8zue,3OP7	遊び	これは日本の子供の<u>遊び</u>です。	This is a game that Japanese children <u>play</u>.	これは日本の子供の<u>遊び</u>です。	This is a <u>game</u> that Japanese children play.	underline marked the verb "play", not the word that translates 遊び (v0.4.0 QA batch 5)
+iX-FN@Kj?p	億	日本の人口は一<u>億</u>人以上です。	Japan's population is more than one <u>hundred million</u>.	日本の人口は一<u>億</u>人以上です。	Japan has a population of at least one <u>hundred million</u>.	一億人以上 includes one hundred million; "more than" excludes it (v0.4.0 QA batch 6)
+dj|VykRm7g	集まる	駅の前に大勢の人が<u>集まって</u>います。	A lot of people are <u>gathering</u> in front of the station.	駅の前に大勢の人が<u>集まって</u>います。	A lot of people have <u>gathered</u> in front of the station.	集まっています here is the resulting state, not people still arriving (v0.4.0 QA batch 7)

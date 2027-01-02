@@ -43,11 +43,13 @@ Phase 4 remains open for 2,120 evidence reviews, owner acceptance of study stagi
 | [scripts/](scripts/) | Source audit, normalization, coverage, identity, validation and Anki build tools |
 | [reports/coverage/](reports/coverage/) | Coverage, provenance and review reports |
 | [prototypes/n3/](prototypes/n3/) | 50-note AI-reviewed seed and sense-review TSVs |
+| [prototypes/n5-english/](prototypes/n5-english/) | Separate N5 English study checkpoint (v0.6.0, 718 notes) and public audio archives |
+| [prototypes/n4-english/](prototypes/n4-english/) | Separate N4 English study checkpoint (v0.6.0, 668 notes) and public audio archives |
 | [templates/anki/](templates/anki/) | Ocean & Ember recognition, optional Kana/listening and native Anki TTS templates |
 | [tests/](tests/) | Unit, fixture and integration checks |
 | [data/raw/](data/raw/) · [exports/](exports/) | Local input and generated-output instructions |
 
-The repository does not contain the full 29,843-row dataset, raw archives, or generated APKG/ZIP handoffs. The separate N5 study snapshot includes owner-authorized generated audio-only archives. These are built separately from pinned inputs; do not commit private Anki collections, unapproved sources or textbook files.
+The repository does not contain the full 29,843-row dataset, raw archives, or generated APKG/ZIP handoffs. The separate N5 and N4 study snapshots include owner-authorized generated audio-only archives. These are built separately from pinned inputs; do not commit private Anki collections, unapproved sources or textbook files.
 
 ## Getting started
 
@@ -75,6 +77,11 @@ The project retains wordfreq corpus-based priority estimates where supported. Of
 
 See [NOTICE.md](NOTICE.md) and the [source inventory](reports/coverage/phase-2-source-inventory.md). Upstream terms apply to the relevant data and derived material. Code licensing is pending owner approval; a publicly visible GitHub repository does not by itself grant an open-source license. No blanket license is asserted for third-party material.
 
-## Separate N5 English study checkpoint
+## Separate N5 and N4 English study checkpoints
 
-An owner-directed N5 English-only study edition is tracked separately in [prototypes/n5-english/](prototypes/n5-english/). v0.6.0 contains 718 recognition cards, 718 JP/EN examples and 1,436 embedded clips (718 vocabulary + 718 sentences). The owner accepted the tablet study experience; the full APKG and source checkpoint remain private. The public progress snapshot includes all generated clips and validation records, not a canonical-data admission or public production deck. Human linguistic/listening QA, Desktop/iOS playback and publication-rights review remain open. The N3 canonical roadmap is unchanged.
+Owner-directed English-only study editions are tracked separately from the canonical N3 roadmap:
+
+- **N5 v0.6.0** ([prototypes/n5-english/](prototypes/n5-english/)): 718 recognition cards, 718 JP/EN examples, and 1,436 embedded clips (718 vocabulary + 718 sentences). Owner accepted the tablet study experience.
+- **N4 v0.6.0** ([prototypes/n4-english/](prototypes/n4-english/)): 668 recognition cards, 668 JP/EN examples, 540 populated Sino-Vietnamese fields, and 1,336 embedded clips (668 vocabulary + 668 sentences). Processing of the current 668-note source is complete; 57 linguistic corrections, 28 sentence pronunciation overrides, and 6 open Sino-Vietnamese review items are recorded. Supplied historical reports show 15/15 static and 91/91 Anki 26.11 backend checks (not rerun in this repo environment); independent archive/SQLite/media/lock/rebuild verification and public archive regression tests ran locally. Real-device acceptance and human listening remain pending.
+
+Together, N5 and N4 contain **1,386 notes combined**. This represents stable personal-study prototypes over the current source decks and **not** exhaustive N5–N4 JLPT vocabulary coverage. Complete APKGs, private checkpoints, and restricted source lexical datasets remain private. The N3 canonical roadmap is unchanged.
