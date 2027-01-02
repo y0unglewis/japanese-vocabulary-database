@@ -8,7 +8,12 @@
 - JSON Schema (`schema/grammar-entry.schema.json`), Ocean & Ember grammar templates/CSS/notetype (`templates/`), deterministic IDs (`scripts/ids.py`), validator (`scripts/validate_grammar.py`), stdlib TSV/APKG builder (`scripts/build_grammar.py`), and checkpoint builder (`scripts/build_checkpoint.py`).
 - **Pilot complete (27 notes / 27 cards):** Minna Lessons 1–5 (`data/pilot_l01_l05.json`, 100% original content, 0 example overlaps with `master_grammar.json`).
 - **Separate QA fixture (6 notes / 6 cards):** `data/qa_fixture.json` (`〜てもいいですか`, `〜たことがある`, `N が + 可能形`, `Vば`, `人 に + 受身形`, `〜ので`).
-- Regression test suite: `tests/test_grammar_foundation.py` (9 tests). Full suite: **54/54 passed**.
+- Regression test suite: `tests/test_grammar_foundation.py` (10 tests). Full suite: **55/55 passed** (`test_results_v0.1.0_unittest.txt`).
+- **Acceptance pack ready (2027-01-02):**
+  - AI linguistic QA completed across all 27 pilot entries + 6 QA fixtures: **22 remediations applied** (17 pilot + 5 QA fixture; see `LINGUISTIC_REVIEW_v0.1.0.md`), 100% ID/GUID invariance preserved.
+  - Real **Anki 26.11** backend verification: **22/22 passed** (`test_results_v0.1.0_anki_backend.txt`), covering clean import, rendering, DB/media checks, repeated import, L01–L05 → full-deck upgrade with preserved scheduling & revlog, separate QA fixture deck, and coexistence/isolation with 1,386 N5+N4 vocabulary notes.
+  - Offline Desktop (900px) & Mobile (390px) HTML previews generated for 11 representative cards across all 7 categories (`scripts/build_previews.py`).
+  - Acceptance pack ZIP written to `C:\Users\LEWIS\Downloads\Ocean_Ember_Grammar_v0.1.0_Acceptance_Pack.zip`.
 - Local resumable checkpoint generated outside git at `C:\Users\LEWIS\.gemini\antigravity\scratch\grammar-checkpoints\v0.1.0\`.
 
 ## Exact next resume point (v0.2.0)
@@ -20,5 +25,5 @@
 
 ## Unresolved items
 - 3 requested local references were not found on disk: `JLPT_Learning_Collection_Master_Prompt*.md`, `JLPT_Mode_B_Starter_01.zip`, `NGBB20PH81P20THBA20L8A%20JP.apkg`.
-- Human linguistic QA and real-device acceptance remain pending.
-- Live Anki backend package (`anki`) is not installed locally; SQLite merge simulation passed.
+- Human/native linguistic QA and real-device Desktop/AnkiDroid acceptance remain pending.
+- Two provisional meta-review mappings (`oe-grm-165`, `oe-grm-227`) remain deferred to v0.3.0 (L35/L50 authoring).

@@ -35,9 +35,16 @@
   ],
   "tests": {
     "validate_grammar_py": "PASS",
-    "unittest_suite": "54/54 passed (Python 3.12.10)",
-    "anki_backend_import": "not_run (anki package not installed locally; SQLite import/merge simulation passed)",
+    "unittest_suite": "55/55 passed (Python 3.12.10)",
+    "anki_backend_import": "22/22 passed (official anki==26.11 in isolated venv; see test_results_v0.1.0_anki_backend.txt)",
     "real_device_qa": "pending"
+  },
+  "acceptance_pack": {
+    "path": "C:\\Users\\LEWIS\\Downloads\\Ocean_Ember_Grammar_v0.1.0_Acceptance_Pack.zip",
+    "linguistic_remediations": 22,
+    "pilot_fixes": 17,
+    "qa_fixture_fixes": 5,
+    "preview_cards": 11
   },
   "local_checkpoint": "C:\\Users\\LEWIS\\.gemini\\antigravity\\scratch\\grammar-checkpoints\\v0.1.0",
   "next_resume_point": "After owner accepts v0.1.0, begin v0.2.0 Batch 1: author Minna Lessons 6-10 (oe-grm-028..oe-grm-054, 27 notes) using data/inventory.json GUIDs."

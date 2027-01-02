@@ -23,7 +23,9 @@ An isolated, independently authored foundation for **JLPT N5 & N4 grammar** mapp
 | `data/pilot_l01_l05.json` | 27 original Minna L01–L05 pilot entries |
 | `data/qa_fixture.json` | 6 original representative later N5/N4 QA fixture entries |
 | `templates/` | Ocean & Ember grammar front/back HTML, offline CSS, `notetype.json` |
-| `scripts/` | `ids.py`, `render_fields.py`, `validate_grammar.py`, `build_grammar.py`, `build_checkpoint.py` |
+| `scripts/` | `ids.py`, `render_fields.py`, `validate_grammar.py`, `validate_anki_backend.py`, `build_grammar.py`, `build_previews.py`, `build_checkpoint.py` |
+| `LINGUISTIC_REVIEW_v0.1.0.md` | Item-by-item AI linguistic QA log (22 remediations) and provisional mapping review |
+| `test_results_v0.1.0_*.txt` | Actual recorded outputs for unittest (`55/55`) and Anki 26.11 backend (`22/22`) |
 
 ## Commands
 
