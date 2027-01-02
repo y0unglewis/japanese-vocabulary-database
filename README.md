@@ -43,6 +43,7 @@ Phase 4 remains open for 2,120 evidence reviews, owner acceptance of study stagi
 | [scripts/](scripts/) | Source audit, normalization, coverage, identity, validation and Anki build tools |
 | [reports/coverage/](reports/coverage/) | Coverage, provenance and review reports |
 | [prototypes/n3/](prototypes/n3/) | 50-note AI-reviewed seed and sense-review TSVs |
+| [prototypes/grammar/](prototypes/grammar/) | Isolated JLPT N5/N4 grammar foundation v0.1.0 (50-lesson inventory, L01–L05 pilot, QA fixture, templates, builder) |
 | [templates/anki/](templates/anki/) | Ocean & Ember recognition, optional Kana/listening and native Anki TTS templates |
 | [tests/](tests/) | Unit, fixture and integration checks |
 | [data/raw/](data/raw/) · [exports/](exports/) | Local input and generated-output instructions |
@@ -78,3 +79,7 @@ See [NOTICE.md](NOTICE.md) and the [source inventory](reports/coverage/phase-2-s
 ## Separate N5 English study checkpoint
 
 An owner-directed N5 English-only study edition is tracked separately in [prototypes/n5-english/](prototypes/n5-english/). v0.6.0 contains 718 recognition cards, 718 JP/EN examples and 1,436 embedded clips (718 vocabulary + 718 sentences). The owner accepted the tablet study experience; the full APKG and source checkpoint remain private. The public progress snapshot includes all generated clips and validation records, not a canonical-data admission or public production deck. Human linguistic/listening QA, Desktop/iOS playback and publication-rights review remain open. The N3 canonical roadmap is unchanged.
+
+## Ocean & Ember JLPT N5/N4 Grammar Foundation (v0.1.0)
+
+An independent grammar workstream lives in [prototypes/grammar/](prototypes/grammar/), isolated from vocabulary note types, GUIDs, deck IDs, and PRs. v0.1.0 establishes the canonical UTF-8 schema, normalized 50-lesson Minna no Nihongo inventory (227 entries: 118 N5 L01–L25, 109 N4 L26–L50 — curriculum grouping, not an official JLPT list), Ocean & Ember grammar templates/CSS, deterministic TSV/APKG pipeline, a 27-note Minna L01–L05 pilot, and a separate 6-note later-level QA fixture. Generated APKGs and private references remain outside git. Human linguistic QA, live Anki backend testing, and real-device acceptance remain pending at the v0.1.0 owner acceptance gate.
