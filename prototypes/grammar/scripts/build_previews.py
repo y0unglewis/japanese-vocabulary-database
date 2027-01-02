@@ -10,6 +10,7 @@ SCRIPTS_DIR = Path(__file__).resolve().parent
 if str(SCRIPTS_DIR) not in sys.path:
     sys.path.insert(0, str(SCRIPTS_DIR))
 
+from build_grammar import load_n5_entries
 from render_fields import entry_to_fields, render_template
 
 ROOT = SCRIPTS_DIR.parent
@@ -31,8 +32,11 @@ def _load_all_entries() -> tuple[dict[str, dict], dict[str, dict]]:
     inv = json.loads((DATA_DIR / "inventory.json").read_text(encoding="utf-8"))
     inv_lookup = {e["grammar_id"]: e for e in inv["entries"]}
     entries: dict[str, dict] = {}
-    for fname in ("pilot_l01_l05.json", "qa_fixture.json"):
-        for e in json.loads((DATA_DIR / fname).read_text(encoding="utf-8"))["entries"]:
+    for e in load_n5_entries():
+        entries[e["grammar_id"]] = e
+    qa_path = DATA_DIR / "qa_fixture.json"
+    if qa_path.exists():
+        for e in json.loads(qa_path.read_text(encoding="utf-8"))["entries"]:
             entries[e["grammar_id"]] = e
     return inv_lookup, entries
 
