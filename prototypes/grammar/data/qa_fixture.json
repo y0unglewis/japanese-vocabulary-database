@@ -61,9 +61,9 @@
           "audio": ""
         },
         {
-          "ja": "窓が少し暑いので、開けてもいいですか。",
-          "en": "It's a bit warm, so may I open the window?",
-          "vi": "Hơi nóng nên tôi mở cửa sổ được không?",
+          "ja": "部屋が少し暑いので、窓を開けてもいいですか。",
+          "en": "Because the room is a bit warm, may I open the window?",
+          "vi": "Vì phòng hơi nóng nên tôi mở cửa sổ được không?",
           "audio": ""
         }
       ],
@@ -84,7 +84,7 @@
       "revision": {
         "version": "0.1.0",
         "updated_at": "2027-01-02",
-        "notes": "Initial v0.1.0 original authoring."
+        "notes": "v0.1.0 QA: fixed unnatural subject '窓が少し暑い' to '部屋が少し暑いので、窓を開けてもいいですか。'."
       },
       "future_card_slots": {
         "cloze_prompt_ja": "ここに名前を書い＿＿いいですか。",
@@ -196,6 +196,18 @@
           "rule": "N + が + Potential Verb",
           "note_en": "Object particle を typically shifts to が with potential verbs.",
           "note_vi": "Trợ từ を thường chuyển thành が khi đi với động từ khả năng."
+        },
+        {
+          "pos": "Group 1 verbs",
+          "rule": "-u → -e + る (読む → 読める, 話す → 話せる)",
+          "note_en": "Shift the final -u vowel to -e and add る.",
+          "note_vi": "Đổi âm cuối hàng う sang hàng え rồi thêm る."
+        },
+        {
+          "pos": "Group 2 & Irregular",
+          "rule": "る → られる (食べる → 食べられる) ／ する → できる ／ 来る → こられる",
+          "note_en": "Casual short form (食べれる, ら抜き言葉) exists in speech but use 〜られる in JLPT/standard writing.",
+          "note_vi": "Dạng rút gọn thân mật (食べれる) xuất hiện khi nói, nhưng thi JLPT/viết chuẩn nên dùng 〜られる."
         }
       ],
       "explanation_en": "Expresses personal ability or circumstantial possibility using the potential conjugation instead of 〜ことができる.",
@@ -216,10 +228,16 @@
       "contrast_notes_vi": "見られる là có thể xem (có điều kiện); 見える là tự nhiên lọt vào tầm mắt.",
       "common_mistakes": [
         {
-          "wrong_ja": "私は日本語を話せます（common slip with を）。",
+          "wrong_ja": "私は日本語を話せます。",
           "correct_ja": "私は日本語が話せます。",
-          "note_en": "Prefer が over を with potential verbs in standard N4 usage.",
-          "note_vi": "Nên dùng が thay cho を với thể khả năng ở trình độ N4."
+          "note_en": "Although を is sometimes heard in modern speech, prefer が in standard N4 usage.",
+          "note_vi": "Dù khẩu ngữ đôi khi nghe を, ở trình độ N4 chuẩn nên ưu tiên が."
+        },
+        {
+          "wrong_ja": "私はなっとうが食べれます。",
+          "correct_ja": "私はなっとうが食べられます。",
+          "note_en": "Avoid ら-omission in formal writing and JLPT exams; keep られる.",
+          "note_vi": "Tránh lược bỏ ら (ら抜き言葉) trong văn viết chuẩn và kỳ thi JLPT."
         }
       ],
       "examples": [
@@ -253,7 +271,7 @@
       "revision": {
         "version": "0.1.0",
         "updated_at": "2027-01-02",
-        "notes": "Initial v0.1.0 original authoring."
+        "notes": "v0.1.0 QA: added Group 1/2/Irregular formation rows; cleaned wrong_ja; added ら抜き caution."
       },
       "future_card_slots": {
         "cloze_prompt_ja": "私はピアノ＿＿弾けます。",
@@ -303,8 +321,8 @@
         "oe-grm-115",
         "oe-grm-163"
       ],
-      "contrast_notes_en": "〜と (natural automatic result), 〜ば (condition/general logic), 〜たら (broadest: one-time events + requests), 〜なら (topic-based advice).",
-      "contrast_notes_vi": "〜と (hệ quả tất yếu), 〜ば (logic điều kiện), 〜たら (linh hoạt nhất, dùng được với nhờ vả), 〜なら (bắt lấy chủ đề để khuyên).",
+      "contrast_notes_en": "This entry covers affirmative verbs only; negative verbs (〜なければ, oe-grm-161) and い-adjectives (〜ければ, oe-grm-162) are separate entries. Compare 〜と (natural automatic result), 〜ば (condition/general logic), 〜たら (broadest: one-time events + requests), and 〜なら (topic-based advice).",
+      "contrast_notes_vi": "Mục này chỉ bao gồm động từ khẳng định; phủ định (〜なければ, oe-grm-161) và tính từ い (〜ければ, oe-grm-162) là các mục riêng. So sánh 〜と (hệ quả tất yếu), 〜ば (logic điều kiện), 〜たら (linh hoạt nhất, dùng được với nhờ vả), 〜なら (bắt lấy chủ đề để khuyên).",
       "common_mistakes": [
         {
           "wrong_ja": "駅に着けば電話してください。",
@@ -344,7 +362,7 @@
       "revision": {
         "version": "0.1.0",
         "updated_at": "2027-01-02",
-        "notes": "Initial v0.1.0 original authoring."
+        "notes": "v0.1.0 QA: clarified scope (affirmative verbs only vs oe-grm-161/162)."
       },
       "future_card_slots": {
         "cloze_prompt_ja": "よく練習すれ＿＿、上手になります。",
@@ -365,10 +383,22 @@
       "meaning_vi": "bị / được ai đó làm gì (thể bị động)",
       "formations": [
         {
-          "pos": "Passive agent",
+          "pos": "Passive sentence",
           "rule": "Subject (は／が) + Agent (に) + Passive Verb",
           "note_en": "Marks the doer of the passive action with に.",
           "note_vi": "Đánh dấu người thực hiện hành động bằng trợ từ に."
+        },
+        {
+          "pos": "Group 1 verbs",
+          "rule": "-u → -a + れる (呼ぶ → 呼ばれる, 買う → 買われる)",
+          "note_en": "Verbs ending in う change to わ (not あ) before れる.",
+          "note_vi": "Động từ kết thúc bằng う đổi sang わ (không phải あ) trước れる."
+        },
+        {
+          "pos": "Group 2 & Irregular",
+          "rule": "る → られる (褒める → 褒められる) ／ する → される ／ 来る → こられる",
+          "note_en": "Same form as potential for Group 2 and 来る; distinguish by context and に agent.",
+          "note_vi": "Trùng dạng với thể khả năng ở Nhóm 2 và 来る; phân biệt qua ngữ cảnh và tác nhân に."
         }
       ],
       "explanation_en": "Shifts the point of view to the person who receives an action. In Japanese, passive voice often carries a nuance of inconvenience or unexpected impact on the speaker.",
@@ -403,9 +433,9 @@
           "audio": ""
         },
         {
-          "ja": "通勤電車で隣の人に足を踏まれました。",
-          "en": "My foot was stepped on by the person next to me on the commuter train.",
-          "vi": "Trên tàu đi làm tôi bị người bên cạnh dẫm vào chân.",
+          "ja": "会議で上司に質問されました。",
+          "en": "I was asked a question by my boss in the meeting.",
+          "vi": "Tôi bị/được sếp đặt câu hỏi trong cuộc họp.",
           "audio": ""
         }
       ],
@@ -426,7 +456,7 @@
       "revision": {
         "version": "0.1.0",
         "updated_at": "2027-01-02",
-        "notes": "Initial v0.1.0 original authoring."
+        "notes": "v0.1.0 QA: added conjugation rows (noting う→わ); replaced possessive-passive example (oe-grm-172) with direct passive."
       },
       "future_card_slots": {
         "cloze_prompt_ja": "私は母＿＿叱られました。",
@@ -448,15 +478,21 @@
       "formations": [
         {
           "pos": "Verb / い-adj (plain)",
-          "rule": "V/Aい (plain) + ので",
-          "note_en": "Attaches directly to plain forms.",
-          "note_vi": "Nối trực tiếp sau thể thường."
+          "rule": "V/Aい (plain, present/past/neg.) + ので",
+          "note_en": "Attaches directly to plain forms (e.g., 行くので, 行かないので, 暑かったので).",
+          "note_vi": "Nối trực tiếp sau thể thường hiện tại/quá khứ/phủ định (ví dụ: 行くので, 行かないので, 暑かったので)."
         },
         {
           "pos": "Noun / な-adj",
-          "rule": "N/Aな + なので",
-          "note_en": "Requires な in non-past affirmative.",
-          "note_vi": "Bắt buộc thêm な ở khẳng định hiện tại."
+          "rule": "N/Aな + なので (non-past aff.) ／ ではないので・だったので・ではなかったので",
+          "note_en": "Requires な in non-past affirmative; past/negative use plain forms directly.",
+          "note_vi": "Bắt buộc thêm な ở khẳng định hiện tại; quá khứ/phủ định dùng trực tiếp thể thường."
+        },
+        {
+          "pos": "Polite style (formal)",
+          "rule": "Vますので ／ N・Aな ですので",
+          "note_en": "Polite forms before ので are possible in formal business emails and announcements.",
+          "note_vi": "Dạng lịch sự trước ので có thể dùng trong email công việc và thông báo trang trọng."
         }
       ],
       "explanation_en": "Gives a factual, objective, or softened reason. Preferred over 〜から when making excuses, explaining politely, or asking permission.",
@@ -515,7 +551,7 @@
       "revision": {
         "version": "0.1.0",
         "updated_at": "2027-01-02",
-        "notes": "Initial v0.1.0 original authoring."
+        "notes": "v0.1.0 QA: expanded formations to cover past/negative plain forms and polite formal style."
       },
       "future_card_slots": {
         "cloze_prompt_ja": "時間がない＿＿、急ぎましょう。",

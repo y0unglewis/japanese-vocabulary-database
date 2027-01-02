@@ -1,11 +1,11 @@
 item_id	grammar_id	lesson	severity	category	status	summary
-GRQ-001	oe-grm-165	35	medium	meta_comparison	open	Review whether と/ば/なら/たら selector should be a separate summary note or folded into contrast notes of oe-grm-110/115/160/163.
-GRQ-002	oe-grm-227	50	medium	meta_comparison	open	Review whether 尊敬語 vs 謙譲語 selector should be a standalone card or folded into L49-L50 contrast notes.
-GRQ-003	oe-grm-001	1	high	human_linguistic_qa	open	Pilot L01-L05 (27 notes) authored independently by AI; requires owner/human linguistic QA before v1.0.0.
-GRQ-004	oe-grm-072	15	high	human_linguistic_qa	open	QA fixture (6 representative later N5/N4 notes) authored independently by AI; verify accuracy before promoting to study decks in v0.2.0/v0.3.0.
+GRQ-001	oe-grm-165	35	medium	meta_comparison	deferred_to_v0.3.0	Provisional mapping retained: 〜と／〜ば／〜なら／〜たら selector is pedagogically valuable as a synthesis card after L35, but overlaps oe-grm-110/115/160/163. Keep as provisional_meta_review; decide standalone vs folded contrast note during v0.3.0 L35 authoring.
+GRQ-002	oe-grm-227	50	medium	meta_comparison	deferred_to_v0.3.0	Provisional mapping retained: 尊敬語と謙譲語の区別 is a useful decision guide across L49-L50, not a standalone grammatical construction. Keep as provisional_meta_review; decide standalone summary card vs L49/L50 contrast notes during v0.3.0 L50 authoring.
+GRQ-003	oe-grm-001	1	high	human_linguistic_qa	ai_reviewed_pending_owner	Pilot L01-L05 (27 notes) underwent AI linguistic QA on 2027-01-02 (17 remediations applied; see LINGUISTIC_REVIEW_v0.1.0.md). Native/human owner review still required before v1.0.0.
+GRQ-004	oe-grm-072	15	high	human_linguistic_qa	ai_reviewed_pending_owner	QA fixture (6 representative later N5/N4 notes) underwent AI linguistic QA on 2027-01-02 (5 remediations applied; see LINGUISTIC_REVIEW_v0.1.0.md). Human verification still required before promoting to study decks in v0.2.0/v0.3.0.
 GRQ-005	oe-grm-020	4	medium	contrast_audit	open	Ensure clear cross-lesson contrast links for に vs で across L04, L05, L06, L07, L10 as v0.2.0 progresses.
 GRQ-006	oe-grm-049	9	medium	contrast_audit	open	Verify から (L09) vs ので (L39) cross-level contrast stays aligned when L06-L10 and L36-L40 batches are authored.
 GRQ-007	oe-grm-112	24	medium	contrast_audit	open	Verify giving/receiving cluster (L07, L24, L41) distinguishes speaker perspective consistently without duplicate cards.
 GRQ-008	oe-grm-132	29	medium	contrast_audit	open	Verify transitive/intransitive + ている (L14, L15, L29, L30) clearly separates progressive, resultant state, and てある.
 GRQ-009	oe-grm-001	1	low	device_qa	open	Real-device rendering check on Anki Desktop and AnkiDroid (offline mode, furigana ruby alignment, mobile scrolling) pending.
-GRQ-010	oe-grm-001	1	low	anki_backend_qa	open	Run live Anki backend import/update test (individual lessons followed by full pilot) when Anki Python package is available.
+GRQ-010	oe-grm-001	1	low	anki_backend_qa	verified_26.11	Verified live Anki 26.11 backend import, repeated import, lesson-to-full-deck upgrade with review history, and N5/N4 vocabulary isolation (see test_results_v0.1.0_anki_backend.txt).

@@ -242,6 +242,11 @@ def validate_entries(
                 if not ex.get(col, "").strip():
                     errors.append(f"[{dataset_name}] {gid}: example[{idx}] missing {col}")
 
+        for idx, m in enumerate(e.get("common_mistakes", [])):
+            wrong = m.get("wrong_ja", "")
+            if re.search(r"[（(][^）)]*[A-Za-z][^）)]*[）)]", wrong):
+                errors.append(f"[{dataset_name}] {gid}: common_mistakes[{idx}].wrong_ja contains ASCII meta-text: {wrong!r}")
+
         for ref_list_name in ("related_grammar_ids", "contrasting_grammar_ids"):
             for ref_id in e.get(ref_list_name, []):
                 if ref_id not in inv_lookup:

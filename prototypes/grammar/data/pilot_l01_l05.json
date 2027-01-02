@@ -42,10 +42,10 @@
       "contrast_notes_vi": "は nêu chủ đề đã biết ('Nói về N₁ thì...'). Từ Bài 9–10 trở đi, が đánh dấu thông tin mới hoặc trọng tâm (sở thích, tồn tại).",
       "common_mistakes": [
         {
-          "wrong_ja": "私 は エンジニア じゃです。",
+          "wrong_ja": "私わエンジニアです。",
           "correct_ja": "私はエンジニアです。",
-          "note_en": "Do not stack じゃ with です.",
-          "note_vi": "Không ghép じゃ vào câu khẳng định です."
+          "note_en": "Write the topic particle as は, even though it is pronounced 'wa' (わ).",
+          "note_vi": "Trợ từ chủ đề phải viết là は dù đọc là 'wa' (わ)."
         }
       ],
       "examples": [
@@ -85,10 +85,10 @@
       "revision": {
         "version": "0.1.0",
         "updated_at": "2027-01-02",
-        "notes": "Initial v0.1.0 original authoring."
+        "notes": "v0.1.0 QA: replaced unrealistic mistake example; aligned cloze slot with production prompt."
       },
       "future_card_slots": {
-        "cloze_prompt_ja": "私はエンジニア＿＿。",
+        "cloze_prompt_ja": "私はデザイナー＿＿。",
         "production_prompt_en": "Say politely that you are a designer.",
         "production_prompt_vi": "Hãy nói lịch sự rằng bạn là nhà thiết kế."
       }
@@ -136,10 +136,10 @@
       "contrast_notes_vi": "Dùng じゃありません cho hiện tại/thói quen; dùng じゃありませんでした (Bài 12) cho quá khứ.",
       "common_mistakes": [
         {
-          "wrong_ja": "私は先生じゃないでした。",
+          "wrong_ja": "私は先生ありません。",
           "correct_ja": "私は先生じゃありません。",
-          "note_en": "Keep present negative as じゃありません.",
-          "note_vi": "Phủ định hiện tại dùng じゃありません, không trộn quá khứ."
+          "note_en": "Do not omit じゃ (or では) before ありません when negating a noun.",
+          "note_vi": "Không được bỏ じゃ (hoặc では) trước ありません khi phủ định danh từ."
         }
       ],
       "examples": [
@@ -173,7 +173,7 @@
       "revision": {
         "version": "0.1.0",
         "updated_at": "2027-01-02",
-        "notes": "Initial v0.1.0 original authoring."
+        "notes": "v0.1.0 QA: replaced mistake example with realistic omitted-じゃ error."
       },
       "future_card_slots": {
         "cloze_prompt_ja": "佐藤さんは医者＿＿。",
@@ -218,10 +218,10 @@
       "contrast_notes_vi": "Câu hỏi lịch sự luôn có か. Câu hỏi thân mật (Bài 20) thường lược か và chỉ lên giọng.",
       "common_mistakes": [
         {
-          "wrong_ja": "あなたは学生です。",
-          "correct_ja": "あなたは学生ですか。",
-          "note_en": "Add か to form a neutral polite question.",
-          "note_vi": "Cần thêm か để tạo câu hỏi lịch sự rõ ràng."
+          "wrong_ja": "これは本ですですか。",
+          "correct_ja": "これは本ですか。",
+          "note_en": "Attach か once directly after です; do not double です.",
+          "note_vi": "Chỉ gắn か một lần sau です, không lặp lại です."
         }
       ],
       "examples": [
@@ -255,7 +255,7 @@
       "revision": {
         "version": "0.1.0",
         "updated_at": "2027-01-02",
-        "notes": "Initial v0.1.0 original authoring."
+        "notes": "v0.1.0 QA: replaced mistake example with unambiguous doubled-です error."
       },
       "future_card_slots": {
         "cloze_prompt_ja": "あなたはデザイナー＿＿。",
@@ -394,9 +394,9 @@
           "audio": ""
         },
         {
-          "ja": "このかばんも軽いです。",
-          "en": "This bag is light too.",
-          "vi": "Cái túi này cũng nhẹ.",
+          "ja": "リンさんも大学生です。",
+          "en": "Linh is also a university student.",
+          "vi": "Bạn Linh cũng là sinh viên đại học.",
           "audio": ""
         }
       ],
@@ -417,7 +417,7 @@
       "revision": {
         "version": "0.1.0",
         "updated_at": "2027-01-02",
-        "notes": "Initial v0.1.0 original authoring."
+        "notes": "v0.1.0 QA: replaced L08 い-adjective example with level-appropriate L01 sentence."
       },
       "future_card_slots": {
         "cloze_prompt_ja": "兄は学生です。妹＿＿学生です。",
@@ -454,8 +454,8 @@
       "explanation_vi": "Dùng để nói hoặc hỏi tuổi. 何歳 là lịch sự thông thường, còn おいくつ lịch sự và nhẹ nhàng hơn khi hỏi người lớn tuổi.",
       "usage_conditions_en": "Use when asking ages politely or introducing yourself or family members.",
       "usage_conditions_vi": "Dùng khi giới thiệu tuổi của bản thân hoặc người thân.",
-      "restrictions_en": "Remember はたち for 20 years old (not にじゅっさい in natural speech) and avoid asking age unnecessarily to strangers.",
-      "restrictions_vi": "Nhớ đọc 20歳 là はたち; tránh hỏi tuổi người lạ nếu không cần thiết.",
+      "restrictions_en": "Use はたち (traditional/preferred) for 20 years old (にじゅうさい also occurs in modern speech), and avoid asking age unnecessarily to strangers.",
+      "restrictions_vi": "Dùng はたち (truyền thống/ưu tiên) cho 20 tuổi (にじゅうさい cũng xuất hiện trong giao tiếp hiện đại); tránh hỏi tuổi người lạ nếu không cần thiết.",
       "register": "polite",
       "related_grammar_ids": [
         "oe-grm-016",
@@ -466,10 +466,10 @@
       "contrast_notes_vi": "Thuộc nhóm lượng từ nền tảng N5 cùng với 円 (Bài 3) và 時/分 (Bài 4).",
       "common_mistakes": [
         {
-          "wrong_ja": "私は二十歳（にじゅうさい）です。",
-          "correct_ja": "私は二十歳（はたち）です。",
-          "note_en": "Use はたち for age 20.",
-          "note_vi": "Tuổi 20 tự nhiên đọc là はたち."
+          "wrong_ja": "一歳（いちさい）です。",
+          "correct_ja": "一歳（いっさい）です。",
+          "note_en": "Read 1歳 with the contracted sound いっさい, not いちさい.",
+          "note_vi": "Đọc 1歳 là いっさい (biến âm), không đọc いちさい."
         }
       ],
       "examples": [
@@ -503,7 +503,7 @@
       "revision": {
         "version": "0.1.0",
         "updated_at": "2027-01-02",
-        "notes": "Initial v0.1.0 original authoring."
+        "notes": "v0.1.0 QA: updated mistake to genuinely incorrect 1歳 reading; nuanced はたち vs にじゅうさい."
       },
       "future_card_slots": {
         "cloze_prompt_ja": "娘は今年十＿＿です。",
@@ -643,9 +643,9 @@
           "audio": ""
         },
         {
-          "ja": "その辞書を少し見せてください。",
-          "en": "Please let me look at that dictionary briefly.",
-          "vi": "Cho tôi xem cuốn từ điển đó một chút nhé.",
+          "ja": "その辞書は佐藤さんのです。",
+          "en": "That dictionary is Sato's.",
+          "vi": "Cuốn từ điển đó là của anh Sato.",
           "audio": ""
         }
       ],
@@ -666,7 +666,7 @@
       "revision": {
         "version": "0.1.0",
         "updated_at": "2027-01-02",
-        "notes": "Initial v0.1.0 original authoring."
+        "notes": "v0.1.0 QA: replaced L14 〜てください example with level-appropriate L02 sentence."
       },
       "future_card_slots": {
         "cloze_prompt_ja": "＿＿時計は日本製です。",
@@ -805,9 +805,9 @@
           "audio": ""
         },
         {
-          "ja": "土曜日に料理の教室があります。",
-          "en": "There is a cooking class on Saturday.",
-          "vi": "Thứ Bảy có lớp học nấu ăn.",
+          "ja": "これは旅行の雑誌です。",
+          "en": "This is a travel magazine.",
+          "vi": "Đây là tạp chí du lịch.",
           "audio": ""
         }
       ],
@@ -828,7 +828,7 @@
       "revision": {
         "version": "0.1.0",
         "updated_at": "2027-01-02",
-        "notes": "Initial v0.1.0 original authoring."
+        "notes": "v0.1.0 QA: replaced L10 があります example with level-appropriate L02 sentence."
       },
       "future_card_slots": {
         "cloze_prompt_ja": "これは科学＿＿雑誌です。",
@@ -977,9 +977,9 @@
           "audio": ""
         },
         {
-          "ja": "あそこに自動販売機があります。",
-          "en": "There is a vending machine over there.",
-          "vi": "Đằng kia có máy bán hàng tự động.",
+          "ja": "あそこは駅の売店です。",
+          "en": "Over there is the station kiosk.",
+          "vi": "Đằng kia là quầy bán hàng ở ga.",
           "audio": ""
         }
       ],
@@ -1000,7 +1000,7 @@
       "revision": {
         "version": "0.1.0",
         "updated_at": "2027-01-02",
-        "notes": "Initial v0.1.0 original authoring."
+        "notes": "v0.1.0 QA: replaced L10 があります example with level-appropriate L03 sentence."
       },
       "future_card_slots": {
         "cloze_prompt_ja": "＿＿は受付です。",
@@ -1127,10 +1127,10 @@
       "contrast_notes_vi": "Nên dùng どちら thay cho どこ khi hỏi lịch sự về quê quán hay công ty.",
       "common_mistakes": [
         {
-          "wrong_ja": "お国はどこですか（to a client）。",
+          "wrong_ja": "お国はどこですか。",
           "correct_ja": "お国はどちらですか。",
-          "note_en": "どちら sounds noticeably more polite with clients.",
-          "note_vi": "どちら lịch sự hơn hẳn khi nói với khách."
+          "note_en": "When speaking to a client or elder, prefer どちら over どこ.",
+          "note_vi": "Khi nói với khách hàng hoặc người lớn tuổi, nên dùng どちら thay cho どこ."
         }
       ],
       "examples": [
@@ -1164,7 +1164,7 @@
       "revision": {
         "version": "0.1.0",
         "updated_at": "2027-01-02",
-        "notes": "Initial v0.1.0 original authoring."
+        "notes": "v0.1.0 QA: removed English parenthetical from wrong_ja."
       },
       "future_card_slots": {
         "cloze_prompt_ja": "受付は＿＿です。",
@@ -1208,10 +1208,10 @@
       "contrast_notes_vi": "Cùng cấu trúc の như Bài 1–2; ngữ cảnh cho biết quan hệ là xuất xứ/hãng.",
       "common_mistakes": [
         {
-          "wrong_ja": "このカメラは何のカメラですか（for brand）。",
+          "wrong_ja": "このカメラは何のカメラですか。",
           "correct_ja": "このカメラはどこのカメラですか。",
-          "note_en": "Use どこの when asking for country or maker.",
-          "note_vi": "Dùng どこの khi hỏi hãng hoặc nước sản xuất."
+          "note_en": "Use どこの (not 何の) when asking for a product's country or brand.",
+          "note_vi": "Dùng どこの (không dùng 何の) khi hỏi nước sản xuất hoặc thương hiệu."
         }
       ],
       "examples": [
@@ -1245,7 +1245,7 @@
       "revision": {
         "version": "0.1.0",
         "updated_at": "2027-01-02",
-        "notes": "Initial v0.1.0 original authoring."
+        "notes": "v0.1.0 QA: removed English parenthetical from wrong_ja."
       },
       "future_card_slots": {
         "cloze_prompt_ja": "これはイタリア＿＿ワインです。",
@@ -1436,7 +1436,7 @@
       "front_label_ja": "",
       "reading_ja": "なんようびですか",
       "meaning_en": "What day of the week is it?",
-      "meaning_vi": "Hôm nay là thứ mấy?",
+      "meaning_vi": "Thứ mấy? / Vào thứ mấy?",
       "formations": [
         {
           "pos": "Question",
@@ -1504,7 +1504,7 @@
       "revision": {
         "version": "0.1.0",
         "updated_at": "2027-01-02",
-        "notes": "Initial v0.1.0 original authoring."
+        "notes": "v0.1.0 QA: generalized meaning_vi to match pattern beyond 'today'."
       },
       "future_card_slots": {
         "cloze_prompt_ja": "明日は＿＿ですか。",
@@ -1721,10 +1721,10 @@
       "contrast_notes_vi": "Vます dùng cho thói quen/tương lai; Vました dùng cho quá khứ; Vています dùng cho hành động đang diễn ra.",
       "common_mistakes": [
         {
-          "wrong_ja": "私は毎晩テレビを見ました（for habit）。",
+          "wrong_ja": "私は毎晩テレビを見ました。",
           "correct_ja": "私は毎晩テレビを見ます。",
-          "note_en": "Use ます for ongoing habits, not ました.",
-          "note_vi": "Thói quen hiện tại dùng ます, không dùng ました."
+          "note_en": "For a current habit (毎晩), use non-past ます instead of past ました.",
+          "note_vi": "Với thói quen hiện tại (毎晩), dùng thể hiện tại ます thay vì quá khứ ました."
         }
       ],
       "examples": [
@@ -1735,9 +1735,9 @@
           "audio": ""
         },
         {
-          "ja": "平日はあまりゲームをしません。",
-          "en": "I don't play games much on weekdays.",
-          "vi": "Ngày thường tôi ít chơi game.",
+          "ja": "夜はコーヒーを飲みません。",
+          "en": "I don't drink coffee at night.",
+          "vi": "Buổi tối tôi không uống cà phê.",
           "audio": ""
         }
       ],
@@ -1758,7 +1758,7 @@
       "revision": {
         "version": "0.1.0",
         "updated_at": "2027-01-02",
-        "notes": "Initial v0.1.0 original authoring."
+        "notes": "v0.1.0 QA: removed English parenthetical from wrong_ja; replaced L08 あまり〜ない example with L04 sentence."
       },
       "future_card_slots": {
         "cloze_prompt_ja": "明日、友達に会い＿＿。",
@@ -1823,9 +1823,9 @@
           "audio": ""
         },
         {
-          "ja": "雨だったので、散歩しませんでした。",
-          "en": "Because it rained, I didn't go for a walk.",
-          "vi": "Vì trời mưa nên tôi đã không đi dạo.",
+          "ja": "昨日は残業しませんでした。",
+          "en": "I didn't work overtime yesterday.",
+          "vi": "Hôm qua tôi đã không tăng ca.",
           "audio": ""
         }
       ],
@@ -1846,7 +1846,7 @@
       "revision": {
         "version": "0.1.0",
         "updated_at": "2027-01-02",
-        "notes": "Initial v0.1.0 original authoring."
+        "notes": "v0.1.0 QA: replaced L39 〜ので example with level-appropriate L04 sentence."
       },
       "future_card_slots": {
         "cloze_prompt_ja": "今朝はパンを食べ＿＿。",
@@ -1900,9 +1900,15 @@
       ],
       "examples": [
         {
-          "ja": "来月、大阪へ出張します。",
-          "en": "Next month I am going on a business trip to Osaka.",
-          "vi": "Tháng sau tôi đi công tác ở Osaka.",
+          "ja": "来月、大阪へ行きます。",
+          "en": "I will go to Osaka next month.",
+          "vi": "Tháng sau tôi sẽ đi Osaka.",
+          "audio": ""
+        },
+        {
+          "ja": "先月、日本へ来ました。",
+          "en": "I came to Japan last month.",
+          "vi": "Tháng trước tôi đã đến Nhật.",
           "audio": ""
         },
         {
@@ -1929,7 +1935,7 @@
       "revision": {
         "version": "0.1.0",
         "updated_at": "2027-01-02",
-        "notes": "Initial v0.1.0 original authoring."
+        "notes": "v0.1.0 QA: simplified verb to 行く and added 来る example so all three pattern verbs appear."
       },
       "future_card_slots": {
         "cloze_prompt_ja": "日曜日に公園＿＿行きます。",
@@ -1989,8 +1995,8 @@
       ],
       "examples": [
         {
-          "ja": "毎日、自転車で大学へ通います。",
-          "en": "I commute to university by bicycle every day.",
+          "ja": "毎日、自転車で大学へ行きます。",
+          "en": "I go to university by bicycle every day.",
           "vi": "Mỗi ngày tôi đi học đại học bằng xe đạp.",
           "audio": ""
         },
@@ -2018,7 +2024,7 @@
       "revision": {
         "version": "0.1.0",
         "updated_at": "2027-01-02",
-        "notes": "Initial v0.1.0 original authoring."
+        "notes": "v0.1.0 QA: replaced L28 verb 通います with level-appropriate L05 行く."
       },
       "future_card_slots": {
         "cloze_prompt_ja": "地下鉄＿＿会社へ行きます。",
@@ -2077,15 +2083,21 @@
       ],
       "examples": [
         {
-          "ja": "週末、同僚と山に登りました。",
-          "en": "I climbed a mountain with a coworker on the weekend.",
-          "vi": "Cuối tuần tôi đã leo núi cùng đồng nghiệp.",
+          "ja": "週末、友達と京都へ行きました。",
+          "en": "I went to Kyoto with a friend on the weekend.",
+          "vi": "Cuối tuần tôi đã đi Kyoto cùng bạn.",
+          "audio": ""
+        },
+        {
+          "ja": "来月、家族と海へ行きます。",
+          "en": "Next month I am going to the beach with my family.",
+          "vi": "Tháng sau tôi sẽ đi biển cùng gia đình.",
           "audio": ""
         },
         {
           "ja": "昨日は一人で夕食を作りました。",
-          "en": "Yesterday I cooked dinner by myself.",
-          "vi": "Hôm qua tôi tự nấu bữa tối một mình.",
+          "en": "Yesterday I cooked dinner by myself (alone exception: 一人で).",
+          "vi": "Hôm qua tôi tự nấu bữa tối một mình (ngoại lệ 一人で).",
           "audio": ""
         }
       ],
@@ -2106,7 +2118,7 @@
       "revision": {
         "version": "0.1.0",
         "updated_at": "2027-01-02",
-        "notes": "Initial v0.1.0 original authoring."
+        "notes": "v0.1.0 QA: ensured two primary 人 + と examples before keeping 一人で exception as example 3."
       },
       "future_card_slots": {
         "cloze_prompt_ja": "家族＿＿旅行に行きます。",
@@ -2165,9 +2177,9 @@
           "audio": ""
         },
         {
-          "ja": "疲れたので、今日はどこへも出かけません。",
-          "en": "I'm tired, so I'm not going out anywhere today.",
-          "vi": "Vì mệt nên hôm nay tôi không ra ngoài đâu cả.",
+          "ja": "休みの日はどこへも行きません。",
+          "en": "I don't go anywhere on my days off.",
+          "vi": "Ngày nghỉ tôi không đi đâu cả.",
           "audio": ""
         }
       ],
@@ -2188,7 +2200,7 @@
       "revision": {
         "version": "0.1.0",
         "updated_at": "2027-01-02",
-        "notes": "Initial v0.1.0 original authoring."
+        "notes": "v0.1.0 QA: replaced L39 〜ので example with level-appropriate L05 sentence."
       },
       "future_card_slots": {
         "cloze_prompt_ja": "週末は＿＿行きません。",
