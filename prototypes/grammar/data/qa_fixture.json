@@ -1,97 +1,9 @@
 {
-  "version": "0.1.0",
+  "version": "0.2.0",
   "scope": "Representative later N5/N4 QA fixture (separate from L01-L05 study pilot)",
   "editorial_note": "Kept separate from accepted L01-L05 pilot decks until v0.2.0/v0.3.0 batch authoring and human QA.",
-  "count": 6,
+  "count": 5,
   "entries": [
-    {
-      "grammar_id": "oe-grm-072",
-      "guid": "2Bb[Te+$Vk",
-      "jlpt_estimate": "N5",
-      "minna_lesson": 15,
-      "secondary_lessons": [],
-      "pattern_ja": "〜てもいいですか",
-      "front_label_ja": "",
-      "reading_ja": "〜てもいいですか",
-      "meaning_en": "May I ...? / Is it okay to ...?",
-      "meaning_vi": "Tôi làm ... được không? (xin phép)",
-      "formations": [
-        {
-          "pos": "Verb て-form",
-          "rule": "Vて + もいいですか",
-          "note_en": "Ask permission politely.",
-          "note_vi": "Xin phép lịch sự."
-        },
-        {
-          "pos": "Permission reply",
-          "rule": "はい、〜てもいいです / いいですよ",
-          "note_en": "Grant permission.",
-          "note_vi": "Cho phép."
-        }
-      ],
-      "explanation_en": "Asks whether an action is permitted. Also works with な-adjectives/nouns (〜でもいい) in broader use.",
-      "explanation_vi": "Dùng để xin phép thực hiện một hành động một cách lịch sự.",
-      "usage_conditions_en": "Use in classrooms, offices, public spaces, or homes when checking if an action is allowed.",
-      "usage_conditions_vi": "Dùng ở lớp học, công sở, nơi công cộng hoặc ở nhà khi cần hỏi có được phép làm gì không.",
-      "restrictions_en": "To refuse permission politely, avoid a blunt 〜てはいけません to superiors — soften with 〜ちょっと (e.g., ここは少し困ります).",
-      "restrictions_vi": "Khi từ chối người trên, tránh nói thẳng 〜てはいけません; nên nói giảm nhẹ.",
-      "register": "polite",
-      "related_grammar_ids": [
-        "oe-grm-068",
-        "oe-grm-069"
-      ],
-      "contrasting_grammar_ids": [
-        "oe-grm-073"
-      ],
-      "contrast_notes_en": "〜てもいい asks/gives permission; 〜てはいけません (L15) states prohibition ('must not').",
-      "contrast_notes_vi": "〜てもいい xin/cho phép; 〜てはいけません (Bài 15) chỉ sự cấm đoán ('không được phép').",
-      "common_mistakes": [
-        {
-          "wrong_ja": "ここに座ってももいいですか。",
-          "correct_ja": "ここに座ってもいいですか。",
-          "note_en": "Do not double も.",
-          "note_vi": "Không lặp đôi も."
-        }
-      ],
-      "examples": [
-        {
-          "ja": "この資料を写真に撮ってもいいですか。",
-          "en": "May I take a photo of this document?",
-          "vi": "Tôi chụp ảnh tài liệu này được không?",
-          "audio": ""
-        },
-        {
-          "ja": "部屋が少し暑いので、窓を開けてもいいですか。",
-          "en": "Because the room is a bit warm, may I open the window?",
-          "vi": "Vì phòng hơi nóng nên tôi mở cửa sổ được không?",
-          "audio": ""
-        }
-      ],
-      "source_evidence": [
-        {
-          "source_id": "LOCAL_MASTER_GRAMMAR_227",
-          "locator": "B15",
-          "role": "curriculum_mapping"
-        },
-        {
-          "source_id": "OCEAN_EMBER_ORIGINAL_V010",
-          "locator": "oe-grm-072",
-          "role": "original_authoring"
-        }
-      ],
-      "attribution": "Independently authored original content for Ocean & Ember JLPT Grammar v0.1.0.",
-      "editorial_status": "qa_fixture_pending_human_qa",
-      "revision": {
-        "version": "0.1.0",
-        "updated_at": "2027-01-02",
-        "notes": "v0.1.0 QA: fixed unnatural subject '窓が少し暑い' to '部屋が少し暑いので、窓を開けてもいいですか。'."
-      },
-      "future_card_slots": {
-        "cloze_prompt_ja": "ここに名前を書い＿＿いいですか。",
-        "production_prompt_en": "Ask politely if you may write your name here.",
-        "production_prompt_vi": "Hãy hỏi lịch sự xem có thể viết tên ở đây không."
-      }
-    },
     {
       "grammar_id": "oe-grm-091",
       "guid": "JPM9?1::ik",
