@@ -1453,7 +1453,7 @@
       "explanation_vi": "Diễn tả sự biến đổi trạng thái tự nhiên hoặc dần dần bằng なります.",
       "usage_conditions_en": "Use for seasons, aging, language progress, career goals, or moods.",
       "usage_conditions_vi": "Dùng cho thời tiết, mùa màng, tiến bộ học tập, nghề nghiệp tương lai.",
-      "restrictions_en": "Watch いい → ようになります? No: いい → よくなります. Do not mix く and に.",
+      "restrictions_en": "Exception: いい → よくなります. Do not mix く (い-adjectives) and に (な-adjectives / nouns).",
       "restrictions_vi": "Ngoại lệ: いい → よくなります. Không nhầm く (tính từ い) với に (tính từ な / danh từ).",
       "register": "polite_and_plain",
       "related_grammar_ids": [

@@ -1,0 +1,1768 @@
+{
+  "version": "0.2.0",
+  "scope": "Minna no Nihongo Lessons 21-25 (N5 Batch 4 — completes all 118 N5 entries)",
+  "editorial_note": "21 independently authored original entries pending owner/human linguistic QA.",
+  "count": 21,
+  "entries": [
+    {
+      "grammar_id": "oe-grm-098",
+      "guid": ":O?DI0EE1e",
+      "jlpt_estimate": "N5",
+      "minna_lesson": 21,
+      "secondary_lessons": [],
+      "pattern_ja": "〜と思う",
+      "front_label_ja": "推量",
+      "reading_ja": "〜とおもう",
+      "meaning_en": "I think / guess that ... (conjecture)",
+      "meaning_vi": "tôi nghĩ / đoán rằng ... (suy đoán)",
+      "formations": [
+        {
+          "pos": "Plain clause",
+          "rule": "Plain form (keep だ for N/Aな) + と思います",
+          "note_en": "Example: 明日は雨だと思います, もう帰ったと思います.",
+          "note_vi": "Ví dụ: 明日は雨だと思います, もう帰ったと思います."
+        }
+      ],
+      "explanation_en": "Expresses a guess, expectation, or conjecture about facts, weather, or what someone might do.",
+      "explanation_vi": "Nêu suy đoán hoặc dự đoán về sự việc, thời tiết hoặc hành động của người khác.",
+      "usage_conditions_en": "Use when you are not 100% certain about a statement.",
+      "usage_conditions_vi": "Dùng khi không chắc chắn 100% về một thông tin.",
+      "restrictions_en": "ALWAYS keep だ after a noun or な-adjective in non-past affirmative before と (雨だと思います, NOT 雨と思います). For a third person's ongoing thought use と思っています.",
+      "restrictions_vi": "LUÔN giữ だ sau danh từ và tính từ な trước と (雨だと思います). Với suy nghĩ của người thứ ba dùng と思っています.",
+      "register": "polite_and_plain",
+      "related_grammar_ids": [
+        "oe-grm-099",
+        "oe-grm-100"
+      ],
+      "contrasting_grammar_ids": [
+        "oe-grm-099"
+      ],
+      "contrast_notes_en": "〜と思う [推量] = guess about a fact; 〜と思う [意見] = personal opinion/evaluation.",
+      "contrast_notes_vi": "〜と思う [推量] = suy đoán sự thật; 〜と思う [意見] = nêu ý kiến/đánh giá cá nhân.",
+      "common_mistakes": [
+        {
+          "wrong_ja": "明日は晴れと思います。",
+          "correct_ja": "明日は晴れだと思います。",
+          "note_en": "Keep だ after nouns and な-adjectives before と.",
+          "note_vi": "Giữ だ sau danh từ và tính từ な trước と."
+        }
+      ],
+      "examples": [
+        {
+          "ja": "午後は雪が降ると思います。",
+          "en": "I think it will snow this afternoon.",
+          "vi": "Tôi nghĩ buổi chiều trời sẽ có tuyết.",
+          "audio": ""
+        },
+        {
+          "ja": "佐藤さんはもう家を出たと思います。",
+          "en": "I think Sato has already left home.",
+          "vi": "Tôi đoán anh Sato đã rời nhà rồi.",
+          "audio": ""
+        }
+      ],
+      "source_evidence": [
+        {
+          "source_id": "LOCAL_MASTER_GRAMMAR_227",
+          "locator": "B21",
+          "role": "curriculum_mapping"
+        },
+        {
+          "source_id": "OCEAN_EMBER_ORIGINAL_V020",
+          "locator": "oe-grm-098",
+          "role": "original_authoring"
+        }
+      ],
+      "attribution": "Independently authored original content for Ocean & Ember JLPT Grammar v0.2.0.",
+      "editorial_status": "ai_authored_pending_human_qa",
+      "revision": {
+        "version": "0.2.0",
+        "updated_at": "2027-01-02",
+        "notes": "Initial v0.2.0 original authoring."
+      },
+      "future_card_slots": {
+        "cloze_prompt_ja": "来週は忙しい＿＿思います。",
+        "production_prompt_en": "Say 'I think next week will be busy.'",
+        "production_prompt_vi": "Hãy nói 'Tôi nghĩ tuần sau sẽ bận.'"
+      }
+    },
+    {
+      "grammar_id": "oe-grm-099",
+      "guid": "~!h;k)X{>P",
+      "jlpt_estimate": "N5",
+      "minna_lesson": 21,
+      "secondary_lessons": [],
+      "pattern_ja": "〜と思う",
+      "front_label_ja": "意見",
+      "reading_ja": "〜とおもう",
+      "meaning_en": "I think that ... (opinion / evaluation)",
+      "meaning_vi": "tôi nghĩ rằng ... (ý kiến, quan điểm)",
+      "formations": [
+        {
+          "pos": "Opinion",
+          "rule": "Plain form (keep だ for N/Aな) + と思います",
+          "note_en": "Ask opinions with 〜についてどう思いますか.",
+          "note_vi": "Hỏi ý kiến bằng 〜についてどう思いますか."
+        }
+      ],
+      "explanation_en": "States a personal opinion, value judgment, or recommendation.",
+      "explanation_vi": "Nêu quan điểm, đánh giá hoặc nhận xét cá nhân về một vấn đề.",
+      "usage_conditions_en": "Use when answering どう思いますか ('What do you think?').",
+      "usage_conditions_vi": "Dùng khi trả lời câu hỏi どう思いますか ('Bạn nghĩ sao?').",
+      "restrictions_en": "Do not add だ after い-adjectives before と (高いと思います, NOT 高いだと思います).",
+      "restrictions_vi": "Không thêm だ sau tính từ đuôi い trước と (高いと思います).",
+      "register": "polite_and_plain",
+      "related_grammar_ids": [
+        "oe-grm-098",
+        "oe-grm-102"
+      ],
+      "contrasting_grammar_ids": [
+        "oe-grm-098"
+      ],
+      "contrast_notes_en": "Same syntax as conjecture (oe-grm-098); context distinguishes opinion vs guess.",
+      "contrast_notes_vi": "Cùng cấu trúc với suy đoán (oe-grm-098); ngữ cảnh cho biết đây là ý kiến cá nhân.",
+      "common_mistakes": [
+        {
+          "wrong_ja": "この計画はいいだと思います。",
+          "correct_ja": "この計画はいいと思います。",
+          "note_en": "Never place だ after an い-adjective before と.",
+          "note_vi": "Không thêm だ sau tính từ い trước と."
+        }
+      ],
+      "examples": [
+        {
+          "ja": "この駅は本当に便利だと思います。",
+          "en": "I think this station is really convenient.",
+          "vi": "Tôi thấy nhà ga này thực sự tiện lợi.",
+          "audio": ""
+        },
+        {
+          "ja": "早起きは健康にいいと思います。",
+          "en": "I think waking up early is good for health.",
+          "vi": "Tôi nghĩ dậy sớm tốt cho sức khỏe.",
+          "audio": ""
+        }
+      ],
+      "source_evidence": [
+        {
+          "source_id": "LOCAL_MASTER_GRAMMAR_227",
+          "locator": "B21",
+          "role": "curriculum_mapping"
+        },
+        {
+          "source_id": "OCEAN_EMBER_ORIGINAL_V020",
+          "locator": "oe-grm-099",
+          "role": "original_authoring"
+        }
+      ],
+      "attribution": "Independently authored original content for Ocean & Ember JLPT Grammar v0.2.0.",
+      "editorial_status": "ai_authored_pending_human_qa",
+      "revision": {
+        "version": "0.2.0",
+        "updated_at": "2027-01-02",
+        "notes": "Initial v0.2.0 original authoring."
+      },
+      "future_card_slots": {
+        "cloze_prompt_ja": "日本の電車は静か＿＿思います。",
+        "production_prompt_en": "Say 'I think Japanese trains are quiet.'",
+        "production_prompt_vi": "Hãy nói 'Tôi nghĩ tàu điện Nhật yên tĩnh.'"
+      }
+    },
+    {
+      "grammar_id": "oe-grm-100",
+      "guid": "a7t?}/7K}h",
+      "jlpt_estimate": "N5",
+      "minna_lesson": 21,
+      "secondary_lessons": [],
+      "pattern_ja": "〜と言う",
+      "front_label_ja": "",
+      "reading_ja": "〜という",
+      "meaning_en": "say that ... (direct & indirect quotes)",
+      "meaning_vi": "nói rằng ... (trích dẫn trực tiếp / gián tiếp)",
+      "formations": [
+        {
+          "pos": "Direct quote",
+          "rule": "「Exact words」 + と言います／言いました",
+          "note_en": "Preserve polite form inside quotes.",
+          "note_vi": "Giữ nguyên lời gốc trong dấu ngoặc 「」."
+        },
+        {
+          "pos": "Indirect quote",
+          "rule": "Plain form (keep だ for N/Aな) + と言います／言いました",
+          "note_en": "Convert the reported content to plain form.",
+          "note_vi": "Đổi nội dung gián tiếp sang thể thường."
+        }
+      ],
+      "explanation_en": "Reports what someone said, either verbatim inside 「」 or indirectly using plain form + と.",
+      "explanation_vi": "Thuật lại lời nói của ai đó, trực tiếp trong dấu 「」 hoặc gián tiếp bằng thể thường + と.",
+      "usage_conditions_en": "Use for reporting messages, greetings, or instructions.",
+      "usage_conditions_vi": "Dùng khi truyền đạt lời nhắn, lời chào hoặc hướng dẫn.",
+      "restrictions_en": "For indirect quotes of nouns/な-adjectives, keep だ before と. Use 〜と言っていました (L33) for ongoing habitual quotes or messages just heard.",
+      "restrictions_vi": "Trong trích dẫn gián tiếp, giữ だ sau danh từ/tính từ な trước と.",
+      "register": "polite_and_plain",
+      "related_grammar_ids": [
+        "oe-grm-098",
+        "oe-grm-099"
+      ],
+      "contrasting_grammar_ids": [
+        "oe-grm-153"
+      ],
+      "contrast_notes_en": "Direct 「」 keeps the speaker's exact politeness; indirect converts to plain form.",
+      "contrast_notes_vi": "Trực tiếp giữ nguyên câu gốc; gián tiếp chuyển sang thể thường.",
+      "common_mistakes": [
+        {
+          "wrong_ja": "田中さんは明日来ますと言いました。",
+          "correct_ja": "田中さんは明日来ると言いました。／「明日来ます」と言いました。",
+          "note_en": "Convert to plain form (来る) for indirect quotes without 「」.",
+          "note_vi": "Khi không có dấu 「」, chuyển động từ sang thể thường (来る)."
+        }
+      ],
+      "examples": [
+        {
+          "ja": "寝る前に「おやすみなさい」と言います。",
+          "en": "I say 'Good night' before going to bed.",
+          "vi": "Trước khi ngủ tôi nói 'Chúc ngủ ngon'.",
+          "audio": ""
+        },
+        {
+          "ja": "母は来月遊びに来ると言いました。",
+          "en": "My mother said she will come to visit next month.",
+          "vi": "Mẹ tôi nói tháng sau sẽ sang chơi.",
+          "audio": ""
+        }
+      ],
+      "source_evidence": [
+        {
+          "source_id": "LOCAL_MASTER_GRAMMAR_227",
+          "locator": "B21",
+          "role": "curriculum_mapping"
+        },
+        {
+          "source_id": "OCEAN_EMBER_ORIGINAL_V020",
+          "locator": "oe-grm-100",
+          "role": "original_authoring"
+        }
+      ],
+      "attribution": "Independently authored original content for Ocean & Ember JLPT Grammar v0.2.0.",
+      "editorial_status": "ai_authored_pending_human_qa",
+      "revision": {
+        "version": "0.2.0",
+        "updated_at": "2027-01-02",
+        "notes": "Initial v0.2.0 original authoring."
+      },
+      "future_card_slots": {
+        "cloze_prompt_ja": "先生は来週テストがある＿＿言いました。",
+        "production_prompt_en": "Say the teacher said there is a test next week.",
+        "production_prompt_vi": "Hãy nói thầy giáo đã nói tuần sau có bài kiểm tra."
+      }
+    },
+    {
+      "grammar_id": "oe-grm-101",
+      "guid": "77&FqMb_0i",
+      "jlpt_estimate": "N5",
+      "minna_lesson": 21,
+      "secondary_lessons": [],
+      "pattern_ja": "〜でしょう？",
+      "front_label_ja": "確認",
+      "reading_ja": "〜でしょう？",
+      "meaning_en": "right? / isn't it? (seeking confirmation)",
+      "meaning_vi": "... phải không? / ... nhỉ? (xác nhận thông tin)",
+      "formations": [
+        {
+          "pos": "Confirmation",
+          "rule": "V/Aい (plain) + でしょう？ ／ N/Aな (no だ) + でしょう？",
+          "note_en": "Rising intonation asks the listener to agree.",
+          "note_vi": "Lên giọng cuối câu để mong người nghe đồng tình."
+        }
+      ],
+      "explanation_en": "Checks information or seeks agreement from the listener about something you expect they also know or agree with.",
+      "explanation_vi": "Hỏi xác nhận hoặc tìm sự đồng tình về điều mà người nói tin rằng người nghe cũng biết/đồng ý.",
+      "usage_conditions_en": "Use for confirming schedules, weather, or shared opinions.",
+      "usage_conditions_vi": "Dùng khi xác nhận lịch trình, thời tiết hoặc cảm nhận chung.",
+      "restrictions_en": "DROP だ after nouns and な-adjectives before でしょう (休みでしょう？, NOT 休みだでしょう？).",
+      "restrictions_vi": "BỎ だ sau danh từ và tính từ な trước でしょう.",
+      "register": "polite",
+      "related_grammar_ids": [
+        "oe-grm-098",
+        "oe-grm-146"
+      ],
+      "contrasting_grammar_ids": [
+        "oe-grm-146"
+      ],
+      "contrast_notes_en": "〜でしょう？ (rising tone, L21) seeks confirmation; 〜でしょう (falling tone, L32) expresses probability.",
+      "contrast_notes_vi": "〜でしょう？ (lên giọng, Bài 21) hỏi xác nhận; 〜でしょう (xuống giọng, Bài 32) dự đoán.",
+      "common_mistakes": [
+        {
+          "wrong_ja": "明日は休みだでしょう？",
+          "correct_ja": "明日は休みでしょう？",
+          "note_en": "Drop だ before でしょう after nouns and な-adjectives.",
+          "note_vi": "Bỏ だ trước でしょう sau danh từ và tính từ な."
+        }
+      ],
+      "examples": [
+        {
+          "ja": "あのお菓子、おいしいでしょう？",
+          "en": "Those sweets are delicious, right?",
+          "vi": "Bánh đó ngon lắm phải không?",
+          "audio": ""
+        },
+        {
+          "ja": "会議は三時からでしょう？",
+          "en": "The meeting starts at 3, right?",
+          "vi": "Cuộc họp bắt đầu lúc 3 giờ phải không?",
+          "audio": ""
+        }
+      ],
+      "source_evidence": [
+        {
+          "source_id": "LOCAL_MASTER_GRAMMAR_227",
+          "locator": "B21",
+          "role": "curriculum_mapping"
+        },
+        {
+          "source_id": "OCEAN_EMBER_ORIGINAL_V020",
+          "locator": "oe-grm-101",
+          "role": "original_authoring"
+        }
+      ],
+      "attribution": "Independently authored original content for Ocean & Ember JLPT Grammar v0.2.0.",
+      "editorial_status": "ai_authored_pending_human_qa",
+      "revision": {
+        "version": "0.2.0",
+        "updated_at": "2027-01-02",
+        "notes": "Initial v0.2.0 original authoring."
+      },
+      "future_card_slots": {
+        "cloze_prompt_ja": "この映画、おもしろい＿＿。",
+        "production_prompt_en": "Seek confirmation: 'This movie is interesting, right?'",
+        "production_prompt_vi": "Hãy hỏi xác nhận: 'Phim này hay nhỉ?'"
+      }
+    },
+    {
+      "grammar_id": "oe-grm-102",
+      "guid": "}c)md_%x8C",
+      "jlpt_estimate": "N5",
+      "minna_lesson": 21,
+      "secondary_lessons": [],
+      "pattern_ja": "N について",
+      "front_label_ja": "",
+      "reading_ja": "〜について",
+      "meaning_en": "about / regarding N",
+      "meaning_vi": "về / liên quan đến N",
+      "formations": [
+        {
+          "pos": "Topic of discussion",
+          "rule": "N + について + 話します／調べます／考えます／書きます",
+          "note_en": "Use N + についての + N₂ when modifying a noun.",
+          "note_vi": "Dùng N + についての + N₂ khi bổ nghĩa danh từ."
+        }
+      ],
+      "explanation_en": "Marks the topic or subject you are talking, writing, thinking, or researching about.",
+      "explanation_vi": "Đánh dấu chủ đề mà bạn đang nói, viết, suy nghĩ hoặc tìm hiểu về nó.",
+      "usage_conditions_en": "Use with verbs like 話す, 聞く, 調べる, 勉強する, 思う.",
+      "usage_conditions_vi": "Dùng với các động từ như 話す, 聞く, 調べる, 勉強する, 思う.",
+      "restrictions_en": "When modifying a noun directly, change について to についての (日本の文化についての本).",
+      "restrictions_vi": "Khi bổ nghĩa trực tiếp cho danh từ phía sau, thêm の thành についての.",
+      "register": "polite_and_plain",
+      "related_grammar_ids": [
+        "oe-grm-099"
+      ],
+      "contrasting_grammar_ids": [],
+      "contrast_notes_en": "Compare simple の (N₁ の N₂) vs について (focuses specifically on discussion/inquiry about N).",
+      "contrast_notes_vi": "So sánh の đơn giản với について (nhấn mạnh chủ đề bàn luận/nghiên cứu).",
+      "common_mistakes": [
+        {
+          "wrong_ja": "日本の料理について本を読みます。",
+          "correct_ja": "日本の料理についての本を読みます。",
+          "note_en": "Add の when について modifies a noun directly.",
+          "note_vi": "Thêm の thành についての khi bổ nghĩa trực tiếp cho danh từ."
+        }
+      ],
+      "examples": [
+        {
+          "ja": "明日のイベントについて少し話しましょう。",
+          "en": "Let's talk a little about tomorrow's event.",
+          "vi": "Chúng ta bàn một chút về sự kiện ngày mai nhé.",
+          "audio": ""
+        },
+        {
+          "ja": "日本の交通についてレポートを書きました。",
+          "en": "I wrote a report about Japanese transportation.",
+          "vi": "Tôi đã viết báo cáo về giao thông Nhật Bản.",
+          "audio": ""
+        }
+      ],
+      "source_evidence": [
+        {
+          "source_id": "LOCAL_MASTER_GRAMMAR_227",
+          "locator": "B21",
+          "role": "curriculum_mapping"
+        },
+        {
+          "source_id": "OCEAN_EMBER_ORIGINAL_V020",
+          "locator": "oe-grm-102",
+          "role": "original_authoring"
+        }
+      ],
+      "attribution": "Independently authored original content for Ocean & Ember JLPT Grammar v0.2.0.",
+      "editorial_status": "ai_authored_pending_human_qa",
+      "revision": {
+        "version": "0.2.0",
+        "updated_at": "2027-01-02",
+        "notes": "Initial v0.2.0 original authoring."
+      },
+      "future_card_slots": {
+        "cloze_prompt_ja": "新しい計画＿＿質問があります。",
+        "production_prompt_en": "Say you have a question about the new plan.",
+        "production_prompt_vi": "Hãy nói bạn có câu hỏi về kế hoạch mới."
+      }
+    },
+    {
+      "grammar_id": "oe-grm-103",
+      "guid": "6ZPN!!#1bL",
+      "jlpt_estimate": "N5",
+      "minna_lesson": 22,
+      "secondary_lessons": [],
+      "pattern_ja": "普通形 + N",
+      "front_label_ja": "修飾",
+      "reading_ja": "ふつうけい + N",
+      "meaning_en": "noun-modifying clause (relative clause)",
+      "meaning_vi": "mệnh đề bổ nghĩa danh từ",
+      "formations": [
+        {
+          "pos": "Verb / い-adj clause",
+          "rule": "Plain V / Aい + Noun",
+          "note_en": "Example: 昨日買った本, 私が住む町.",
+          "note_vi": "Ví dụ: 昨日買った本, 私が住む町."
+        },
+        {
+          "pos": "な-adj / Noun clause",
+          "rule": "Aな + な + N ／ N₁ + の + N₂",
+          "note_en": "Non-past affirmative uses な / の (past uses だった).",
+          "note_vi": "Hiện tại khẳng định dùng な / の (quá khứ dùng だった)."
+        }
+      ],
+      "explanation_en": "Places an entire plain-form clause directly BEFORE the noun it describes — Japanese has no separate 'who / which / that' relative pronoun.",
+      "explanation_vi": "Đặt cả một mệnh đề thể thường ngay TRƯỚC danh từ cần bổ nghĩa — tiếng Nhật không có đại từ quan hệ 'mà/người mà'.",
+      "usage_conditions_en": "Use to identify specific people, items, or places ('the book I bought yesterday').",
+      "usage_conditions_vi": "Dùng để xác định rõ người, đồ vật hoặc nơi chốn ('cuốn sách tôi mua hôm qua').",
+      "restrictions_en": "Never use polite ます/です inside a noun-modifying clause; always use plain form.",
+      "restrictions_vi": "Không dùng thể lịch sự ます/です bên trong mệnh đề bổ nghĩa danh từ; luôn dùng thể thường.",
+      "register": "polite_and_plain",
+      "related_grammar_ids": [
+        "oe-grm-104",
+        "oe-grm-105",
+        "oe-grm-106"
+      ],
+      "contrasting_grammar_ids": [],
+      "contrast_notes_en": "Foundation for L22 relative clauses and L23 〜とき.",
+      "contrast_notes_vi": "Nền tảng cho mệnh đề quan hệ (Bài 22) và 〜とき (Bài 23).",
+      "common_mistakes": [
+        {
+          "wrong_ja": "昨日買いました本です。",
+          "correct_ja": "昨日買った本です。",
+          "note_en": "Always use plain form (買った), not ます/ました, before a noun.",
+          "note_vi": "Luôn dùng thể thường (買った), không dùng ました trước danh từ."
+        }
+      ],
+      "examples": [
+        {
+          "ja": "これは私が先週撮った写真です。",
+          "en": "This is a photo I took last week.",
+          "vi": "Đây là bức ảnh tôi chụp tuần trước.",
+          "audio": ""
+        },
+        {
+          "ja": "あそこに立っている人は山田さんです。",
+          "en": "The person standing over there is Yamada.",
+          "vi": "Người đang đứng đằng kia là anh Yamada.",
+          "audio": ""
+        }
+      ],
+      "source_evidence": [
+        {
+          "source_id": "LOCAL_MASTER_GRAMMAR_227",
+          "locator": "B22",
+          "role": "curriculum_mapping"
+        },
+        {
+          "source_id": "OCEAN_EMBER_ORIGINAL_V020",
+          "locator": "oe-grm-103",
+          "role": "original_authoring"
+        }
+      ],
+      "attribution": "Independently authored original content for Ocean & Ember JLPT Grammar v0.2.0.",
+      "editorial_status": "ai_authored_pending_human_qa",
+      "revision": {
+        "version": "0.2.0",
+        "updated_at": "2027-01-02",
+        "notes": "Initial v0.2.0 original authoring."
+      },
+      "future_card_slots": {
+        "cloze_prompt_ja": "これは母が＿＿ケーキです。（作る・past）",
+        "production_prompt_en": "Modify ケーキ with plain past 作った.",
+        "production_prompt_vi": "Hãy bổ nghĩa ケーキ bằng thể quá khứ thường 作った."
+      }
+    },
+    {
+      "grammar_id": "oe-grm-104",
+      "guid": "+fC05uVc$u",
+      "jlpt_estimate": "N5",
+      "minna_lesson": 22,
+      "secondary_lessons": [],
+      "pattern_ja": "普通形 + N は 〜",
+      "front_label_ja": "",
+      "reading_ja": "ふつうけい + N は 〜",
+      "meaning_en": "using a modified noun phrase as the topic",
+      "meaning_vi": "lấy cụm danh từ có mệnh đề bổ nghĩa làm chủ đề",
+      "formations": [
+        {
+          "pos": "Topic noun phrase",
+          "rule": "[Plain clause + N] + は + Predicate",
+          "note_en": "Treat the whole bracketed clause + N as one single noun.",
+          "note_vi": "Coi cả cụm [mệnh đề + N] là một danh từ duy nhất trước は."
+        }
+      ],
+      "explanation_en": "Places a noun-modifying clause plus its head noun into the topic slot marked by は.",
+      "explanation_vi": "Đưa toàn bộ cụm danh từ được bổ nghĩa vào vị trí chủ đề (trước は) của câu chính.",
+      "usage_conditions_en": "Use when commenting on, locating, or evaluating a specifically described item/person.",
+      "usage_conditions_vi": "Dùng khi nhận xét, hỏi vị trí hoặc đánh giá một người/vật cụ thể.",
+      "restrictions_en": "Do not split the clause away from its noun with a stray は.",
+      "restrictions_vi": "Không tách mệnh đề bổ nghĩa ra khỏi danh từ chính bằng trợ từ は lạc chỗ.",
+      "register": "polite_and_plain",
+      "related_grammar_ids": [
+        "oe-grm-103",
+        "oe-grm-105"
+      ],
+      "contrasting_grammar_ids": [],
+      "contrast_notes_en": "Keep the main sentence's は right after the head noun N.",
+      "contrast_notes_vi": "Đặt trợ từ は của câu chính ngay sau danh từ trung tâm N.",
+      "common_mistakes": [
+        {
+          "wrong_ja": "私が昨日は買った本はおもしろいです。",
+          "correct_ja": "私が昨日買った本はおもしろいです。",
+          "note_en": "Inside the modifier clause, use が (not は) for the subject.",
+          "note_vi": "Trong mệnh đề bổ nghĩa, dùng が (không dùng は) cho chủ ngữ."
+        }
+      ],
+      "examples": [
+        {
+          "ja": "昨日駅で買ったパンはおいしかったです。",
+          "en": "The bread I bought at the station yesterday was delicious.",
+          "vi": "Bánh mì tôi mua ở ga hôm qua ngon lắm.",
+          "audio": ""
+        },
+        {
+          "ja": "今朝届いたメールはまだ読んでいません。",
+          "en": "I haven't read the email that arrived this morning yet.",
+          "vi": "Email tới sáng nay tôi vẫn chưa đọc.",
+          "audio": ""
+        }
+      ],
+      "source_evidence": [
+        {
+          "source_id": "LOCAL_MASTER_GRAMMAR_227",
+          "locator": "B22",
+          "role": "curriculum_mapping"
+        },
+        {
+          "source_id": "OCEAN_EMBER_ORIGINAL_V020",
+          "locator": "oe-grm-104",
+          "role": "original_authoring"
+        }
+      ],
+      "attribution": "Independently authored original content for Ocean & Ember JLPT Grammar v0.2.0.",
+      "editorial_status": "ai_authored_pending_human_qa",
+      "revision": {
+        "version": "0.2.0",
+        "updated_at": "2027-01-02",
+        "notes": "Initial v0.2.0 original authoring."
+      },
+      "future_card_slots": {
+        "cloze_prompt_ja": "父が作っ＿＿料理はいつもおいしいです。",
+        "production_prompt_en": "Complete the modified topic noun phrase.",
+        "production_prompt_vi": "Hãy hoàn thiện cụm chủ đề có mệnh đề bổ nghĩa."
+      }
+    },
+    {
+      "grammar_id": "oe-grm-105",
+      "guid": "s0s$WoV${m",
+      "jlpt_estimate": "N5",
+      "minna_lesson": 22,
+      "secondary_lessons": [],
+      "pattern_ja": "連体修飾節（が）",
+      "front_label_ja": "",
+      "reading_ja": "れんたいしゅうしょくせつ（が）",
+      "meaning_en": "subject particle が inside modifying clauses",
+      "meaning_vi": "chủ ngữ trong mệnh đề bổ nghĩa dùng が",
+      "formations": [
+        {
+          "pos": "Clause subject",
+          "rule": "[Sub-subject + が + Plain V] + N",
+          "note_en": "Example: ミラーさんが住んでいた家.",
+          "note_vi": "Ví dụ: ミラーさんが住んでいた家."
+        }
+      ],
+      "explanation_en": "Marks the subject inside a noun-modifying clause with が (never は), keeping は reserved for the outer main sentence.",
+      "explanation_vi": "Đánh dấu chủ ngữ bên trong mệnh đề bổ nghĩa bằng trợ từ が (không dùng は), để dành は cho câu chính bên ngoài.",
+      "usage_conditions_en": "Use whenever the person/thing performing the modifying clause differs from the main sentence topic.",
+      "usage_conditions_vi": "Dùng khi chủ ngữ của mệnh đề phụ khác với chủ đề câu chính.",
+      "restrictions_en": "Avoid putting は inside a relative clause to mark its subject.",
+      "restrictions_vi": "Tránh dùng は làm chủ ngữ bên trong mệnh đề bổ nghĩa danh từ.",
+      "register": "polite_and_plain",
+      "related_grammar_ids": [
+        "oe-grm-103",
+        "oe-grm-104"
+      ],
+      "contrasting_grammar_ids": [
+        "oe-grm-001"
+      ],
+      "contrast_notes_en": "Outer topic takes は; inner relative-clause subject takes が (or の in formal/short phrases).",
+      "contrast_notes_vi": "Chủ đề câu chính dùng は; chủ ngữ mệnh đề bổ nghĩa dùng が.",
+      "common_mistakes": [
+        {
+          "wrong_ja": "ここは私は生まれた町です。",
+          "correct_ja": "ここは私が生まれた町です。",
+          "note_en": "Use が (not は) for the subject inside a modifying clause.",
+          "note_vi": "Dùng が (không dùng は) cho chủ ngữ bên trong mệnh đề bổ nghĩa."
+        }
+      ],
+      "examples": [
+        {
+          "ja": "これは友だちが描いた絵です。",
+          "en": "This is a picture drawn by a friend.",
+          "vi": "Đây là bức tranh bạn tôi đã vẽ.",
+          "audio": ""
+        },
+        {
+          "ja": "姉が選んだかばんはとても軽いです。",
+          "en": "The bag my older sister chose is very light.",
+          "vi": "Cái túi chị tôi chọn rất nhẹ.",
+          "audio": ""
+        }
+      ],
+      "source_evidence": [
+        {
+          "source_id": "LOCAL_MASTER_GRAMMAR_227",
+          "locator": "B22",
+          "role": "curriculum_mapping"
+        },
+        {
+          "source_id": "OCEAN_EMBER_ORIGINAL_V020",
+          "locator": "oe-grm-105",
+          "role": "original_authoring"
+        }
+      ],
+      "attribution": "Independently authored original content for Ocean & Ember JLPT Grammar v0.2.0.",
+      "editorial_status": "ai_authored_pending_human_qa",
+      "revision": {
+        "version": "0.2.0",
+        "updated_at": "2027-01-02",
+        "notes": "Initial v0.2.0 original authoring."
+      },
+      "future_card_slots": {
+        "cloze_prompt_ja": "兄＿＿借りた本を返しました。",
+        "production_prompt_en": "Use が for the subject inside the modifying clause.",
+        "production_prompt_vi": "Hãy dùng が cho chủ ngữ mệnh đề bổ nghĩa."
+      }
+    },
+    {
+      "grammar_id": "oe-grm-106",
+      "guid": "(H:afH-RiE",
+      "jlpt_estimate": "N5",
+      "minna_lesson": 22,
+      "secondary_lessons": [],
+      "pattern_ja": "V辞書形 + 時間／用事",
+      "front_label_ja": "",
+      "reading_ja": "Vじしょけい + じかん／ようじ",
+      "meaning_en": "time / errand / appointment to do V",
+      "meaning_vi": "thời gian / việc bận / cuộc hẹn để làm V",
+      "formations": [
+        {
+          "pos": "Purpose noun phrase",
+          "rule": "V (dictionary form) + 時間／約束／用事 + があります／ありません",
+          "note_en": "Example: 話す時間, 行く用事, 会う約束.",
+          "note_vi": "Ví dụ: 話す時間, 行く用事, 会う約束."
+        }
+      ],
+      "explanation_en": "Attaches a dictionary-form verb directly before nouns like 時間 (time), 約束 (promise/appointment), or 用事 (errands) to specify what the time or plan is for.",
+      "explanation_vi": "Gắn động từ thể từ điển ngay trước danh từ như 時間 (thời gian), 約束 (cuộc hẹn), 用事 (việc bận) để nêu rõ nội dung.",
+      "usage_conditions_en": "Use to explain being busy or having an upcoming plan.",
+      "usage_conditions_vi": "Dùng khi giải thích lý do bận hoặc nói về kế hoạch sắp tới.",
+      "restrictions_en": "Do not insert の or に between the verb and 時間/約束/用事.",
+      "restrictions_vi": "Không chèn の hoặc に giữa động từ và 時間/約束/用事.",
+      "register": "polite_and_plain",
+      "related_grammar_ids": [
+        "oe-grm-103",
+        "oe-grm-048"
+      ],
+      "contrasting_grammar_ids": [],
+      "contrast_notes_en": "Special case of noun modification (L22) very common in everyday refusals and scheduling.",
+      "contrast_notes_vi": "Trường hợp ứng dụng rất phổ biến của mệnh đề bổ nghĩa danh từ trong giao tiếp hằng ngày.",
+      "common_mistakes": [
+        {
+          "wrong_ja": "今日はご飯を食べるの時間がありません。",
+          "correct_ja": "今日はご飯を食べる時間がありません。",
+          "note_en": "Attach the dictionary-form verb directly without の.",
+          "note_vi": "Gắn trực tiếp thể từ điển, không chèn の."
+        }
+      ],
+      "examples": [
+        {
+          "ja": "今朝はニュースを見る時間がありませんでした。",
+          "en": "I didn't have time to watch the news this morning.",
+          "vi": "Sáng nay tôi không có thời gian xem tin tức.",
+          "audio": ""
+        },
+        {
+          "ja": "午後は客に会う約束があります。",
+          "en": "I have an appointment to meet a client this afternoon.",
+          "vi": "Chiều nay tôi có hẹn gặp khách.",
+          "audio": ""
+        }
+      ],
+      "source_evidence": [
+        {
+          "source_id": "LOCAL_MASTER_GRAMMAR_227",
+          "locator": "B22",
+          "role": "curriculum_mapping"
+        },
+        {
+          "source_id": "OCEAN_EMBER_ORIGINAL_V020",
+          "locator": "oe-grm-106",
+          "role": "original_authoring"
+        }
+      ],
+      "attribution": "Independently authored original content for Ocean & Ember JLPT Grammar v0.2.0.",
+      "editorial_status": "ai_authored_pending_human_qa",
+      "revision": {
+        "version": "0.2.0",
+        "updated_at": "2027-01-02",
+        "notes": "Initial v0.2.0 original authoring."
+      },
+      "future_card_slots": {
+        "cloze_prompt_ja": "ゆっくり寝る＿＿がありません。",
+        "production_prompt_en": "Say you don't have time to sleep peacefully.",
+        "production_prompt_vi": "Hãy nói bạn không có thời gian ngủ thong thả."
+      }
+    },
+    {
+      "grammar_id": "oe-grm-107",
+      "guid": "T[dK3~-fWp",
+      "jlpt_estimate": "N5",
+      "minna_lesson": 23,
+      "secondary_lessons": [],
+      "pattern_ja": "Vる／Vない + とき",
+      "front_label_ja": "",
+      "reading_ja": "Vる／Vない + とき",
+      "meaning_en": "when doing / when not doing V",
+      "meaning_vi": "khi làm / khi không làm V",
+      "formations": [
+        {
+          "pos": "Verb + とき",
+          "rule": "Vる / Vない + とき、Clause 2",
+          "note_en": "Example: 寝るとき, わからないとき.",
+          "note_vi": "Ví dụ: 寝るとき, わからないとき."
+        }
+      ],
+      "explanation_en": "Specifies the time or situation when the main action happens, using dictionary form or plain negative before とき.",
+      "explanation_vi": "Chỉ thời điểm hoặc tình huống diễn ra hành động chính bằng thể từ điển hoặc Vない trước とき.",
+      "usage_conditions_en": "Use for habits, procedures, and instructions ('when you don't know...').",
+      "usage_conditions_vi": "Dùng cho thói quen, quy trình và lời hướng dẫn ('khi bạn không hiểu...').",
+      "restrictions_en": "Do NOT use polite ます/ません before とき (always plain form).",
+      "restrictions_vi": "Không dùng thể lịch sự ます/ません trước とき (luôn dùng thể thường).",
+      "register": "polite_and_plain",
+      "related_grammar_ids": [
+        "oe-grm-108",
+        "oe-grm-109"
+      ],
+      "contrasting_grammar_ids": [
+        "oe-grm-108"
+      ],
+      "contrast_notes_en": "Compare Vる とき (before/during action) vs Vた とき (after action completes, oe-grm-108).",
+      "contrast_notes_vi": "So sánh Vる とき (chưa làm/đang chuẩn bị) với Vた とき (đã làm xong, oe-grm-108).",
+      "common_mistakes": [
+        {
+          "wrong_ja": "意味がわかりませんとき、辞書を引きます。",
+          "correct_ja": "意味がわからないとき、辞書を引きます。",
+          "note_en": "Use plain form (わからない) before とき.",
+          "note_vi": "Trước とき phải dùng thể thường (わからない)."
+        }
+      ],
+      "examples": [
+        {
+          "ja": "道がわからないとき、地図アプリを使います。",
+          "en": "When I don't know the way, I use a map app.",
+          "vi": "Khi không biết đường, tôi dùng ứng dụng bản đồ.",
+          "audio": ""
+        },
+        {
+          "ja": "部屋を出るとき、電気を消してください。",
+          "en": "When leaving the room, please turn off the light.",
+          "vi": "Khi rời khỏi phòng, xin hãy tắt đèn.",
+          "audio": ""
+        }
+      ],
+      "source_evidence": [
+        {
+          "source_id": "LOCAL_MASTER_GRAMMAR_227",
+          "locator": "B23",
+          "role": "curriculum_mapping"
+        },
+        {
+          "source_id": "OCEAN_EMBER_ORIGINAL_V020",
+          "locator": "oe-grm-107",
+          "role": "original_authoring"
+        }
+      ],
+      "attribution": "Independently authored original content for Ocean & Ember JLPT Grammar v0.2.0.",
+      "editorial_status": "ai_authored_pending_human_qa",
+      "revision": {
+        "version": "0.2.0",
+        "updated_at": "2027-01-02",
+        "notes": "Initial v0.2.0 original authoring."
+      },
+      "future_card_slots": {
+        "cloze_prompt_ja": "時間がない＿＿、タクシーに乗ります。",
+        "production_prompt_en": "Say 'When I have no time, I take a taxi.'",
+        "production_prompt_vi": "Hãy nói 'Khi không có thời gian, tôi đi taxi.'"
+      }
+    },
+    {
+      "grammar_id": "oe-grm-108",
+      "guid": "oDWQ.0+r;a",
+      "jlpt_estimate": "N5",
+      "minna_lesson": 23,
+      "secondary_lessons": [],
+      "pattern_ja": "Vる とき／Vた とき",
+      "front_label_ja": "",
+      "reading_ja": "Vる とき／Vた とき",
+      "meaning_en": "before vs after the action ('when' aspect)",
+      "meaning_vi": "phân biệt Vる とき (chưa làm) và Vた とき (đã làm xong)",
+      "formations": [
+        {
+          "pos": "Before / not yet done",
+          "rule": "Vる + とき",
+          "note_en": "Action in clause 1 has NOT completed when clause 2 occurs.",
+          "note_vi": "Hành động vế 1 CHƯA hoàn tất lúc xảy ra vế 2."
+        },
+        {
+          "pos": "After / already done",
+          "rule": "Vた + とき",
+          "note_en": "Action in clause 1 HAS completed when clause 2 occurs.",
+          "note_vi": "Hành động vế 1 ĐÃ hoàn tất lúc xảy ra vế 2."
+        }
+      ],
+      "explanation_en": "Crucial aspect contrast: Vる とき marks the moment before/going to do V, while Vた とき marks the moment after V is already completed — regardless of past tense in the main clause.",
+      "explanation_vi": "Điểm phân biệt rất quan trọng: Vる とき là lúc sắp làm/chưa xong V; Vた とき là lúc đã làm xong V — không phụ thuộc thì ở mệnh đề chính.",
+      "usage_conditions_en": "Classic pair: 国へ帰るとき (before returning, e.g., buy souvenirs) vs 国へ帰ったとき (after arriving back, e.g., show photos).",
+      "usage_conditions_vi": "Cặp kinh điển: 寝るとき (lúc chuẩn bị đi ngủ — chào おやすみなさい) vs 寝たとき (sau khi đã ngủ).",
+      "restrictions_en": "Do not pick Vた とき just because the main clause is past tense; pick based on whether V₁ was finished when V₂ occurred.",
+      "restrictions_vi": "Đừng chọn Vた chỉ vì mệnh đề chính ở quá khứ; hãy chọn dựa theo V₁ đã xong chưa khi V₂ xảy ra.",
+      "register": "polite_and_plain",
+      "related_grammar_ids": [
+        "oe-grm-107",
+        "oe-grm-109"
+      ],
+      "contrasting_grammar_ids": [
+        "oe-grm-107"
+      ],
+      "contrast_notes_en": "日本へ行くとき、かばんを買いました (bought BEFORE going) vs 日本へ行ったとき、かばんを買いました (bought AFTER arriving in Japan).",
+      "contrast_notes_vi": "日本へ行くとき、かばんを買いました (mua trước khi đi) khác với 日本へ行ったとき、かばんを買いました (sang Nhật rồi mới mua).",
+      "common_mistakes": [
+        {
+          "wrong_ja": "国へ帰りますとき、おみやげを買いました。",
+          "correct_ja": "国へ帰るとき、おみやげを買いました。",
+          "note_en": "Always use plain form (帰る/帰った) before とき, never ます.",
+          "note_vi": "Trước とき luôn dùng thể thường (帰る/帰った), không dùng ます."
+        }
+      ],
+      "examples": [
+        {
+          "ja": "寝るとき、「おやすみなさい」と言います。",
+          "en": "When going to bed (before sleeping), I say 'Good night.'",
+          "vi": "Khi chuẩn bị đi ngủ, tôi nói 'Chúc ngủ ngon.'",
+          "audio": ""
+        },
+        {
+          "ja": "駅に着いたとき、友達に電話しました。",
+          "en": "When I arrived at the station (after arriving), I called my friend.",
+          "vi": "Khi đã đến nhà ga, tôi gọi điện cho bạn.",
+          "audio": ""
+        }
+      ],
+      "source_evidence": [
+        {
+          "source_id": "LOCAL_MASTER_GRAMMAR_227",
+          "locator": "B23",
+          "role": "curriculum_mapping"
+        },
+        {
+          "source_id": "OCEAN_EMBER_ORIGINAL_V020",
+          "locator": "oe-grm-108",
+          "role": "original_authoring"
+        }
+      ],
+      "attribution": "Independently authored original content for Ocean & Ember JLPT Grammar v0.2.0.",
+      "editorial_status": "ai_authored_pending_human_qa",
+      "revision": {
+        "version": "0.2.0",
+        "updated_at": "2027-01-02",
+        "notes": "Initial v0.2.0 original authoring."
+      },
+      "future_card_slots": {
+        "cloze_prompt_ja": "日本へ＿＿とき、空港で友だちに会いました。（着く）",
+        "production_prompt_en": "Choose 着く vs 着いた for 'after arriving'.",
+        "production_prompt_vi": "Chọn 着く hay 着いた cho nghĩa 'khi đã đến nơi'."
+      }
+    },
+    {
+      "grammar_id": "oe-grm-109",
+      "guid": "%,`#0,u<bk",
+      "jlpt_estimate": "N5",
+      "minna_lesson": 23,
+      "secondary_lessons": [],
+      "pattern_ja": "Aい／Aな な／N の + とき",
+      "front_label_ja": "",
+      "reading_ja": "〜／〜 な／〜 の + とき",
+      "meaning_en": "when [adjective / noun state]",
+      "meaning_vi": "khi [tính chất / danh từ]",
+      "formations": [
+        {
+          "pos": "い-adjective",
+          "rule": "Aい / Aかった + とき",
+          "note_en": "Example: 暑いとき, 寒かったとき.",
+          "note_vi": "Ví dụ: 暑いとき, 寒かったとき."
+        },
+        {
+          "pos": "な-adjective",
+          "rule": "Aな + な / だった + とき",
+          "note_en": "Example: 暇なとき, 元気だったとき.",
+          "note_vi": "Ví dụ: 暇なとき, 元気だったとき."
+        },
+        {
+          "pos": "Noun",
+          "rule": "N + の / だった + とき",
+          "note_en": "Example: 子どものとき, 学生だったとき.",
+          "note_vi": "Ví dụ: 子どものとき, 学生だったとき."
+        }
+      ],
+      "explanation_en": "Connects adjectives and nouns to とき to describe a life stage, condition, or weather state.",
+      "explanation_vi": "Nối tính từ và danh từ với とき để nêu giai đoạn, tình trạng hoặc điều kiện thời tiết.",
+      "usage_conditions_en": "Use for childhood memories (子どものとき), free time (暇なとき), or sickness (病気のとき).",
+      "usage_conditions_vi": "Dùng cho kỷ niệm tuổi thơ (子どものとき), lúc rảnh (暇なとき) hoặc khi ốm (病気のとき).",
+      "restrictions_en": "Always keep な after な-adjectives and の after nouns in non-past affirmative before とき.",
+      "restrictions_vi": "Luôn giữ な sau tính từ な và の sau danh từ trước とき ở hiện tại khẳng định.",
+      "register": "polite_and_plain",
+      "related_grammar_ids": [
+        "oe-grm-107",
+        "oe-grm-108"
+      ],
+      "contrasting_grammar_ids": [],
+      "contrast_notes_en": "Mirrors noun-modification connectors (L22): い-adj direct, な-adj + な, Noun + の.",
+      "contrast_notes_vi": "Áp dụng đúng quy tắc bổ nghĩa danh từ (Bài 22): Aい trực tiếp, Aな + な, N + の.",
+      "common_mistakes": [
+        {
+          "wrong_ja": "子どもとき、よく川で遊びました。",
+          "correct_ja": "子どものとき、よく川で遊びました。",
+          "note_en": "Insert の between a noun and とき.",
+          "note_vi": "Phải chèn の giữa danh từ và とき."
+        }
+      ],
+      "examples": [
+        {
+          "ja": "暇なとき、家で本を読みます。",
+          "en": "When I have free time, I read books at home.",
+          "vi": "Khi rảnh rỗi, tôi đọc sách ở nhà.",
+          "audio": ""
+        },
+        {
+          "ja": "学生のとき、アルバイトをしました。",
+          "en": "When I was a student, I worked a part-time job.",
+          "vi": "Hồi còn là sinh viên, tôi đã đi làm thêm.",
+          "audio": ""
+        }
+      ],
+      "source_evidence": [
+        {
+          "source_id": "LOCAL_MASTER_GRAMMAR_227",
+          "locator": "B23",
+          "role": "curriculum_mapping"
+        },
+        {
+          "source_id": "OCEAN_EMBER_ORIGINAL_V020",
+          "locator": "oe-grm-109",
+          "role": "original_authoring"
+        }
+      ],
+      "attribution": "Independently authored original content for Ocean & Ember JLPT Grammar v0.2.0.",
+      "editorial_status": "ai_authored_pending_human_qa",
+      "revision": {
+        "version": "0.2.0",
+        "updated_at": "2027-01-02",
+        "notes": "Initial v0.2.0 original authoring."
+      },
+      "future_card_slots": {
+        "cloze_prompt_ja": "眠い＿＿、少し散歩します。",
+        "production_prompt_en": "Connect the い-adjective 眠い to とき.",
+        "production_prompt_vi": "Hãy nối tính từ い 眠い với とき."
+      }
+    },
+    {
+      "grammar_id": "oe-grm-110",
+      "guid": "iNoj_|gN!L",
+      "jlpt_estimate": "N5",
+      "minna_lesson": 23,
+      "secondary_lessons": [],
+      "pattern_ja": "〜と",
+      "front_label_ja": "自然結果",
+      "reading_ja": "〜と",
+      "meaning_en": "whenever / if ... (natural or automatic result)",
+      "meaning_vi": "cứ ... là ... (kết quả tự nhiên/tất yếu)",
+      "formations": [
+        {
+          "pos": "Condition",
+          "rule": "V (dictionary / ない form) + と、Result",
+          "note_en": "Also works with Aい/Aな/N plain form.",
+          "note_vi": "Cũng dùng được với thể thường của tính từ và danh từ."
+        }
+      ],
+      "explanation_en": "States that whenever condition A happens, result B naturally, mechanically, or inevitably follows.",
+      "explanation_vi": "Nói rằng hễ điều kiện A xảy ra thì kết quả B sẽ tự nhiên, theo cơ chế hoặc tất yếu xảy ra.",
+      "usage_conditions_en": "Use for machine operations, directions, seasons, and general rules.",
+      "usage_conditions_vi": "Dùng khi hướng dẫn máy móc, chỉ đường, quy luật tự nhiên hoặc toán học.",
+      "restrictions_en": "Do NOT put requests, commands, invitations, or personal wishes (〜てください, 〜ましょう, 〜たい) in the result clause — use 〜たら (L25) instead.",
+      "restrictions_vi": "Không dùng câu nhờ vả, mệnh lệnh, rủ rê hoặc mong muốn ở vế sau (hãy dùng 〜たら ở Bài 25).",
+      "register": "polite_and_plain",
+      "related_grammar_ids": [
+        "oe-grm-115"
+      ],
+      "contrasting_grammar_ids": [
+        "oe-grm-115",
+        "oe-grm-160"
+      ],
+      "contrast_notes_en": "〜と (inevitable/automatic result; no requests) vs 〜たら (one-time events + requests, L25) vs 〜ば (general logic, L35).",
+      "contrast_notes_vi": "〜と (hệ quả tất yếu, không nhờ vả) khác với 〜たら (dùng được cho sự việc một lần và nhờ vả, Bài 25).",
+      "common_mistakes": [
+        {
+          "wrong_ja": "駅に着くと、電話してください。",
+          "correct_ja": "駅に着いたら、電話してください。",
+          "note_en": "Avoid requests (〜てください) after 〜と; use 〜たら.",
+          "note_vi": "Không ghép 〜と với câu nhờ vả 〜てください; dùng 〜たら."
+        }
+      ],
+      "examples": [
+        {
+          "ja": "このボタンを押すと、お湯が出ます。",
+          "en": "When you press this button, hot water comes out.",
+          "vi": "Cứ bấm nút này là nước nóng chảy ra.",
+          "audio": ""
+        },
+        {
+          "ja": "春になると、桜が咲きます。",
+          "en": "When spring comes, cherry blossoms bloom.",
+          "vi": "Cứ đến mùa xuân là hoa anh đào nở.",
+          "audio": ""
+        }
+      ],
+      "source_evidence": [
+        {
+          "source_id": "LOCAL_MASTER_GRAMMAR_227",
+          "locator": "B23",
+          "role": "curriculum_mapping"
+        },
+        {
+          "source_id": "OCEAN_EMBER_ORIGINAL_V020",
+          "locator": "oe-grm-110",
+          "role": "original_authoring"
+        }
+      ],
+      "attribution": "Independently authored original content for Ocean & Ember JLPT Grammar v0.2.0.",
+      "editorial_status": "ai_authored_pending_human_qa",
+      "revision": {
+        "version": "0.2.0",
+        "updated_at": "2027-01-02",
+        "notes": "Initial v0.2.0 original authoring."
+      },
+      "future_card_slots": {
+        "cloze_prompt_ja": "右へ曲がる＿＿、銀行があります。",
+        "production_prompt_en": "Say 'If you turn right, there is a bank.'",
+        "production_prompt_vi": "Hãy nói 'Cứ rẽ phải là có ngân hàng.'"
+      }
+    },
+    {
+      "grammar_id": "oe-grm-111",
+      "guid": "7]HeC}ObOj",
+      "jlpt_estimate": "N5",
+      "minna_lesson": 24,
+      "secondary_lessons": [],
+      "pattern_ja": "N を くれる",
+      "front_label_ja": "",
+      "reading_ja": "〜を くれる",
+      "meaning_en": "someone gives N to me (speaker/in-group)",
+      "meaning_vi": "ai đó tặng/cho tôi (hoặc người nhà tôi) N",
+      "formations": [
+        {
+          "pos": "Receiving from giver's view",
+          "rule": "Giver (は/が) + 私（in-group）に + Item (を) + くれます／くれました",
+          "note_en": "私に may be omitted when clear.",
+          "note_vi": "Có thể lược 私に khi ngữ cảnh đã rõ."
+        }
+      ],
+      "explanation_en": "Expresses someone else giving an object TO the speaker (or the speaker's family/in-group). Focuses on the giver as the topic/subject.",
+      "explanation_vi": "Diễn tả người khác tặng đồ vật CHO mình (hoặc người phía mình). Lấy người tặng làm chủ đề/chủ ngữ.",
+      "usage_conditions_en": "Use whenever the giver is the subject and you/your side is the recipient.",
+      "usage_conditions_vi": "Dùng khi người tặng là chủ ngữ và người nhận là mình/phía mình.",
+      "restrictions_en": "NEVER use くれる when YOU give to someone else (use あげる, L07).",
+      "restrictions_vi": "TUYỆT ĐỐI không dùng くれる khi bạn tặng cho người khác (dùng あげる, Bài 7).",
+      "register": "polite_and_plain",
+      "related_grammar_ids": [
+        "oe-grm-035",
+        "oe-grm-036",
+        "oe-grm-114"
+      ],
+      "contrasting_grammar_ids": [
+        "oe-grm-035",
+        "oe-grm-036"
+      ],
+      "contrast_notes_en": "田中さんは私に本をくれました (giver is subject) vs 私は田中さんに本をもらいました (receiver is subject).",
+      "contrast_notes_vi": "田中さんは私に本をくれました (chủ ngữ là người tặng) vs 私は田中さんに本をもらいました (chủ ngữ là người nhận).",
+      "common_mistakes": [
+        {
+          "wrong_ja": "私は友達に花をくれました。",
+          "correct_ja": "私は友達に花をあげました。",
+          "note_en": "Use あげる when the speaker gives to someone else.",
+          "note_vi": "Khi mình tặng cho người khác phải dùng あげる."
+        }
+      ],
+      "examples": [
+        {
+          "ja": "姉が誕生日にセーターをくれました。",
+          "en": "My older sister gave me a sweater for my birthday.",
+          "vi": "Chị gái đã tặng tôi chiếc áo len nhân dịp sinh nhật.",
+          "audio": ""
+        },
+        {
+          "ja": "友達が京都のおみやげをくれました。",
+          "en": "A friend gave me a souvenir from Kyoto.",
+          "vi": "Bạn tôi đã tặng tôi quà lưu niệm từ Kyoto.",
+          "audio": ""
+        }
+      ],
+      "source_evidence": [
+        {
+          "source_id": "LOCAL_MASTER_GRAMMAR_227",
+          "locator": "B24",
+          "role": "curriculum_mapping"
+        },
+        {
+          "source_id": "OCEAN_EMBER_ORIGINAL_V020",
+          "locator": "oe-grm-111",
+          "role": "original_authoring"
+        }
+      ],
+      "attribution": "Independently authored original content for Ocean & Ember JLPT Grammar v0.2.0.",
+      "editorial_status": "ai_authored_pending_human_qa",
+      "revision": {
+        "version": "0.2.0",
+        "updated_at": "2027-01-02",
+        "notes": "Initial v0.2.0 original authoring."
+      },
+      "future_card_slots": {
+        "cloze_prompt_ja": "部長が私に資料を＿＿。",
+        "production_prompt_en": "Say the manager gave you the document.",
+        "production_prompt_vi": "Hãy nói trưởng phòng đã đưa tài liệu cho tôi."
+      }
+    },
+    {
+      "grammar_id": "oe-grm-112",
+      "guid": "iq0bFJ=74e",
+      "jlpt_estimate": "N5",
+      "minna_lesson": 24,
+      "secondary_lessons": [],
+      "pattern_ja": "〜てあげる",
+      "front_label_ja": "",
+      "reading_ja": "〜てあげる",
+      "meaning_en": "do a favor V for someone",
+      "meaning_vi": "làm giúp V cho ai đó",
+      "formations": [
+        {
+          "pos": "Favor given",
+          "rule": "Giver (は/が) + Recipient (に) + Vて + あげます／あげました",
+          "note_en": "Use when I/in-group do something for someone else.",
+          "note_vi": "Dùng khi mình (hoặc phía mình) làm giúp người khác."
+        }
+      ],
+      "explanation_en": "Describes doing an action as a favor for another person.",
+      "explanation_vi": "Diễn tả việc thực hiện một hành động để giúp đỡ ai đó.",
+      "usage_conditions_en": "Use when reporting help given to friends, family, or third parties.",
+      "usage_conditions_vi": "Dùng khi kể việc mình giúp bạn bè, người nhà hoặc giữa hai người thứ ba.",
+      "restrictions_en": "Caution on politeness: telling a superior/stranger directly '〜てあげます' can sound patronizing ('I'll do this for you'). Use 〜ましょうか (L14) to offer help politely instead.",
+      "restrictions_vi": "Lưu ý lịch sự: tránh nói thẳng 〜てあげます với cấp trên hoặc người lạ (nghe hơi bề trên). Nên dùng 〜ましょうか (Bài 14).",
+      "register": "polite_and_plain",
+      "related_grammar_ids": [
+        "oe-grm-035",
+        "oe-grm-113",
+        "oe-grm-114"
+      ],
+      "contrasting_grammar_ids": [
+        "oe-grm-113",
+        "oe-grm-114"
+      ],
+      "contrast_notes_en": "〜てあげる (I do for you) vs 〜てもらう (I receive your help) vs 〜てくれる (you do for me).",
+      "contrast_notes_vi": "〜てあげる (mình làm cho họ) vs 〜てもらう (mình được họ làm giúp) vs 〜てくれる (họ làm cho mình).",
+      "common_mistakes": [
+        {
+          "wrong_ja": "兄は私に駅まで送ってあげました。",
+          "correct_ja": "兄は私を駅まで送ってくれました。",
+          "note_en": "When someone does a favor FOR the speaker, use 〜てくれる.",
+          "note_vi": "Khi người khác làm giúp CHO mình phải dùng 〜てくれる."
+        }
+      ],
+      "examples": [
+        {
+          "ja": "妹の宿題を手伝ってあげました。",
+          "en": "I helped my younger sister with her homework.",
+          "vi": "Tôi đã giúp em gái làm bài tập về nhà.",
+          "audio": ""
+        },
+        {
+          "ja": "友達に空港への道を教えてあげました。",
+          "en": "I explained the way to the airport to a friend.",
+          "vi": "Tôi đã chỉ đường ra sân bay cho bạn.",
+          "audio": ""
+        }
+      ],
+      "source_evidence": [
+        {
+          "source_id": "LOCAL_MASTER_GRAMMAR_227",
+          "locator": "B24",
+          "role": "curriculum_mapping"
+        },
+        {
+          "source_id": "OCEAN_EMBER_ORIGINAL_V020",
+          "locator": "oe-grm-112",
+          "role": "original_authoring"
+        }
+      ],
+      "attribution": "Independently authored original content for Ocean & Ember JLPT Grammar v0.2.0.",
+      "editorial_status": "ai_authored_pending_human_qa",
+      "revision": {
+        "version": "0.2.0",
+        "updated_at": "2027-01-02",
+        "notes": "Initial v0.2.0 original authoring."
+      },
+      "future_card_slots": {
+        "cloze_prompt_ja": "子供に絵本を読ん＿＿あげました。",
+        "production_prompt_en": "Say you read a picture book to a child.",
+        "production_prompt_vi": "Hãy nói bạn đọc sách tranh cho trẻ em."
+      }
+    },
+    {
+      "grammar_id": "oe-grm-113",
+      "guid": "uz+aO^E*,H",
+      "jlpt_estimate": "N5",
+      "minna_lesson": 24,
+      "secondary_lessons": [],
+      "pattern_ja": "〜てもらう",
+      "front_label_ja": "",
+      "reading_ja": "〜てもらう",
+      "meaning_en": "have someone do V for me / receive a favor",
+      "meaning_vi": "được / nhờ ai đó làm V giúp",
+      "formations": [
+        {
+          "pos": "Favor received",
+          "rule": "Receiver (は/が) + Helper (に) + Vて + もらいます／もらいました",
+          "note_en": "Often expresses gratitude for the help.",
+          "note_vi": "Thường thể hiện sự biết ơn đối với sự giúp đỡ."
+        }
+      ],
+      "explanation_en": "Expresses receiving an action/favor from someone else, with the receiver as the sentence topic.",
+      "explanation_vi": "Diễn tả việc nhận được sự giúp đỡ/hành động từ ai đó, lấy người nhận làm chủ đề.",
+      "usage_conditions_en": "Use when thanking or explaining who fixed, taught, lent, or carried something for you.",
+      "usage_conditions_vi": "Dùng khi kể lại ai đã sửa, dạy, cho mượn hoặc mang giúp thứ gì cho mình.",
+      "restrictions_en": "Mark the helper with に (not を).",
+      "restrictions_vi": "Đánh dấu người giúp bằng trợ từ に (không dùng を).",
+      "register": "polite_and_plain",
+      "related_grammar_ids": [
+        "oe-grm-036",
+        "oe-grm-112",
+        "oe-grm-114"
+      ],
+      "contrasting_grammar_ids": [
+        "oe-grm-112",
+        "oe-grm-114"
+      ],
+      "contrast_notes_en": "私は佐藤さんに直してもらいました (I got Sato to fix it) vs 佐藤さんが直してくれました (Sato kindly fixed it for me).",
+      "contrast_notes_vi": "私は佐藤さんに直してもらいました (tôi được/nhờ anh Sato sửa) vs 佐藤さんが直してくれました (anh Sato đã sửa giúp tôi).",
+      "common_mistakes": [
+        {
+          "wrong_ja": "私は友達を駅まで送ってもらいました。",
+          "correct_ja": "私は友達に駅まで送ってもらいました。",
+          "note_en": "Use に for the person who performed the favor.",
+          "note_vi": "Người giúp đỡ đi với trợ từ に, không dùng を."
+        }
+      ],
+      "examples": [
+        {
+          "ja": "同僚にこの資料をチェックしてもらいました。",
+          "en": "I had a coworker check this document for me.",
+          "vi": "Tôi đã nhờ đồng nghiệp kiểm tra tài liệu này giúp.",
+          "audio": ""
+        },
+        {
+          "ja": "先生に漢字の読み方を教えてもらいました。",
+          "en": "I had the teacher teach me how to read the kanji.",
+          "vi": "Tôi đã được thầy giáo chỉ cách đọc chữ Hán.",
+          "audio": ""
+        }
+      ],
+      "source_evidence": [
+        {
+          "source_id": "LOCAL_MASTER_GRAMMAR_227",
+          "locator": "B24",
+          "role": "curriculum_mapping"
+        },
+        {
+          "source_id": "OCEAN_EMBER_ORIGINAL_V020",
+          "locator": "oe-grm-113",
+          "role": "original_authoring"
+        }
+      ],
+      "attribution": "Independently authored original content for Ocean & Ember JLPT Grammar v0.2.0.",
+      "editorial_status": "ai_authored_pending_human_qa",
+      "revision": {
+        "version": "0.2.0",
+        "updated_at": "2027-01-02",
+        "notes": "Initial v0.2.0 original authoring."
+      },
+      "future_card_slots": {
+        "cloze_prompt_ja": "先輩に自転車を修理して＿＿。",
+        "production_prompt_en": "Say you had your senior repair your bicycle.",
+        "production_prompt_vi": "Hãy nói bạn nhờ tiền bối sửa xe đạp giúp."
+      }
+    },
+    {
+      "grammar_id": "oe-grm-114",
+      "guid": "%d_5?oWWHy",
+      "jlpt_estimate": "N5",
+      "minna_lesson": 24,
+      "secondary_lessons": [],
+      "pattern_ja": "〜てくれる",
+      "front_label_ja": "",
+      "reading_ja": "〜てくれる",
+      "meaning_en": "someone kindly does V for me",
+      "meaning_vi": "ai đó làm V giúp tôi (mang sắc thái cảm kích)",
+      "formations": [
+        {
+          "pos": "Favor from helper's view",
+          "rule": "Helper (は/が) + (私に) + Vて + くれます／くれました",
+          "note_en": "Focuses on the helper's kindness toward the speaker/in-group.",
+          "note_vi": "Nhấn mạnh lòng tốt của người giúp hướng về mình."
+        }
+      ],
+      "explanation_en": "Expresses gratitude when someone else performs an action for the speaker or speaker's in-group, placing the helper as the subject.",
+      "explanation_vi": "Thể hiện sự cảm kích khi người khác làm điều gì đó giúp mình (hoặc người nhà mình), đặt người giúp làm chủ ngữ.",
+      "usage_conditions_en": "Use for favors done by friends, family, colleagues, or strangers.",
+      "usage_conditions_vi": "Dùng khi kể việc bạn bè, người nhà, đồng nghiệp đã giúp đỡ mình.",
+      "restrictions_en": "Never use 〜てくれる when the speaker is the one doing the favor for someone else.",
+      "restrictions_vi": "Không dùng 〜てくれる khi người nói là người đi giúp người khác (dùng 〜てあげる).",
+      "register": "polite_and_plain",
+      "related_grammar_ids": [
+        "oe-grm-111",
+        "oe-grm-112",
+        "oe-grm-113"
+      ],
+      "contrasting_grammar_ids": [
+        "oe-grm-112",
+        "oe-grm-113"
+      ],
+      "contrast_notes_en": "Subject difference: 友達が手伝ってくれました (friend = subject) vs 私は友達に手伝ってもらいました (I = subject).",
+      "contrast_notes_vi": "Khác chủ ngữ: 友達が手伝ってくれました (bạn = chủ ngữ) vs 私は友達に手伝ってもらいました (tôi = chủ ngữ).",
+      "common_mistakes": [
+        {
+          "wrong_ja": "友達は私の荷物を運んであげました。",
+          "correct_ja": "友達は私の荷物を運んでくれました。",
+          "note_en": "When a friend helps YOU, use 〜てくれる (not 〜てあげる).",
+          "note_vi": "Khi bạn bè giúp mình, phải dùng 〜てくれる."
+        }
+      ],
+      "examples": [
+        {
+          "ja": "父が車で駅まで迎えに来てくれました。",
+          "en": "My father came to pick me up at the station by car.",
+          "vi": "Bố tôi đã lái xe ra ga đón tôi.",
+          "audio": ""
+        },
+        {
+          "ja": "隣席の人がメモを貸してくれました。",
+          "en": "The person in the next seat lent me their notes.",
+          "vi": "Người ngồi cạnh đã cho tôi mượn vở ghi chép.",
+          "audio": ""
+        }
+      ],
+      "source_evidence": [
+        {
+          "source_id": "LOCAL_MASTER_GRAMMAR_227",
+          "locator": "B24",
+          "role": "curriculum_mapping"
+        },
+        {
+          "source_id": "OCEAN_EMBER_ORIGINAL_V020",
+          "locator": "oe-grm-114",
+          "role": "original_authoring"
+        }
+      ],
+      "attribution": "Independently authored original content for Ocean & Ember JLPT Grammar v0.2.0.",
+      "editorial_status": "ai_authored_pending_human_qa",
+      "revision": {
+        "version": "0.2.0",
+        "updated_at": "2027-01-02",
+        "notes": "Initial v0.2.0 original authoring."
+      },
+      "future_card_slots": {
+        "cloze_prompt_ja": "母が弁当を作っ＿＿くれました。",
+        "production_prompt_en": "Say your mother kindly made a lunch box for you.",
+        "production_prompt_vi": "Hãy nói mẹ đã làm cơm hộp cho bạn."
+      }
+    },
+    {
+      "grammar_id": "oe-grm-115",
+      "guid": "m+>Uj_~jYK",
+      "jlpt_estimate": "N5",
+      "minna_lesson": 25,
+      "secondary_lessons": [],
+      "pattern_ja": "〜たら",
+      "front_label_ja": "仮定",
+      "reading_ja": "〜たら",
+      "meaning_en": "if ... (hypothetical conditional)",
+      "meaning_vi": "nếu ... (giả định 〜たら)",
+      "formations": [
+        {
+          "pos": "Verb / い-adj / な-adj / N",
+          "rule": "Plain past (〜た／〜かった／〜だった) + ら、Result",
+          "note_en": "Negative: 〜なかったら / じゃなかったら.",
+          "note_vi": "Phủ định: 〜なかったら / じゃなかったら."
+        }
+      ],
+      "explanation_en": "The most versatile Japanese conditional. Attaches ら to the plain past form to express 'if ... happens / were the case'.",
+      "explanation_vi": "Dạng điều kiện linh hoạt nhất trong tiếng Nhật. Gắn ら vào thể quá khứ thường để diễn đạt 'nếu ...'.",
+      "usage_conditions_en": "Works with ANY main clause including requests (〜てください), invitations (〜ましょう), opinions, and wishes.",
+      "usage_conditions_vi": "Dùng được với MỌI loại mệnh đề sau kể cả nhờ vả (〜てください), rủ rê (〜ましょう), ý kiến và mong muốn.",
+      "restrictions_en": "Remember the extra ら on なかった → なかったら, and 〜だった → 〜だったら (never 雨ならたら).",
+      "restrictions_vi": "Chú ý chia đúng thể quá khứ + ら (なかったら, だったら).",
+      "register": "polite_and_plain",
+      "related_grammar_ids": [
+        "oe-grm-116",
+        "oe-grm-160"
+      ],
+      "contrasting_grammar_ids": [
+        "oe-grm-110",
+        "oe-grm-160"
+      ],
+      "contrast_notes_en": "〜たら handles one-time hypothetical events AND polite requests; 〜と (L23) is for automatic results; 〜ば (L35) is for general logic.",
+      "contrast_notes_vi": "〜たら dùng được cho cả sự việc giả định một lần và câu nhờ vả; 〜と cho hệ quả tất yếu.",
+      "common_mistakes": [
+        {
+          "wrong_ja": "明日雨だたら、中止します。",
+          "correct_ja": "明日雨だったら、中止します。",
+          "note_en": "Use past plain だった + ら (だったら), not だたら.",
+          "note_vi": "Phải đổi thành quá khứ thường だった rồi thêm ら (だったら)."
+        }
+      ],
+      "examples": [
+        {
+          "ja": "もし宝くじが当たったら、世界を旅行したいです。",
+          "en": "If I won the lottery, I'd want to travel the world.",
+          "vi": "Nếu trúng số, tôi muốn đi du lịch vòng quanh thế giới.",
+          "audio": ""
+        },
+        {
+          "ja": "わからなかったら、いつでも聞いてください。",
+          "en": "If you don't understand, please ask anytime.",
+          "vi": "Nếu không hiểu thì cứ hỏi bất cứ lúc nào nhé.",
+          "audio": ""
+        }
+      ],
+      "source_evidence": [
+        {
+          "source_id": "LOCAL_MASTER_GRAMMAR_227",
+          "locator": "B25",
+          "role": "curriculum_mapping"
+        },
+        {
+          "source_id": "OCEAN_EMBER_ORIGINAL_V020",
+          "locator": "oe-grm-115",
+          "role": "original_authoring"
+        }
+      ],
+      "attribution": "Independently authored original content for Ocean & Ember JLPT Grammar v0.2.0.",
+      "editorial_status": "ai_authored_pending_human_qa",
+      "revision": {
+        "version": "0.2.0",
+        "updated_at": "2027-01-02",
+        "notes": "Initial v0.2.0 original authoring."
+      },
+      "future_card_slots": {
+        "cloze_prompt_ja": "安＿＿、買います。（安い）",
+        "production_prompt_en": "Conjugate 安い to conditional 〜たら.",
+        "production_prompt_vi": "Hãy chia 安い sang điều kiện 〜たら."
+      }
+    },
+    {
+      "grammar_id": "oe-grm-116",
+      "guid": "fSzRun0uXd",
+      "jlpt_estimate": "N5",
+      "minna_lesson": 25,
+      "secondary_lessons": [],
+      "pattern_ja": "〜たら",
+      "front_label_ja": "完了後",
+      "reading_ja": "〜たら",
+      "meaning_en": "when / after ... (future completion)",
+      "meaning_vi": "khi đã ... xong / sau khi ... (hoàn tất rồi mới)",
+      "formations": [
+        {
+          "pos": "Completion sequence",
+          "rule": "Vた + ら、Action 2",
+          "note_en": "Often used when action 1 is expected to finish in the future.",
+          "note_vi": "Thường dùng khi hành động 1 sẽ hoàn thành trong tương lai."
+        }
+      ],
+      "explanation_en": "Expresses 'when/after V₁ is finished, I will do V₂'. Unlike hypothetical 'if', here V₁ is definitely expected to happen.",
+      "explanation_vi": "Diễn tả 'sau khi làm xong V₁ thì sẽ làm V₂'. Khác với giả định 'nếu', ở đây V₁ chắc chắn sẽ xảy ra.",
+      "usage_conditions_en": "Common for everyday promises and instructions (着いたら連絡します, 終わったら帰りましょう).",
+      "usage_conditions_vi": "Rất hay gặp trong lời hẹn và chỉ dẫn hằng ngày (着いたら, 終わったら).",
+      "restrictions_en": "Same form as hypothetical 〜たら (oe-grm-115); certainty of V₁ determines the 'when/after' reading.",
+      "restrictions_vi": "Cùng hình thức với giả định (oe-grm-115); mức độ chắc chắn của V₁ quyết định nghĩa 'sau khi'.",
+      "register": "polite_and_plain",
+      "related_grammar_ids": [
+        "oe-grm-115",
+        "oe-grm-077"
+      ],
+      "contrasting_grammar_ids": [
+        "oe-grm-115"
+      ],
+      "contrast_notes_en": "Compare 〜たら [完了後] with Vてから (L16): 〜たら is conversational and natural for future milestones.",
+      "contrast_notes_vi": "So sánh 〜たら [完了後] với Vてから (Bài 16): 〜たら rất tự nhiên khi nói về mốc sẽ tới.",
+      "common_mistakes": [
+        {
+          "wrong_ja": "家に着くたら、メッセージを送ります。",
+          "correct_ja": "家に着いたら、メッセージを送ります。",
+          "note_en": "Attach ら to the た-form (着いた), not dictionary form.",
+          "note_vi": "Gắn ら vào thể た (着いた), không gắn sau thể từ điển."
+        }
+      ],
+      "examples": [
+        {
+          "ja": "空港に着いたら、すぐ連絡します。",
+          "en": "Once I arrive at the airport, I'll contact you right away.",
+          "vi": "Khi tới sân bay, tôi sẽ liên lạc ngay.",
+          "audio": ""
+        },
+        {
+          "ja": "会議が終わったら、お昼を食べに行きましょう。",
+          "en": "When the meeting finishes, let's go eat lunch.",
+          "vi": "Họp xong rồi mình đi ăn trưa nhé.",
+          "audio": ""
+        }
+      ],
+      "source_evidence": [
+        {
+          "source_id": "LOCAL_MASTER_GRAMMAR_227",
+          "locator": "B25",
+          "role": "curriculum_mapping"
+        },
+        {
+          "source_id": "OCEAN_EMBER_ORIGINAL_V020",
+          "locator": "oe-grm-116",
+          "role": "original_authoring"
+        }
+      ],
+      "attribution": "Independently authored original content for Ocean & Ember JLPT Grammar v0.2.0.",
+      "editorial_status": "ai_authored_pending_human_qa",
+      "revision": {
+        "version": "0.2.0",
+        "updated_at": "2027-01-02",
+        "notes": "Initial v0.2.0 original authoring."
+      },
+      "future_card_slots": {
+        "cloze_prompt_ja": "仕事が終わっ＿＿、お茶を飲みに行きませんか。",
+        "production_prompt_en": "Say 'After work finishes, want to go get tea?'",
+        "production_prompt_vi": "Hãy nói 'Tan làm rồi đi uống trà nhé?'"
+      }
+    },
+    {
+      "grammar_id": "oe-grm-117",
+      "guid": "zV,V1)j5Lh",
+      "jlpt_estimate": "N5",
+      "minna_lesson": 25,
+      "secondary_lessons": [],
+      "pattern_ja": "〜ても",
+      "front_label_ja": "逆接",
+      "reading_ja": "〜ても",
+      "meaning_en": "even if / even though ...",
+      "meaning_vi": "dù ... đi nữa / cho dù ...",
+      "formations": [
+        {
+          "pos": "Verb",
+          "rule": "Vて + も (neg: Vない → Vなくても)",
+          "note_en": "Example: 雨が降っても, 行かなくても.",
+          "note_vi": "Ví dụ: 雨が降っても, 行かなくても."
+        },
+        {
+          "pos": "い-adj",
+          "rule": "Drop い + くても (いい→よくても)",
+          "note_en": "Example: 高くても.",
+          "note_vi": "Ví dụ: 高くても."
+        },
+        {
+          "pos": "な-adj / Noun",
+          "rule": "Aな / N + でも",
+          "note_en": "Example: 便利でも, 日曜日でも.",
+          "note_vi": "Ví dụ: 便利でも, 日曜日でも."
+        }
+      ],
+      "explanation_en": "Connects a concessive condition ('even if A, still B') where the expected outcome fails to hold or remains unchanged.",
+      "explanation_vi": "Diễn tả điều kiện nhượng bộ ('dù A xảy ra thì kết quả vẫn là B').",
+      "usage_conditions_en": "Use for hypothetical obstacles or surprising facts.",
+      "usage_conditions_vi": "Dùng cho trở ngại giả định hoặc điều trái với kỳ vọng thông thường.",
+      "restrictions_en": "Watch な-adjectives and nouns: use でも (NOT だても). Negative verbs use 〜なくても.",
+      "restrictions_vi": "Lưu ý danh từ và tính từ な dùng でも (không dùng だても). Phủ định động từ dùng 〜なくても.",
+      "register": "polite_and_plain",
+      "related_grammar_ids": [
+        "oe-grm-118",
+        "oe-grm-072"
+      ],
+      "contrasting_grammar_ids": [
+        "oe-grm-206"
+      ],
+      "contrast_notes_en": "〜ても (hypothetical/general 'even if') vs 〜のに (factual frustration 'even though', L45).",
+      "contrast_notes_vi": "〜ても ('dù ... đi nữa', giả định/chung) khác với 〜のに ('thế mà lại', thực tế trái kỳ vọng, Bài 45).",
+      "common_mistakes": [
+        {
+          "wrong_ja": "明日が雨ても、出かけます。",
+          "correct_ja": "明日が雨でも、出かけます。",
+          "note_en": "Use でも after nouns and な-adjectives.",
+          "note_vi": "Dùng でも sau danh từ và tính từ な."
+        }
+      ],
+      "examples": [
+        {
+          "ja": "高くても、いい靴を買いたいです。",
+          "en": "Even if they're expensive, I want to buy good shoes.",
+          "vi": "Dù đắt tôi vẫn muốn mua đôi giày tốt.",
+          "audio": ""
+        },
+        {
+          "ja": "日曜日でも、この店は開いています。",
+          "en": "Even on Sundays, this shop is open.",
+          "vi": "Dù là Chủ Nhật, cửa hàng này vẫn mở cửa.",
+          "audio": ""
+        }
+      ],
+      "source_evidence": [
+        {
+          "source_id": "LOCAL_MASTER_GRAMMAR_227",
+          "locator": "B25",
+          "role": "curriculum_mapping"
+        },
+        {
+          "source_id": "OCEAN_EMBER_ORIGINAL_V020",
+          "locator": "oe-grm-117",
+          "role": "original_authoring"
+        }
+      ],
+      "attribution": "Independently authored original content for Ocean & Ember JLPT Grammar v0.2.0.",
+      "editorial_status": "ai_authored_pending_human_qa",
+      "revision": {
+        "version": "0.2.0",
+        "updated_at": "2027-01-02",
+        "notes": "Initial v0.2.0 original authoring."
+      },
+      "future_card_slots": {
+        "cloze_prompt_ja": "雨＿＿、試合は中止しません。",
+        "production_prompt_en": "Say 'Even if it rains, the match won't be canceled.'",
+        "production_prompt_vi": "Hãy nói 'Dù trời mưa trận đấu vẫn không hủy.'"
+      }
+    },
+    {
+      "grammar_id": "oe-grm-118",
+      "guid": "yR$0X?5z(G",
+      "jlpt_estimate": "N5",
+      "minna_lesson": 25,
+      "secondary_lessons": [],
+      "pattern_ja": "いくら 〜ても",
+      "front_label_ja": "",
+      "reading_ja": "いくら 〜ても",
+      "meaning_en": "no matter how [much] ...",
+      "meaning_vi": "dù ... bao nhiêu đi nữa",
+      "formations": [
+        {
+          "pos": "Emphasis",
+          "rule": "いくら + Vても ／ Aくても ／ Aな・N でも",
+          "note_en": "Pair いくら with 〜ても for strong emphasis.",
+          "note_vi": "Kết hợp いくら với 〜ても để nhấn mạnh mức độ."
+        }
+      ],
+      "explanation_en": "Reinforces 〜ても with いくら ('no matter how much / how many / how hard') to emphasize that the result never changes.",
+      "explanation_vi": "Thêm いくら trước 〜ても để nhấn mạnh 'dù ... đến đâu / bao nhiêu đi nữa' thì kết quả vẫn không đổi.",
+      "usage_conditions_en": "Use for effort, price, repetition, or stubborn situations.",
+      "usage_conditions_vi": "Dùng cho nỗ lực, giá cả, lặp lại hoặc tình huống không thay đổi.",
+      "restrictions_en": "Never forget the 〜ても / 〜でも ending when using いくら in this concessive sense.",
+      "restrictions_vi": "Luôn kết thúc mệnh đề bằng 〜ても / 〜でも khi dùng いくら theo nghĩa nhượng bộ.",
+      "register": "polite_and_plain",
+      "related_grammar_ids": [
+        "oe-grm-117"
+      ],
+      "contrasting_grammar_ids": [],
+      "contrast_notes_en": "Compare plain 〜ても ('even if') with emphatic いくら 〜ても ('no matter how much').",
+      "contrast_notes_vi": "So sánh 〜ても ('dù') với いくら 〜ても ('dù ... đến mức nào đi nữa').",
+      "common_mistakes": [
+        {
+          "wrong_ja": "いくら考えて、わかりません。",
+          "correct_ja": "いくら考えても、わかりません。",
+          "note_en": "Pair いくら with 〜ても (not plain Vて).",
+          "note_vi": "Đi với いくら phải có 〜ても, không dừng ở Vて."
+        }
+      ],
+      "examples": [
+        {
+          "ja": "いくら練習しても、まだ速く弾けません。",
+          "en": "No matter how much I practice, I still can't play fast.",
+          "vi": "Dù luyện tập bao nhiêu đi nữa tôi vẫn chưa đánh nhanh được.",
+          "audio": ""
+        },
+        {
+          "ja": "いくら安くても、いらない物は買いません。",
+          "en": "No matter how cheap it is, I won't buy things I don't need.",
+          "vi": "Dù rẻ đến đâu tôi cũng không mua đồ không cần thiết.",
+          "audio": ""
+        }
+      ],
+      "source_evidence": [
+        {
+          "source_id": "LOCAL_MASTER_GRAMMAR_227",
+          "locator": "B25",
+          "role": "curriculum_mapping"
+        },
+        {
+          "source_id": "OCEAN_EMBER_ORIGINAL_V020",
+          "locator": "oe-grm-118",
+          "role": "original_authoring"
+        }
+      ],
+      "attribution": "Independently authored original content for Ocean & Ember JLPT Grammar v0.2.0.",
+      "editorial_status": "ai_authored_pending_human_qa",
+      "revision": {
+        "version": "0.2.0",
+        "updated_at": "2027-01-02",
+        "notes": "Initial v0.2.0 original authoring."
+      },
+      "future_card_slots": {
+        "cloze_prompt_ja": "＿＿待っても、バスが来ません。",
+        "production_prompt_en": "Say 'No matter how long I wait, the bus doesn't come.'",
+        "production_prompt_vi": "Hãy nói 'Dù chờ bao lâu xe buýt cũng không tới.'"
+      }
+    }
+  ]
+}
