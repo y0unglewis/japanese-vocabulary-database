@@ -1,0 +1,41 @@
+Anki backend version: 26.11
+
+--- Clean N5 import (118 notes, 25 lessons) ---
+PASS | 118 notes and 118 cards imported | notes=118, cards=118
+PASS | All cards are ord 0 (recognition only)
+PASS | Exact 118 GUIDs match N5 JSON
+PASS | Note type name & ID match config | id=2047100001
+PASS | All 25 lesson decks present
+PASS | Anki renders all 118 fronts with zero leakage
+PASS | Anki renders all 118 backs with no empty audio section
+PASS | No unrendered placeholders or errors in Anki rendering
+PASS | Anki Check Database (fix_integrity) OK | True
+PASS | No empty cards
+PASS | Anki Check Media OK (0 missing, 0 unused)
+
+--- Repeated import ---
+PASS | Repeated import: 0 new, 0 conflicting, exact count retained | new=0, updated=0, dup=118, conflicting=0
+PASS | TSV import preserves all 118 notes including leading-'#' GUIDs | notes=118, hash_guids=['#0({vX[igj'], new=117
+
+--- Pilot v0.1.0 -> cumulative N5 upgrade ---
+PASS | Baseline v0.1.0 pilot imported (27 notes/cards)
+PASS | Pilot-to-N5 upgrade yields 118 notes/cards with 91 new and 0 duplicates | new=91, updated=27, dup=0
+PASS | Pilot card scheduling state preserved | before=(4, 1, 4), after=(4, 1, 4)
+PASS | Pilot revlog preserved | revlog=1
+
+--- QA preview -> canonical N5 migration (['oe-grm-072', 'oe-grm-091']) ---
+PASS | QA promotion creates 0 duplicate notes | notes=118, cards=118, new=116, updated=2
+PASS | All promoted QA GUIDs exist exactly once | ['2Bb[Te+$Vk', 'JPM9?1::ik']
+PASS | Promoted QA card scheduling state preserved | before=(3, 1, 3), after=(3, 1, 3)
+PASS | Promoted QA revlog preserved | revlog=1
+
+--- Separate remaining QA fixture import (4 notes) ---
+PASS | QA fixture imports 4 notes/cards into preview deck
+
+--- Vocabulary isolation ---
+PASS | Imported N5+N4 vocabulary baseline (1386 notes/cards)
+PASS | Combined total is 1508 notes/cards (1386 vocab + 118 N5 + 4 QA) | notes=1508, cards=1508
+PASS | All 1386 vocabulary notes, fields, GUIDs, and model IDs completely unchanged
+PASS | Distinct note type IDs coexist (2000494194 and 2047100001)
+
+SUMMARY: 26/26 passed (Anki 26.11)

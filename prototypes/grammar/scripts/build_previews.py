@@ -10,6 +10,7 @@ SCRIPTS_DIR = Path(__file__).resolve().parent
 if str(SCRIPTS_DIR) not in sys.path:
     sys.path.insert(0, str(SCRIPTS_DIR))
 
+from build_grammar import load_n5_entries
 from render_fields import entry_to_fields, render_template
 
 ROOT = SCRIPTS_DIR.parent
@@ -17,13 +18,14 @@ DATA_DIR = ROOT / "data"
 TPL_DIR = ROOT / "templates"
 
 PREVIEW_GROUPS = [
-    ("Basic sentence patterns", ["oe-grm-001", "oe-grm-002"]),
-    ("Particles", ["oe-grm-004", "oe-grm-020", "oe-grm-024"]),
-    ("Verb conjugation", ["oe-grm-021", "oe-grm-022"]),
-    ("〜たことがある", ["oe-grm-091"]),
-    ("Potential form", ["oe-grm-124"]),
-    ("Passive form", ["oe-grm-171"]),
-    ("〜ので", ["oe-grm-183"]),
+    ("Basic sentence patterns (L01)", ["oe-grm-001", "oe-grm-002"]),
+    ("Particles (L01-L10)", ["oe-grm-004", "oe-grm-020", "oe-grm-030", "oe-grm-050"]),
+    ("Adjectives & Comparisons (L08-L12)", ["oe-grm-038", "oe-grm-062"]),
+    ("Verb conjugation & て-form (L04-L14)", ["oe-grm-021", "oe-grm-068", "oe-grm-071"]),
+    ("Permission & Experience (L15-L19 promoted)", ["oe-grm-072", "oe-grm-091"]),
+    ("Plain forms & Quotes (L20-L22)", ["oe-grm-094", "oe-grm-098", "oe-grm-103"]),
+    ("When, Giving/Receiving & Conditionals (L23-L25)", ["oe-grm-108", "oe-grm-114", "oe-grm-115"]),
+    ("N4 QA Fixture preview", ["oe-grm-124", "oe-grm-160", "oe-grm-171", "oe-grm-183"]),
 ]
 
 
@@ -31,8 +33,11 @@ def _load_all_entries() -> tuple[dict[str, dict], dict[str, dict]]:
     inv = json.loads((DATA_DIR / "inventory.json").read_text(encoding="utf-8"))
     inv_lookup = {e["grammar_id"]: e for e in inv["entries"]}
     entries: dict[str, dict] = {}
-    for fname in ("pilot_l01_l05.json", "qa_fixture.json"):
-        for e in json.loads((DATA_DIR / fname).read_text(encoding="utf-8"))["entries"]:
+    for e in load_n5_entries():
+        entries[e["grammar_id"]] = e
+    qa_path = DATA_DIR / "qa_fixture.json"
+    if qa_path.exists():
+        for e in json.loads(qa_path.read_text(encoding="utf-8"))["entries"]:
             entries[e["grammar_id"]] = e
     return inv_lookup, entries
 

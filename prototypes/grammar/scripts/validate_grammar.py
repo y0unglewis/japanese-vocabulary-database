@@ -148,6 +148,10 @@ def validate_coverage_matrix(inv_data: dict[str, Any], matrix_path: Path) -> lis
             errors.append(f"L{lesson:02d}: pilot_implemented mismatch")
         if int(row["qa_fixture_count"]) != qa_c:
             errors.append(f"L{lesson:02d}: qa_fixture_count mismatch")
+        if "n5_implemented" in row:
+            n5_c = sum(1 for e in items if e["implementation_status"] in ("pilot_ready", "implemented_n5"))
+            if int(row["n5_implemented"]) != n5_c:
+                errors.append(f"L{lesson:02d}: n5_implemented mismatch ({row['n5_implemented']} != {n5_c})")
     return errors
 
 
@@ -284,11 +288,40 @@ def main() -> int:
 
     inv_lookup = {e["grammar_id"]: e for e in inv["entries"]}
 
-    for fname in ("pilot_l01_l05.json", "qa_fixture.json"):
+    batch_files = (
+        "pilot_l01_l05.json",
+        "n5_l06_l10.json",
+        "n5_l11_l15.json",
+        "n5_l16_l20.json",
+        "n5_l21_l25.json",
+        "qa_fixture.json",
+    )
+    global_ids: dict[str, str] = {}
+    global_guids: dict[str, str] = {}
+    global_nids: dict[int, str] = {}
+    global_cids: dict[int, str] = {}
+    for fname in batch_files:
         path = DATA_DIR / fname
         if path.exists():
             data = json.loads(path.read_text(encoding="utf-8"))
             errors.extend(validate_entries(data["entries"], inv_lookup, fname))
+            for e in data["entries"]:
+                gid = e["grammar_id"]
+                guid = e["guid"]
+                nid = make_note_id(gid)
+                cid = make_card_id(gid, 0)
+                if gid in global_ids:
+                    errors.append(f"Global duplicate grammar_id {gid} in {global_ids[gid]} and {fname}")
+                if guid in global_guids:
+                    errors.append(f"Global duplicate guid {guid} in {global_guids[guid]} and {fname}")
+                if nid in global_nids:
+                    errors.append(f"Global duplicate note_id {nid} in {global_nids[nid]} and {fname}")
+                if cid in global_cids:
+                    errors.append(f"Global duplicate card_id {cid} in {global_cids[cid]} and {fname}")
+                global_ids[gid] = fname
+                global_guids[guid] = fname
+                global_nids[nid] = fname
+                global_cids[cid] = fname
 
     nt = json.loads((TPL_DIR / "notetype.json").read_text(encoding="utf-8"))
     nt_fields = [f["name"] for f in nt["flds"]]

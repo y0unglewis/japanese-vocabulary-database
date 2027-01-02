@@ -172,10 +172,16 @@ def export_tsv(
             deck_name, _ = _deck_assignment(entry, use_qa_deck)
             fields = entry_to_fields(entry, inv_lookup)
             tags = " ".join(entry_to_tags(entry, inv_lookup.get(entry["grammar_id"])))
-            row = [entry["guid"], CONFIG["note_type_name"], deck_name]
-            row.extend(fields[name] for name in FIELD_NAMES)
-            row.append(tags)
-            w.writerow(row)
+            guid = entry["guid"]
+            # Anki's TSV importer treats unquoted lines starting with '#' as comments.
+            if guid.startswith("#"):
+                f.write(f'"{guid}"\t')
+                w.writerow([CONFIG["note_type_name"], deck_name, *[fields[name] for name in FIELD_NAMES], tags])
+            else:
+                row = [guid, CONFIG["note_type_name"], deck_name]
+                row.extend(fields[name] for name in FIELD_NAMES)
+                row.append(tags)
+                w.writerow(row)
 
 
 def export_apkg(
@@ -286,10 +292,36 @@ def export_apkg(
         put("media", b"{}")
 
 
+N5_BATCH_FILES = (
+    "pilot_l01_l05.json",
+    "n5_l06_l10.json",
+    "n5_l11_l15.json",
+    "n5_l16_l20.json",
+    "n5_l21_l25.json",
+)
+
+
+def load_n5_entries() -> list[dict[str, Any]]:
+    result: list[dict[str, Any]] = []
+    seen: set[str] = set()
+    for fname in N5_BATCH_FILES:
+        path = DATA_DIR / fname
+        if not path.exists():
+            continue
+        for entry in json.loads(path.read_text(encoding="utf-8"))["entries"]:
+            gid = entry["grammar_id"]
+            if gid in seen:
+                raise ValueError(f"Duplicate N5 grammar_id across batch files: {gid}")
+            seen.add(gid)
+            result.append(entry)
+    return result
+
+
 def load_entries(scope: str, lesson: int | None = None) -> tuple[list[dict[str, Any]], bool]:
     pilot_path = DATA_DIR / "pilot_l01_l05.json"
     qa_path = DATA_DIR / "qa_fixture.json"
     pilot = json.loads(pilot_path.read_text(encoding="utf-8"))["entries"] if pilot_path.exists() else []
+    n5_all = load_n5_entries()
     qa = json.loads(qa_path.read_text(encoding="utf-8"))["entries"] if qa_path.exists() else []
 
     if scope == "pilot":
@@ -299,13 +331,17 @@ def load_entries(scope: str, lesson: int | None = None) -> tuple[list[dict[str, 
     if scope == "lesson":
         if lesson is None:
             raise ValueError("--lesson required when --scope lesson")
-        return [e for e in pilot if e["minna_lesson"] == lesson], False
+        return [e for e in n5_all if e["minna_lesson"] == lesson], False
     if scope == "n5":
-        return [e for e in pilot if e["minna_lesson"] <= 25], False
+        return [e for e in n5_all if e["minna_lesson"] <= 25], False
     if scope == "n4":
-        return [e for e in pilot if e["minna_lesson"] >= 26], False
+        return [e for e in n5_all if e["minna_lesson"] >= 26], False
     if scope == "combined":
-        return pilot + qa, False
+        n5_ids = {e["grammar_id"] for e in n5_all}
+        overlap = n5_ids & {e["grammar_id"] for e in qa}
+        if overlap:
+            raise ValueError(f"Unpromoted overlap between N5 and qa_fixture: {sorted(overlap)}")
+        return n5_all + qa, False
     raise ValueError(f"Unknown scope: {scope}")
 
 

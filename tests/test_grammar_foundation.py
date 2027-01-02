@@ -1,4 +1,4 @@
-"""Validation, rendering, APKG integrity, and import-compatibility tests for Ocean & Ember Grammar v0.1.0."""
+"""Validation, rendering, APKG integrity, and import-compatibility tests for Ocean & Ember Grammar v0.2.0."""
 from __future__ import annotations
 
 import copy
@@ -21,7 +21,7 @@ TPL_DIR = GRAMMAR_ROOT / "templates"
 if str(SCRIPTS_DIR) not in sys.path:
     sys.path.insert(0, str(SCRIPTS_DIR))
 
-from build_grammar import export_apkg, export_tsv
+from build_grammar import export_apkg, export_tsv, load_n5_entries
 from ids import (
     CONFIG,
     all_grammar_reserved_ids,
@@ -73,6 +73,7 @@ class GrammarFoundationTests(unittest.TestCase):
         cls.inv = json.loads((DATA_DIR / "inventory.json").read_text(encoding="utf-8"))
         cls.inv_lookup = {e["grammar_id"]: e for e in cls.inv["entries"]}
         cls.pilot = json.loads((DATA_DIR / "pilot_l01_l05.json").read_text(encoding="utf-8"))["entries"]
+        cls.n5_all = load_n5_entries()
         cls.qa = json.loads((DATA_DIR / "qa_fixture.json").read_text(encoding="utf-8"))["entries"]
         cls.front_tpl = (TPL_DIR / "front.html").read_text(encoding="utf-8")
         cls.back_tpl = (TPL_DIR / "back.html").read_text(encoding="utf-8")
@@ -83,19 +84,23 @@ class GrammarFoundationTests(unittest.TestCase):
         self.assertEqual(self.inv["counts"]["n5_l01_l25"], 118)
         self.assertEqual(self.inv["counts"]["n4_l26_l50"], 109)
         self.assertEqual(self.inv["counts"]["pilot_ready"], 27)
-        self.assertEqual(self.inv["counts"]["qa_fixture"], 6)
+        self.assertEqual(self.inv["counts"]["implemented_n5"], 91)
+        self.assertEqual(self.inv["counts"]["qa_fixture"], 4)
 
-    def test_pilot_and_qa_fixture_schema_and_pedagogy(self) -> None:
+    def test_full_n5_and_remaining_qa_fixture_schema(self) -> None:
         self.assertEqual(len(self.pilot), 27)
-        self.assertEqual(len(self.qa), 6)
-        self.assertEqual(validate_entries(self.pilot, self.inv_lookup, "pilot"), [])
+        self.assertEqual(len(self.n5_all), 118)
+        self.assertEqual(sorted({e["minna_lesson"] for e in self.n5_all}), list(range(1, 26)))
+        self.assertEqual(len(self.qa), 4)
+        self.assertEqual(validate_entries(self.n5_all, self.inv_lookup, "n5_all"), [])
         self.assertEqual(validate_entries(self.qa, self.inv_lookup, "qa_fixture"), [])
-        # Ensure later QA fixture stays separate from L01-L05 pilot
-        pilot_ids = {e["grammar_id"] for e in self.pilot}
+        # Ensure promoted N5 fixtures live in N5 and NOT in qa_fixture
+        n5_ids = {e["grammar_id"] for e in self.n5_all}
         qa_ids = {e["grammar_id"] for e in self.qa}
-        self.assertFalse(pilot_ids & qa_ids)
-        for req_qa in ("oe-grm-072", "oe-grm-091", "oe-grm-124", "oe-grm-160", "oe-grm-171", "oe-grm-183"):
-            self.assertIn(req_qa, qa_ids)
+        self.assertFalse(n5_ids & qa_ids)
+        self.assertIn("oe-grm-072", n5_ids)
+        self.assertIn("oe-grm-091", n5_ids)
+        self.assertEqual(qa_ids, {"oe-grm-124", "oe-grm-160", "oe-grm-171", "oe-grm-183"})
 
     def test_stable_ids_and_duplicate_detection(self) -> None:
         first = self.pilot[0]
@@ -106,7 +111,6 @@ class GrammarFoundationTests(unittest.TestCase):
         self.assertEqual(make_note_id(first["grammar_id"]), make_note_id(modified["grammar_id"]))
         self.assertEqual(make_card_id(first["grammar_id"], 0), make_card_id(modified["grammar_id"], 0))
 
-        # Duplicate detection must flag repeated entries
         dup_list = [first, copy.deepcopy(first)]
         errs = validate_entries(dup_list, self.inv_lookup, "dup_test")
         self.assertTrue(any("duplicate" in e.lower() for e in errs))
@@ -116,7 +120,7 @@ class GrammarFoundationTests(unittest.TestCase):
         grammar_ids = all_grammar_reserved_ids()
         vocab_ids = set(CONFIG["reserved_vocabulary_ids"])
         self.assertFalse(grammar_ids & vocab_ids)
-        for entry in self.pilot + self.qa:
+        for entry in self.n5_all + self.qa:
             self.assertEqual(entry["pattern_ja"], unicodedata.normalize("NFC", entry["pattern_ja"]))
             for ex in entry["examples"]:
                 self.assertEqual(ex["ja"], unicodedata.normalize("NFC", ex["ja"]))
@@ -124,7 +128,7 @@ class GrammarFoundationTests(unittest.TestCase):
                 self.assertTrue(ex["vi"].strip())
 
     def test_front_no_leakage_and_back_no_empty_sections(self) -> None:
-        for entry in self.pilot + self.qa:
+        for entry in self.n5_all + self.qa:
             fields = entry_to_fields(entry, self.inv_lookup)
             front = render_template(self.front_tpl, fields)
             back = render_template(self.back_tpl, fields)
@@ -137,7 +141,6 @@ class GrammarFoundationTests(unittest.TestCase):
             self.assertIn("block-examples", back)
             self.assertIn("block-formation", back)
 
-        # Verify audio section renders only when valid audio exists
         with_audio = copy.deepcopy(self.pilot[0])
         with_audio["examples"][0]["audio"] = "oeg_test_001.mp3"
         fields_audio = entry_to_fields(with_audio, self.inv_lookup)
@@ -153,37 +156,34 @@ class GrammarFoundationTests(unittest.TestCase):
         self.assertNotIn("<script", self.front_tpl.lower())
         self.assertNotIn("<script", self.back_tpl.lower())
 
-    def test_apkg_integrity_and_deterministic_rebuild(self) -> None:
+    def test_full_n5_apkg_integrity_and_deterministic_rebuild(self) -> None:
         with tempfile.TemporaryDirectory() as td:
-            p1 = Path(td) / "pilot1.apkg"
-            p2 = Path(td) / "pilot2.apkg"
-            tsv = Path(td) / "pilot.tsv"
-            export_apkg(self.pilot, self.inv_lookup, p1)
-            export_apkg(self.pilot, self.inv_lookup, p2)
-            export_tsv(self.pilot, self.inv_lookup, tsv)
+            p1 = Path(td) / "n5_1.apkg"
+            p2 = Path(td) / "n5_2.apkg"
+            tsv = Path(td) / "n5.tsv"
+            export_apkg(self.n5_all, self.inv_lookup, p1)
+            export_apkg(self.n5_all, self.inv_lookup, p2)
+            export_tsv(self.n5_all, self.inv_lookup, tsv)
 
-            # Two consecutive builds on the same host must be byte-identical
             self.assertEqual(_sha256_file(p1), _sha256_file(p2))
 
             info = _read_apkg(p1)
             self.assertEqual(info["integrity"], "ok")
-            self.assertEqual(len(info["notes"]), 27)
-            self.assertEqual(len(info["cards"]), 27)
+            self.assertEqual(len(info["notes"]), 118)
+            self.assertEqual(len(info["cards"]), 118)
             self.assertEqual({c[3] for c in info["cards"]}, {0})
             self.assertEqual(info["revlog_count"], 0)
             self.assertIn(str(CONFIG["note_type_id"]), info["models"])
             self.assertEqual(len(info["models"][str(CONFIG["note_type_id"])]["tmpls"]), 1)
 
-            # Verify TSV header & row count
             lines = tsv.read_text(encoding="utf-8").splitlines()
             data_lines = [ln for ln in lines if not ln.startswith("#")]
-            self.assertEqual(len(data_lines), 27)
-            sample_cols = next(csv.reader([data_lines[0]], delimiter="\t"))
-            self.assertEqual(len(sample_cols), len(FIELD_NAMES) + 4)
+            self.assertEqual(len(data_lines), 118)
+            parsed_rows = list(csv.reader(data_lines, delimiter="\t"))
+            self.assertTrue(any(r[0] == "#0({vX[igj" for r in parsed_rows))
+            self.assertEqual(len(parsed_rows[0]), len(FIELD_NAMES) + 4)
 
-    def test_individual_lessons_and_full_import_compat_simulation(self) -> None:
-        """Simulate importing L01-L05 individually, adding review state, then updating from full pilot APKG."""
-        expected_counts = {1: 6, 2: 5, 3: 5, 4: 6, 5: 5}
+    def test_all_25_lessons_and_full_n5_import_compat_simulation(self) -> None:
         with tempfile.TemporaryDirectory() as td:
             td_path = Path(td)
             merged_db = td_path / "merged.anki2"
@@ -195,43 +195,41 @@ class GrammarFoundationTests(unittest.TestCase):
                 CREATE TABLE revlog (id integer primary key, cid integer not null, ease integer not null);
                 """
             )
-            # Import individual lessons 1..5
-            for lesson, expected in expected_counts.items():
-                l_entries = [e for e in self.pilot if e["minna_lesson"] == lesson]
-                self.assertEqual(len(l_entries), expected)
+            total = 0
+            for lesson in range(1, 26):
+                l_entries = [e for e in self.n5_all if e["minna_lesson"] == lesson]
+                self.assertGreater(len(l_entries), 0)
                 apkg = td_path / f"l{lesson:02d}.apkg"
                 export_apkg(l_entries, self.inv_lookup, apkg)
                 info = _read_apkg(apkg)
                 self.assertEqual(info["integrity"], "ok")
-                self.assertEqual(len(info["notes"]), expected)
-                self.assertEqual(len(info["cards"]), expected)
+                self.assertEqual(len(info["notes"]), len(l_entries))
+                self.assertEqual(len(info["cards"]), len(l_entries))
                 self.assertEqual({c[2] for c in info["cards"]}, {deck_id_for_lesson(lesson)})
+                total += len(l_entries)
                 for n in info["notes"]:
                     conn.execute("INSERT INTO notes VALUES (?,?,?,?)", (n[0], n[1], n[6], n[3]))
                 for c in info["cards"]:
                     conn.execute("INSERT INTO cards VALUES (?,?,?,?,?)", (c[0], c[1], c[2], 0, 0))
+            self.assertEqual(total, 118)
 
-            # Simulate review history on the first card
             first_cid = conn.execute("SELECT id FROM cards ORDER BY id LIMIT 1").fetchone()[0]
             conn.execute("UPDATE cards SET ivl=14, reps=4 WHERE id=?", (first_cid,))
             conn.execute("INSERT INTO revlog VALUES (1001, ?, 3)", (first_cid,))
             conn.commit()
 
-            # Build full pilot APKG and apply GUID-keyed update (matching Anki update semantics)
-            full_apkg = td_path / "full_pilot.apkg"
-            export_apkg(self.pilot, self.inv_lookup, full_apkg)
+            full_apkg = td_path / "full_n5.apkg"
+            export_apkg(self.n5_all, self.inv_lookup, full_apkg)
             full_info = _read_apkg(full_apkg)
             for n in full_info["notes"]:
                 existing = conn.execute("SELECT id FROM notes WHERE guid=?", (n[1],)).fetchone()
-                self.assertIsNotNone(existing, f"Expected existing GUID {n[1]} with no duplicate insert")
+                self.assertIsNotNone(existing)
                 conn.execute("UPDATE notes SET flds=?, mod=? WHERE guid=?", (n[6], n[3] + 1, n[1]))
             conn.commit()
 
-            # Verify zero duplicates & review history preserved
-            self.assertEqual(conn.execute("SELECT count(*) FROM notes").fetchone()[0], 27)
-            self.assertEqual(conn.execute("SELECT count(*) FROM cards").fetchone()[0], 27)
-            ivl, reps = conn.execute("SELECT ivl, reps FROM cards WHERE id=?", (first_cid,)).fetchone()
-            self.assertEqual((ivl, reps), (14, 4))
+            self.assertEqual(conn.execute("SELECT count(*) FROM notes").fetchone()[0], 118)
+            self.assertEqual(conn.execute("SELECT count(*) FROM cards").fetchone()[0], 118)
+            self.assertEqual(conn.execute("SELECT ivl, reps FROM cards WHERE id=?", (first_cid,)).fetchone(), (14, 4))
             self.assertEqual(conn.execute("SELECT count(*) FROM revlog").fetchone()[0], 1)
             conn.close()
 
@@ -241,8 +239,8 @@ class GrammarFoundationTests(unittest.TestCase):
             export_apkg(self.qa, self.inv_lookup, qa_apkg, use_qa_deck=True)
             info = _read_apkg(qa_apkg)
             self.assertEqual(info["integrity"], "ok")
-            self.assertEqual(len(info["notes"]), 6)
-            self.assertEqual(len(info["cards"]), 6)
+            self.assertEqual(len(info["notes"]), 4)
+            self.assertEqual(len(info["cards"]), 4)
             qa_did = str(CONFIG["deck_hierarchy"]["qa_fixture"]["id"])
             self.assertIn(qa_did, info["decks"])
             self.assertEqual({c[2] for c in info["cards"]}, {int(qa_did)})
@@ -260,9 +258,10 @@ class GrammarFoundationTests(unittest.TestCase):
                 self.assertNotIn("{{", html_text)
             desktop = paths["desktop"].read_text(encoding="utf-8")
             mobile = paths["mobile"].read_text(encoding="utf-8")
+            import html as html_mod
             for group_name, gids in PREVIEW_GROUPS:
-                self.assertIn(group_name, desktop)
-                self.assertIn(group_name, mobile)
+                self.assertIn(html_mod.escape(group_name), desktop)
+                self.assertIn(html_mod.escape(group_name), mobile)
                 for gid in gids:
                     self.assertIn(gid, desktop)
                     self.assertIn(gid, mobile)

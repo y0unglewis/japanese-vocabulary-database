@@ -48,8 +48,9 @@ See [PR #4](https://github.com/y0unglewis/japanese-vocabulary-database/pull/4) f
 
 ## Ocean & Ember JLPT N5/N4 Grammar (isolated workstream)
 - [x] v0.1.0: Canonical schema, 50-lesson Minna no Nihongo inventory (227 entries: 118 N5 / 109 N4), coverage matrix, source registry, review queue, Ocean & Ember grammar templates/CSS, deterministic IDs, stdlib TSV/APKG builder, 27-note L01–L05 pilot, 6-note separate QA fixture, 9 regression tests, and local resumable checkpoint.
-- [ ] v0.1.0 gate: Owner acceptance of pilot rendering/style, live Anki backend import test, and real-device Desktop/AnkiDroid check.
-- [ ] v0.2.0: Complete N5 grammar (Minna L06–L25, remaining 91 notes in ~5-lesson batches).
+- [x] v0.1.0 gate: Accepted by owner and merged into `develop` via PR #10 (`4f67ba9`).
+- [x] v0.2.0: Complete all 118 N5 grammar entries (Minna L01–L25: 27 pilot + 91 new across 4 batches; promoted `oe-grm-072` & `oe-grm-091`; Draft PR #11).
+- [ ] v0.2.0 gate: Owner acceptance, human/native linguistic QA, and real-device Desktop/AnkiDroid check.
 - [ ] v0.3.0: Complete N4 grammar (Minna L26–L50, 109 notes in ~5-lesson batches).
 - [ ] v0.4.0: Full linguistic & editorial QA and resolve `prototypes/grammar/data/review_queue.tsv`.
 - [ ] v0.5.0: Example sentence audio generation (VOICEVOX integration, manual controls, manifests).
