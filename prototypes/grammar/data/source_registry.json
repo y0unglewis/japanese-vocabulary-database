@@ -1,0 +1,59 @@
+{
+  "audit_date": "2027-01-02",
+  "authorship_policy": "All grammar explanations, formation rules, mistake notes, contrast notes, and Japanese/English/Vietnamese example sentences committed to this repository are independently authored original material. Private local references are used strictly for curriculum coverage auditing and structural verification; no textbook sentences or proprietary explanations are copied or redistributed.",
+  "available_local_references": [
+    {
+      "source_id": "LOCAL_MASTER_GRAMMAR_227",
+      "filename": "master_grammar.json",
+      "bytes": 130722,
+      "sha256": null,
+      "entries": 227,
+      "scope": "Minna no Nihongo Lessons 1-50 (118 in L01-L25, 109 in L26-L50)",
+      "redistribution": "private_reference_only",
+      "usage": "Structural curriculum audit and lesson mapping verification only; prose and examples excluded from public repository."
+    },
+    {
+      "source_id": "LOCAL_MINNA_1_TSV",
+      "filename": "05_MINNA_1_GRAMMAR.tsv",
+      "bytes": 30072,
+      "sha256": null,
+      "entries": 118,
+      "scope": "Minna no Nihongo Book 1 (Lessons 1-25)",
+      "redistribution": "private_reference_only",
+      "usage": "Cross-check only; not redistributed."
+    },
+    {
+      "source_id": "LOCAL_MINNA_2_TSV",
+      "filename": "06_MINNA_2_GRAMMAR.tsv",
+      "bytes": 32541,
+      "sha256": null,
+      "entries": 109,
+      "scope": "Minna no Nihongo Book 2 (Lessons 26-50)",
+      "redistribution": "private_reference_only",
+      "usage": "Cross-check only; not redistributed."
+    },
+    {
+      "source_id": "REPO_OCEAN_EMBER_VOCAB_STYLE",
+      "filename": "templates/anki/ocean-and-ember/style.css",
+      "redistribution": "repository_internal",
+      "usage": "Visual palette and card-body design tokens reused in independent grammar CSS."
+    }
+  ],
+  "missing_references": [
+    {
+      "name": "JLPT_Learning_Collection_Master_Prompt*.md",
+      "status": "not_found_locally",
+      "impact": "Deck hierarchy and Mode B requirements were implemented directly from the user specification."
+    },
+    {
+      "name": "JLPT_Mode_B_Starter_01.zip",
+      "status": "not_found_locally",
+      "impact": "Built grammar foundation cleanly from scratch without relying on starter zip contents."
+    },
+    {
+      "name": "NGBB20PH81P20THBA20L8A%20JP.apkg",
+      "status": "not_found_locally",
+      "impact": "N1 grammar reference APKG was not available for structural comparison."
+    }
+  ]
+}
