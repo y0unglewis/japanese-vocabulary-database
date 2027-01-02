@@ -539,10 +539,10 @@
       "contrast_notes_vi": "Đặt trợ từ は của câu chính ngay sau danh từ trung tâm N.",
       "common_mistakes": [
         {
-          "wrong_ja": "私が昨日は買った本はおもしろいです。",
+          "wrong_ja": "私は昨日買った本はおもしろいです。",
           "correct_ja": "私が昨日買った本はおもしろいです。",
-          "note_en": "Inside the modifier clause, use が (not は) for the subject.",
-          "note_vi": "Trong mệnh đề bổ nghĩa, dùng が (không dùng は) cho chủ ngữ."
+          "note_en": "Inside the modifier clause, use が (not は) for the subject (私が昨日買った本).",
+          "note_vi": "Trong mệnh đề bổ nghĩa, dùng が (không dùng は) cho chủ ngữ (私が昨日買った本)."
         }
       ],
       "examples": [
@@ -1640,10 +1640,10 @@
       "contrast_notes_vi": "〜ても ('dù ... đi nữa', giả định/chung) khác với 〜のに ('thế mà lại', thực tế trái kỳ vọng, Bài 45).",
       "common_mistakes": [
         {
-          "wrong_ja": "明日が雨ても、出かけます。",
-          "correct_ja": "明日が雨でも、出かけます。",
-          "note_en": "Use でも after nouns and な-adjectives.",
-          "note_vi": "Dùng でも sau danh từ và tính từ な."
+          "wrong_ja": "明日は雨ても、出かけます。",
+          "correct_ja": "明日は雨でも、出かけます。",
+          "note_en": "Use でも (not ても) after nouns and な-adjectives, and natural topic particle は after 明日.",
+          "note_vi": "Dùng でも (không dùng ても) sau danh từ và tính từ な, và dùng trợ từ は tự nhiên sau 明日."
         }
       ],
       "examples": [

@@ -288,10 +288,10 @@
       "contrast_notes_vi": "〜ませんか mời lịch sự/nhẹ nhàng hơn; 〜ましょう đồng ý hoặc đề nghị trực tiếp ('Chúng ta hãy...').",
       "common_mistakes": [
         {
-          "wrong_ja": "いっしょに昼ごはんを食べませんかはい。",
-          "correct_ja": "ええ、食べましょう。",
-          "note_en": "Accept naturally with ええ、〜ましょう (not just repeating ませんか).",
-          "note_vi": "Đáp lại tự nhiên bằng ええ、〜ましょう."
+          "wrong_ja": "いっしょに昼ごはんを食べませんですか。",
+          "correct_ja": "いっしょに昼ごはんを食べませんか。",
+          "note_en": "Attach か directly after ません without inserting です.",
+          "note_vi": "Gắn trực tiếp か sau ません, không chèn です."
         }
       ],
       "examples": [
@@ -772,8 +772,8 @@
       "explanation_vi": "Hỏi xem một việc dự kiến đã làm xong chưa (もう) và trả lời ngắn gọn 'chưa' bằng まだです.",
       "usage_conditions_en": "Use for meals, homework, emails, tickets, or daily tasks.",
       "usage_conditions_vi": "Dùng cho bữa ăn, bài tập, email hoặc công việc hằng ngày.",
-      "restrictions_en": "Do NOT reply いいえ、〜ませんでした to もう 〜ましたか; that means 'No, I didn't (and won't)', not 'not yet'.",
-      "restrictions_vi": "Không trả lời いいえ、〜ませんでした cho câu hỏi もう 〜ましたか (nghe như đã bỏ qua luôn chứ không phải 'chưa làm').",
+      "restrictions_en": "Contextually, do not reply いいえ、まだ食べません (grammatically valid for 'I won't eat yet') or いいえ、〜ませんでした ('I didn't') when you simply mean 'not yet' in answer to もう 〜ましたか; use いいえ、まだです.",
+      "restrictions_vi": "Về mặt ngữ cảnh, không dùng いいえ、まだ食べません (đúng ngữ pháp nhưng mang nghĩa 'chưa định ăn bây giờ') hay いいえ、〜ませんでした ('đã không làm') để trả lời 'chưa làm xong' cho もう 〜ましたか; hãy dùng いいえ、まだです.",
       "register": "polite",
       "related_grammar_ids": [
         "oe-grm-022"
@@ -785,10 +785,10 @@
       "contrast_notes_vi": "Ở Bài 7 dùng まだです; đến Bài 31 sẽ học dạng đầy đủ まだ 〜ていません.",
       "common_mistakes": [
         {
-          "wrong_ja": "いいえ、まだ食べません。",
+          "wrong_ja": "いいえ、まだじゃありません。",
           "correct_ja": "いいえ、まだです。",
-          "note_en": "Use まだです (not まだ食べません) to answer 'not yet' to もう 〜ましたか.",
-          "note_vi": "Dùng まだです để trả lời 'chưa' cho câu hỏi もう 〜ましたか."
+          "note_en": "Do not negate まだです as まだじゃありません; まだ already means 'not yet'.",
+          "note_vi": "Không phủ định まだです thành まだじゃありません; bản thân まだ đã mang nghĩa 'vẫn chưa'."
         }
       ],
       "examples": [
@@ -1214,10 +1214,10 @@
       "contrast_notes_vi": "どうですか hỏi cảm nhận/đánh giá chung; どんな + N hỏi đặc điểm cụ thể ('loại như thế nào').",
       "common_mistakes": [
         {
-          "wrong_ja": "日本の生活はどんなですか。",
+          "wrong_ja": "日本の生活はどうなですか。",
           "correct_ja": "日本の生活はどうですか。",
-          "note_en": "Use どうですか when asking an open impression without a following noun.",
-          "note_vi": "Dùng どうですか khi hỏi cảm nhận không kèm danh từ theo sau."
+          "note_en": "Attach ですか directly to どう; do not insert な.",
+          "note_vi": "Gắn trực tiếp ですか sau どう, không chèn な."
         }
       ],
       "examples": [
@@ -1282,8 +1282,8 @@
       "explanation_vi": "Hỏi đặc điểm tính chất hoặc phân loại của một danh từ.",
       "usage_conditions_en": "Use when requesting an adjective description of a town, person, movie, or food.",
       "usage_conditions_vi": "Dùng khi muốn người nghe mô tả thành phố, người, bộ phim hoặc món ăn.",
-      "restrictions_en": "どんな MUST be followed immediately by a noun; never use どんなですか alone (use どうですか instead).",
-      "restrictions_vi": "Sau どんな BẮT BUỘC có danh từ; không dùng どんなですか đứng một mình.",
+      "restrictions_en": "In standard Japanese, どんな modifies a following noun (どんな町ですか); to ask without a noun, use どうですか.",
+      "restrictions_vi": "Trong tiếng Nhật chuẩn, どんな bổ nghĩa cho danh từ đứng ngay sau (どんな町ですか); khi không có danh từ, dùng どうですか.",
       "register": "polite",
       "related_grammar_ids": [
         "oe-grm-042"
@@ -1295,10 +1295,10 @@
       "contrast_notes_vi": "どんな + N hỏi 'N là loại như thế nào'; どうですか hỏi 'N ra sao'.",
       "common_mistakes": [
         {
-          "wrong_ja": "東京はどんなですか。",
-          "correct_ja": "東京はどうですか。／東京はどんな町ですか。",
-          "note_en": "Follow どんな with a noun, or use どうですか.",
-          "note_vi": "Sau どんな phải có danh từ, hoặc đổi thành どうですか."
+          "wrong_ja": "東京はどんなな町ですか。",
+          "correct_ja": "東京はどんな町ですか。",
+          "note_en": "Attach a noun directly after どんな without adding an extra な.",
+          "note_vi": "Gắn trực tiếp danh từ sau どんな, không thêm な."
         }
       ],
       "examples": [

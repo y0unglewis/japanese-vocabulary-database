@@ -121,14 +121,14 @@
         "oe-grm-076",
         "oe-grm-089"
       ],
-      "contrast_notes_en": "V₁てから V₂ ('after V₁') vs V₁辞書形 + 前に V₂ ('before V₁', L18).",
-      "contrast_notes_vi": "V₁てから V₂ ('sau khi V₁') đối lập với V₁辞書形 + 前に V₂ ('trước khi V₁', Bài 18).",
+      "contrast_notes_en": "V₁てから V₂ ('after V₁') vs V₁辞書形 + 前に V₂ ('before V₁', L18). Note also that V₁たから is grammatically valid but means 'because V₁' (L09), not 'after V₁'.",
+      "contrast_notes_vi": "V₁てから V₂ ('sau khi V₁') đối lập với V₁辞書形 + 前に V₂ ('trước khi V₁', Bài 18). Lưu ý V₁たから vẫn đúng ngữ pháp nhưng mang nghĩa 'vì đã V₁' (Bài 9), không phải 'sau khi'.",
       "common_mistakes": [
         {
-          "wrong_ja": "手を洗ったから、食べます。",
+          "wrong_ja": "手を洗うてから、食べます。",
           "correct_ja": "手を洗ってから、食べます。",
-          "note_en": "Use てから for 'after doing'; たから means 'because (I did)'.",
-          "note_vi": "Dùng てから để nói 'sau khi làm'; たから mang nghĩa 'vì đã làm'."
+          "note_en": "Use the て-form (洗って), not the dictionary form, before から.",
+          "note_vi": "Phải chia sang thể て (洗って), không gắn てから vào thể từ điển."
         }
       ],
       "examples": [
@@ -205,10 +205,10 @@
       "contrast_notes_vi": "N₁ đặt khung chủ đề (は); N₂ chỉ rõ bộ phận được đánh giá (が).",
       "common_mistakes": [
         {
-          "wrong_ja": "この町が食べ物はおいしいです。",
+          "wrong_ja": "この町は食べ物でおいしいです。",
           "correct_ja": "この町は食べ物がおいしいです。",
-          "note_en": "Place は after the main topic (この町) and が after the attribute (食べ物).",
-          "note_vi": "Đặt は sau chủ đề chính và が sau đặc điểm được miêu tả."
+          "note_en": "Mark the evaluated attribute with が (not で).",
+          "note_vi": "Đánh dấu đặc điểm được miêu tả bằng が (không dùng で)."
         }
       ],
       "examples": [
@@ -635,10 +635,10 @@
       "contrast_notes_vi": "〜なくてもいい = không cần làm (tùy chọn). 〜てはいけません = bị cấm (không được làm).",
       "common_mistakes": [
         {
-          "wrong_ja": "明日は来ないでもいいです。",
+          "wrong_ja": "明日は来ないくてもいいです。",
           "correct_ja": "明日は来なくてもいいです。",
-          "note_en": "Drop い and add くてもいいです (not ないでもいい).",
-          "note_vi": "Bỏ い và đổi thành くてもいいです."
+          "note_en": "Drop the final い from Vない before adding くてもいいです (来ない → 来なくてもいいです).",
+          "note_vi": "Bỏ い cuối của Vない trước khi gắn くてもいいです (来ない → 来なくてもいいです)."
         }
       ],
       "examples": [
@@ -1467,10 +1467,10 @@
       "contrast_notes_vi": "〜くなる／〜になる (tự trở nên) khác với 〜くする／〜にする (chủ động làm cho thành, Bài 44).",
       "common_mistakes": [
         {
-          "wrong_ja": "日本語が上手くなりました。",
-          "correct_ja": "日本語が上手になりました。",
-          "note_en": "上手 is a な-adjective, so use に (not く) before なります.",
-          "note_vi": "上手 là tính từ な nên dùng に (không dùng く) trước なります."
+          "wrong_ja": "部屋が静かくなりました。",
+          "correct_ja": "部屋が静かになりました。",
+          "note_en": "静か is a な-adjective, so use に (not く) before なります.",
+          "note_vi": "静か là tính từ な nên dùng に (không dùng く) trước なります."
         }
       ],
       "examples": [

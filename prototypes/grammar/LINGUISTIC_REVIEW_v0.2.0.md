@@ -41,3 +41,18 @@ The canonical 227-entry baseline was kept strictly unchanged (no silent addition
 
 ## Provisional inventory items
 `oe-grm-165` (L35) and `oe-grm-227` (L50) remain `provisional_meta_review` (deferred to v0.3.0).
+
+## Final editorial acceptance remediation (post-`2e7b715`)
+Scanned all 118 N5 `common_mistakes` pairs and restrictions to separate grammatically valid / context-dependent or colloquial forms from genuine grammatical errors, and to fix unnatural corrected examples. Applied 12 surgical fixes with 100% `grammar_id`, `guid`, `minna_lesson`, note type (`2047100001`), and deck ID invariance, and zero example overlap with `master_grammar.json`:
+- **`oe-grm-031` (L06):** replaced garbled `いっしょに昼ごはんを食べませんかはい。` with genuine error `食べませんですか` → `食べませんか`.
+- **`oe-grm-037` (L07):** explicitly distinguished grammatically valid `いいえ、まだ食べません` (contextually unsuitable for "not yet") in `restrictions_en`/`restrictions_vi`; replaced `common_mistakes[0]` with genuine error `いいえ、まだじゃありません。` → `いいえ、まだです。`.
+- **`oe-grm-042` (L08):** replaced colloquial `日本の生活はどんなですか。` with genuine error `日本の生活はどうなですか。` → `日本の生活はどうですか。`.
+- **`oe-grm-043` (L08):** softened colloquial rule to standard Japanese in `restrictions_en`/`restrictions_vi`; replaced `common_mistakes[0]` with genuine error `東京はどんなな町ですか。` → `東京はどんな町ですか。`.
+- **`oe-grm-062` (L12):** replaced valid fronted `バスより電車は速いです。` with genuine error `電車はバスにより速いです。` → `電車はバスより速いです。`.
+- **`oe-grm-063` (L12):** noted bare `お茶が好きです` as grammatical in `contrast_notes_en`/`contrast_notes_vi`; replaced `common_mistakes[0]` with genuine error `お茶ほうが好きです。` → `お茶のほうが好きです。`.
+- **`oe-grm-077` (L16):** moved valid `V₁たから` ("because") vs `V₁てから` ("after") distinction into `contrast_notes_en`/`contrast_notes_vi`; replaced `common_mistakes[0]` with genuine error `手を洗うてから、食べます。` → `手を洗ってから、食べます。`.
+- **`oe-grm-078` (L16):** replaced contrastively interpretable `この町が食べ物はおいしいです。` with genuine particle error `この町は食べ物でおいしいです。` → `この町は食べ物がおいしいです。`.
+- **`oe-grm-083` (L17):** replaced valid colloquial `明日は来ないでもいいです。` with genuine error `明日は来ないくてもいいです。` → `明日は来なくてもいいです。`.
+- **`oe-grm-093` (L19):** replaced kanji-ambiguous `日本語が上手くなりました。` (readable as valid `うまくなりました`) with unambiguous な-adjective error `部屋が静かくなりました。` → `部屋が静かになりました。`.
+- **`oe-grm-104` (L22):** fixed mismatched `wrong_ja` so `は` marks the clause subject `私` (`私は昨日買った本はおもしろいです。` → `私が昨日買った本はおもしろいです。`).
+- **`oe-grm-117` (L25):** fixed unnatural particle `明日が雨でも` → natural `明日は雨でも、出かけます。` (wrong: `明日は雨ても、出かけます。`).

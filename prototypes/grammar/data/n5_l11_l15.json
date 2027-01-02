@@ -651,10 +651,10 @@
       "contrast_notes_vi": "N₁ は N₂ より A khẳng định so sánh; 〜と〜と どちらが A hỏi chọn một trong hai.",
       "common_mistakes": [
         {
-          "wrong_ja": "バスより電車は速いです。",
+          "wrong_ja": "電車はバスにより速いです。",
           "correct_ja": "電車はバスより速いです。",
-          "note_en": "Put the compared topic before は and the benchmark before より.",
-          "note_vi": "Đặt đối tượng nổi trội trước は và mốc so sánh trước より."
+          "note_en": "Attach より directly to the benchmark noun without に.",
+          "note_vi": "Gắn trực tiếp より sau danh từ mốc so sánh, không thêm に."
         }
       ],
       "examples": [
@@ -735,14 +735,14 @@
       "contrasting_grammar_ids": [
         "oe-grm-064"
       ],
-      "contrast_notes_en": "どちら + のほうが (2 items) vs なに/どれ/どこ/だれ + が いちばん (3+ items).",
-      "contrast_notes_vi": "どちら / 〜のほうが (2 đối tượng) khác với 〜がいちばん (3 đối tượng trở lên).",
+      "contrast_notes_en": "A bare reply like お茶が好きです is grammatical, while お茶のほうが好きです explicitly highlights the comparison. Both equal: どちらも好きです.",
+      "contrast_notes_vi": "Trả lời お茶が好きです vẫn đúng ngữ pháp, nhưng お茶のほうが好きです nhấn mạnh rõ sự so sánh hơn. Nếu thích cả hai: どちらも好きです.",
       "common_mistakes": [
         {
-          "wrong_ja": "お茶とコーヒーとどちらが好きですか。— お茶が好きです。",
+          "wrong_ja": "お茶ほうが好きです。",
           "correct_ja": "お茶のほうが好きです。",
-          "note_en": "Include のほうが for clear comparative replies.",
-          "note_vi": "Nên dùng のほうが để trả lời câu hỏi so sánh rõ nghĩa."
+          "note_en": "Insert の between a noun and ほうが (N のほうが).",
+          "note_vi": "Phải chèn の giữa danh từ và ほうが (N のほうが)."
         }
       ],
       "examples": [
