@@ -1,0 +1,23 @@
+PASS source and N5 reference SHA-256 as recorded 
+PASS ZIP CRC and SQLite integrity_check 
+PASS 668 notes, 668 cards, all ord 0; no media, no review log 
+PASS GUIDs equal TSV, partial-100 and v0.2.0 
+PASS card rows identical to partial-100 (IDs, deck, scheduling, timestamps) 
+PASS card IDs, note links, deck and scheduling columns identical to v0.2.0 
+PASS collection row (note type, templates, CSS, decks) identical to partial-100 
+PASS other package members identical to partial-100 
+PASS note IDs, note type ID, tags, sort field, checksum identical to v0.2.0 
+PASS all eight fields equal vocabulary.tsv 
+PASS non-example fields identical to v0.2.0 
+PASS non-example TSV columns identical to partial-100 
+PASS the 100 accepted example pairs unchanged 
+PASS unchanged notes keep their timestamp 100 unchanged
+PASS updated notes have a newer timestamp and usn -1 568 updated
+PASS lock covers exactly the completed pairs 668
+PASS each sentence has one underline; Japanese underline matches the word []
+PASS Japanese sentences unique 
+PASS completed + held + pending = 668, disjoint 
+PASS no GUID shared with accepted N5 v0.6.0 
+PASS note type identical to accepted N5 v0.6.0 
+INFO completed 668, held 0, pending 0
+21/21 passed; Anki import and upgrade tests NOT RUN

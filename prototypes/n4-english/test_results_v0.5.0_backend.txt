@@ -1,0 +1,94 @@
+--- source and package
+PASS source APKG SHA-256 as recorded 
+PASS N5 reference SHA-256 as recorded 
+PASS source: ZIP CRC and SQLite integrity_check 
+PASS output: ZIP CRC and SQLite integrity_check 
+PASS output: 668 media files, each equal to audio/, no review log 
+PASS source: 668 notes, 1336 cards, 668 per direction 
+--- clean import
+PASS 668 notes and 668 cards, all ord 0 
+PASS GUIDs identical to source and TSV 
+PASS recognition card IDs and note IDs identical to source 
+PASS expression, reading, meaning equal source plus logged corrections; tags identical 
+PASS all eight fields equal vocabulary.tsv 
+PASS note type identical to accepted N5 v0.6.0 (name, ID, mtime, field IDs, template, CSS) 
+PASS template field references all exist (case-sensitive) []
+PASS 668 cards render: front is the expression only and silent; back has reading/meaning, Sino-Vietnamese only when filled, exactly one embedded clip and no device TTS []
+PASS Anki Check Media: nothing missing or unused; all 668 clips present (0, 0)
+PASS no empty cards 
+PASS Anki Check Database OK 
+PASS repeated import adds and changes nothing, no duplicate media {'new': 0, 'updated': 0, 'duplicate': 668, 'conflicting': 0}
+PASS filled enrichment fields show on the back only (in-memory test) 
+--- upgrade from original N4 only (studied, FSRS on)
+PASS default settings: all 1336 card rows and the review log unchanged, no duplicate notes {'new': 0, 'updated': 0, 'duplicate': 0, 'conflicting': 668}
+PASS default settings: notes not upgraded (expected: skipped as conflicting) 
+PASS merge + If newer: all 1336 card rows and the review log unchanged, no duplicate notes {'new': 0, 'updated': 0, 'duplicate': 668, 'conflicting': 0}
+PASS merge + If newer: note type upgraded to 8 fields with the N5 design; original text (notes skipped by If newer) and tags intact 
+INFO merge + If newer templates afterwards: ['JLPT JP to EN', 'JLPT EN to JP']
+PASS merge + Always: all 1336 card rows and the review log unchanged, no duplicate notes {'new': 0, 'updated': 668, 'duplicate': 0, 'conflicting': 0}
+PASS merge + Always: note type upgraded to 8 fields with the N5 design; corrected text and tags intact 
+INFO merge + Always templates afterwards: ['JLPT JP to EN', 'JLPT EN to JP']
+PASS after removing "JLPT EN to JP": 668 recognition cards identical, review log kept 
+PASS merge + Always + scheduling + presets: all 1336 card rows and the review log unchanged, no duplicate notes {'new': 0, 'updated': 668, 'duplicate': 0, 'conflicting': 0}
+PASS merge + Always + scheduling + presets: note type upgraded to 8 fields with the N5 design; corrected text and tags intact 
+INFO merge + Always + scheduling + presets templates afterwards: ['JLPT JP to EN', 'JLPT EN to JP']
+PASS N5 reference: 718 notes, 1436 media, no GUID shared with N4 
+--- N4 into a studied collection holding accepted N5 v0.6.0
+PASS default settings: mixed collection holds 1436 N5 + 668 N4 media files, no name clash 
+PASS default settings: N5 notes, cards, note type, deck, media, review log identical 
+PASS default settings: adds 668 N4 notes/cards to the one shared note type [('Ocean & Ember JLPT', 8, 1, 1386)]
+PASS default settings: all N4 cards are in the N4 deck and linked to their notes (ID collisions remapped) 
+PASS default settings: no schema change (no one-way sync forced by the import) 
+PASS default settings: repeated import adds nothing and leaves N5 as before 
+PASS merge + Always: mixed collection holds 1436 N5 + 668 N4 media files, no name clash 
+INFO merge + Always N5 note type mtime re-stamped by the merge: [(1798654754, 1798841302)]
+PASS merge + Always: N5 notes, cards, deck, media, review log identical; note type identical except its mtime 
+PASS merge + Always: adds 668 N4 notes/cards to the one shared note type [('Ocean & Ember JLPT', 8, 1, 1386)]
+PASS merge + Always: all N4 cards are in the N4 deck and linked to their notes (ID collisions remapped) 
+PASS merge + Always: no schema change (no one-way sync forced by the import) 
+PASS merge + Always: repeated import adds nothing and leaves N5 as before 
+PASS a local CSS edit to the N5 note type survives a default N4 import 
+PASS reverse order (N4 first, then N5 v0.6.0): N4 untouched, one note type {'new': 718, 'updated': 0, 'duplicate': 0, 'conflicting': 0}
+--- collections holding BOTH original N4 and N5
+PASS N5 then original N4, default import: nothing changes {'new': 0, 'updated': 0, 'duplicate': 0, 'conflicting': 668}
+INFO N5 then original N4, HAZARD with Merge note types ticked: cards 2054 -> 2772 (English-to-Japanese cards created for N5)
+PASS N5 then original N4, Change Note Type: N5 identical; all 1386 recognition card states and review log unchanged; N4 reverse cards removed [('Ocean & Ember JLPT', 8, 1, 1386)]
+PASS N5 then original N4, default import after Change Note Type: nothing changes {'new': 0, 'updated': 0, 'duplicate': 668, 'conflicting': 0}
+PASS N5 then original N4, converted before this build (note time set back): default import delivers all fields and audio; cards and review log unchanged {'new': 0, 'updated': 668, 'duplicate': 0, 'conflicting': 0}
+PASS N5 then original N4, then Update notes: Always with Merge unticked: all eight fields arrive; cards and review log unchanged; no new cards {'new': 0, 'updated': 668, 'duplicate': 0, 'conflicting': 0}
+INFO N5 then original N4: shared note type ID afterwards = 2000494194 (package ID)
+PASS original N4 then N5, default import: nothing changes {'new': 0, 'updated': 0, 'duplicate': 0, 'conflicting': 668}
+INFO original N4 then N5, HAZARD with Merge note types ticked: cards 2054 -> 2772 (English-to-Japanese cards created for N5)
+PASS original N4 then N5, Change Note Type: N5 identical; all 1386 recognition card states and review log unchanged; N4 reverse cards removed [('Ocean & Ember JLPT', 8, 1, 1386)]
+PASS original N4 then N5, default import after Change Note Type: nothing changes {'new': 0, 'updated': 0, 'duplicate': 668, 'conflicting': 0}
+PASS original N4 then N5, converted before this build (note time set back): default import delivers all fields and audio; cards and review log unchanged {'new': 0, 'updated': 668, 'duplicate': 0, 'conflicting': 0}
+PASS original N4 then N5, then Update notes: Always with Merge unticked: all eight fields arrive; cards and review log unchanged; no new cards {'new': 0, 'updated': 668, 'duplicate': 0, 'conflicting': 0}
+INFO original N4 then N5: shared note type ID afterwards = 1798841320464 (differs from package ID)
+--- N5 that was itself upgraded from the original download (two templates)
+PASS default import: N5 identical, N4 added in its own copy of the note type, 668 new cards [('Ocean & Ember JLPT', 8, 2, 718), ('Ocean & Ember JLPT+', 8, 1, 668)]
+PASS original N4 then N5 merged into one two-template type: default N4 import changes no card, note or review {'new': 0, 'updated': 0, 'duplicate': 0, 'conflicting': 668}
+--- later-release update path (simulated content update, not a real release)
+PASS N4 only: content arrives with default settings, scheduling and review log unchanged, N5 identical {'new': 0, 'updated': 1, 'duplicate': 667, 'conflicting': 0}
+PASS N5 + N4: content arrives with default settings, scheduling and review log unchanged, N5 identical {'new': 0, 'updated': 1, 'duplicate': 667, 'conflicting': 0}
+--- later releases where the note type ID is not the package ID (limitation probe)
+INFO original N4 then N5, after Change Note Type, later release with default: update arrived=True {'new': 0, 'updated': 1, 'duplicate': 667, 'conflicting': 0} cards 1386->1386 old card rows kept=True revlog kept=True N5 content kept=True
+INFO original N4 then N5, after Change Note Type, later release with merge + Always: update arrived=True {'new': 0, 'updated': 668, 'duplicate': 0, 'conflicting': 0} cards 1386->2772 old card rows kept=True revlog kept=True N5 content kept=False
+INFO N5 upgraded from original, then N4, later release with default: update arrived=True {'new': 0, 'updated': 1, 'duplicate': 667, 'conflicting': 0} cards 2104->2104 old card rows kept=True revlog kept=True N5 content kept=True
+INFO N5 upgraded from original, then N4, later release with merge + Always: update arrived=True {'new': 0, 'updated': 668, 'duplicate': 0, 'conflicting': 0} cards 2104->2772 old card rows kept=True revlog kept=True N5 content kept=True
+PASS accepted N5 package still byte-identical 
+--- content shape
+PASS kana-only blank; each Kanji form has one uppercase syllable per Kanji; every blank Kanji note has a documented reason []
+--- upgrade from v0.4.0 and v0.3.0
+PASS only expression_audio differs from v0.4.0; GUIDs, tags, note IDs, card IDs identical; all 668 notes newer 
+PASS studied v0.4.0 only -> v0.5.0, default settings: 668 updated, content and audio correct, cards and review log unchanged {'new': 0, 'updated': 668, 'duplicate': 0, 'conflicting': 0}
+PASS v0.4.0 only: second import of v0.5.0 changes nothing {'new': 0, 'updated': 0, 'duplicate': 668, 'conflicting': 0}
+PASS studied N5 v0.6.0 + v0.4.0 -> v0.5.0, default settings: 668 updated, content and audio correct, cards and review log unchanged; N5 identical {'new': 0, 'updated': 668, 'duplicate': 0, 'conflicting': 0}
+PASS N5 v0.6.0 + v0.4.0: second import of v0.5.0 changes nothing {'new': 0, 'updated': 0, 'duplicate': 668, 'conflicting': 0}
+PASS studied v0.3.0 only -> v0.5.0, default settings: 668 updated, content and audio correct, cards and review log unchanged {'new': 0, 'updated': 668, 'duplicate': 0, 'conflicting': 0}
+PASS v0.3.0 only: second import of v0.5.0 changes nothing {'new': 0, 'updated': 0, 'duplicate': 668, 'conflicting': 0}
+PASS studied N5 v0.6.0 + v0.3.0 -> v0.5.0, default settings: 668 updated, content and audio correct, cards and review log unchanged; N5 identical {'new': 0, 'updated': 668, 'duplicate': 0, 'conflicting': 0}
+PASS N5 v0.6.0 + v0.3.0: second import of v0.5.0 changes nothing {'new': 0, 'updated': 0, 'duplicate': 668, 'conflicting': 0}
+PASS a note edited locally before this build: the edit is OVERWRITTEN and audio arrives {'new': 0, 'updated': 668, 'duplicate': 0, 'conflicting': 0}
+PASS a note edited locally after this build: the edit is kept and that note gets no audio {'new': 0, 'updated': 667, 'duplicate': 1, 'conflicting': 0}
+INFO deck description carries the credit after upgrading from v0.4.0: True | on a clean import: True
+70/70 passed

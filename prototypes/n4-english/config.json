@@ -1,0 +1,20 @@
+{
+ "level": "N4",
+ "version": "0.6.0",
+ "source_apkg": "base/open-anki-jlpt-n4-deck-v0.3.0.apkg",
+ "source_sha256": "78a14bedf9a7cb195c6138b63b3b9e10442cc25460dcc260614b537c94d88fb4",
+ "output_apkg": "ocean-and-ember-jlpt-n4-v0.6.0.apkg",
+ "checkpoint_name": "Ocean_Ember_N4_Checkpoint",
+ "notes": 668,
+ "source_cards": 1336,
+ "deck_name": "Open Anki JLPT N4 Deck",
+ "deck_id": 2097673790,
+ "note_type_id": 2000494194,
+ "build_mod": 1798843537,
+ "base_mod": 1798707600,
+ "previous_release_apkg": "ocean-and-ember-jlpt-n4-v0.5.0.apkg",
+ "audio_prefix": "oe4_",
+ "sentence_audio_prefix": "oe4s_",
+ "n5_reference_apkg": "ref_n5/ocean-and-ember-jlpt-n5-v0.6.0.apkg",
+ "n5_reference_sha256": "bdb01d70809a9337ff6885b50aea61169751286b9d64fc4085dc6703f6ab4f48"
+}

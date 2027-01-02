@@ -1,0 +1,30 @@
+PASS source and N5 reference SHA-256 as recorded 
+PASS ZIP CRC and SQLite integrity_check 
+PASS 668 notes, 668 cards, all ord 0; no media, no review log 
+PASS GUIDs equal TSV, original source and v0.3.0 
+PASS card rows identical to v0.3.0 (IDs, deck, scheduling, timestamps) 
+PASS recognition card IDs and note IDs identical to the original source 
+PASS collection row (note type, templates, CSS, decks) identical to v0.3.0 
+PASS other package members identical to v0.3.0 
+PASS note IDs, note type ID, tags, flags identical to v0.3.0; tags equal source 
+PASS all eight fields equal vocabulary.tsv 
+PASS sort field and checksum match the expression on all notes 
+PASS correction chains are continuous; no/guid/expression agree with the TSV 
+PASS every correction has a reason and evidence 57
+PASS every logged correction is in the package 
+PASS differences from v0.3.0 are exactly the logged corrections 57
+PASS lexical fields equal source except logged corrections 
+PASS unchanged notes keep mod and usn 611 unchanged
+PASS changed notes have build_mod (newer than v0.3.0) and usn -1 57 changed
+PASS example lock covers all 668 pairs and matches 
+PASS each sentence has one underline; Japanese underline matches the word []
+PASS Japanese sentences unique 
+PASS readings: none empty; する appears as a suffix only where the expression has it []
+PASS linguistic review complete: 668 reviewed, 0 pending 
+PASS open review items refer to current values 6 open
+PASS template and CSS files equal notetype.json 
+PASS note type identical to accepted N5 v0.6.0 
+PASS no GUID shared with accepted N5 v0.6.0 718
+PASS config names this release 
+INFO note IDs / card IDs colliding with N5: 668 / 668
+28/28 passed; Anki import, reimport, upgrade and mixed-collection tests NOT RUN
