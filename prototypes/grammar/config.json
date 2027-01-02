@@ -1,0 +1,51 @@
+{
+  "version": "0.1.0",
+  "schema_version": "1.0.0",
+  "project": "Ocean & Ember JLPT Grammar",
+  "note_type_name": "Ocean & Ember JLPT Grammar",
+  "note_type_id": 2047100001,
+  "template_name": "Grammar Recognition",
+  "reserved_vocabulary_ids": [
+    2000494194,
+    2097673790,
+    1939524700872,
+    5479881417406,
+    8806351238200,
+    5950255676863
+  ],
+  "deck_hierarchy": {
+    "root": {
+      "name": "日本語",
+      "id": 2047200000
+    },
+    "n5_root": {
+      "name": "日本語::JLPT N5",
+      "id": 2047200100
+    },
+    "n5_grammar": {
+      "name": "日本語::JLPT N5::文法 Grammar",
+      "id": 2047200101
+    },
+    "n4_root": {
+      "name": "日本語::JLPT N4",
+      "id": 2047200200
+    },
+    "n4_grammar": {
+      "name": "日本語::JLPT N4::文法 Grammar",
+      "id": 2047200201
+    },
+    "n5_lesson_id_base": 2047201000,
+    "n4_lesson_id_base": 2047202000,
+    "qa_fixture": {
+      "name": "日本語::QA Fixture::Grammar Preview",
+      "id": 2047209001
+    }
+  },
+  "id_ranges": {
+    "note_id_base": 2047300000000,
+    "card_id_base": 2047400000000
+  },
+  "build_mod": 1798850000,
+  "audio_prefix": "oeg_",
+  "zip_date_time": [2027, 1, 2, 0, 0, 0]
+}

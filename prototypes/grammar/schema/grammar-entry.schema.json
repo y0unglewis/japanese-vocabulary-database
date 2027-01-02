@@ -1,0 +1,197 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/y0unglewis/japanese-vocabulary-database/prototypes/grammar/schema/grammar-entry.schema.json",
+  "title": "Ocean & Ember JLPT Grammar Canonical Entry",
+  "description": "Canonical UTF-8 schema for independently authored JLPT N5/N4 grammar entries. Single source of truth for TSV and APKG exports.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "grammar_id",
+    "guid",
+    "jlpt_estimate",
+    "minna_lesson",
+    "secondary_lessons",
+    "pattern_ja",
+    "front_label_ja",
+    "reading_ja",
+    "meaning_en",
+    "meaning_vi",
+    "formations",
+    "explanation_en",
+    "explanation_vi",
+    "usage_conditions_en",
+    "usage_conditions_vi",
+    "restrictions_en",
+    "restrictions_vi",
+    "register",
+    "related_grammar_ids",
+    "contrasting_grammar_ids",
+    "contrast_notes_en",
+    "contrast_notes_vi",
+    "common_mistakes",
+    "examples",
+    "source_evidence",
+    "attribution",
+    "editorial_status",
+    "revision",
+    "future_card_slots"
+  ],
+  "properties": {
+    "grammar_id": {
+      "type": "string",
+      "pattern": "^oe-grm-[0-9]{3}$"
+    },
+    "guid": {
+      "type": "string",
+      "minLength": 10,
+      "maxLength": 10
+    },
+    "jlpt_estimate": {
+      "type": "string",
+      "enum": ["N5", "N4"]
+    },
+    "minna_lesson": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 50
+    },
+    "secondary_lessons": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 50
+      }
+    },
+    "pattern_ja": {
+      "type": "string",
+      "minLength": 1
+    },
+    "front_label_ja": {
+      "type": "string"
+    },
+    "reading_ja": {
+      "type": "string"
+    },
+    "meaning_en": {
+      "type": "string",
+      "minLength": 1
+    },
+    "meaning_vi": {
+      "type": "string",
+      "minLength": 1
+    },
+    "formations": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["pos", "rule", "note_en", "note_vi"],
+        "properties": {
+          "pos": { "type": "string", "minLength": 1 },
+          "rule": { "type": "string", "minLength": 1 },
+          "note_en": { "type": "string" },
+          "note_vi": { "type": "string" }
+        }
+      }
+    },
+    "explanation_en": { "type": "string", "minLength": 1 },
+    "explanation_vi": { "type": "string", "minLength": 1 },
+    "usage_conditions_en": { "type": "string" },
+    "usage_conditions_vi": { "type": "string" },
+    "restrictions_en": { "type": "string" },
+    "restrictions_vi": { "type": "string" },
+    "register": {
+      "type": "string",
+      "enum": [
+        "polite",
+        "plain",
+        "polite_and_plain",
+        "polite_formal",
+        "honorific",
+        "humble",
+        "casual"
+      ]
+    },
+    "related_grammar_ids": {
+      "type": "array",
+      "items": { "type": "string", "pattern": "^oe-grm-[0-9]{3}$" }
+    },
+    "contrasting_grammar_ids": {
+      "type": "array",
+      "items": { "type": "string", "pattern": "^oe-grm-[0-9]{3}$" }
+    },
+    "contrast_notes_en": { "type": "string" },
+    "contrast_notes_vi": { "type": "string" },
+    "common_mistakes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["wrong_ja", "correct_ja", "note_en", "note_vi"],
+        "properties": {
+          "wrong_ja": { "type": "string", "minLength": 1 },
+          "correct_ja": { "type": "string", "minLength": 1 },
+          "note_en": { "type": "string", "minLength": 1 },
+          "note_vi": { "type": "string", "minLength": 1 }
+        }
+      }
+    },
+    "examples": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 4,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["ja", "en", "vi", "audio"],
+        "properties": {
+          "ja": { "type": "string", "minLength": 1 },
+          "en": { "type": "string", "minLength": 1 },
+          "vi": { "type": "string", "minLength": 1 },
+          "audio": { "type": "string" }
+        }
+      }
+    },
+    "source_evidence": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["source_id", "locator", "role"],
+        "properties": {
+          "source_id": { "type": "string", "minLength": 1 },
+          "locator": { "type": "string", "minLength": 1 },
+          "role": { "type": "string", "enum": ["curriculum_mapping", "original_authoring", "pedagogical_review"] }
+        }
+      }
+    },
+    "attribution": { "type": "string", "minLength": 1 },
+    "editorial_status": {
+      "type": "string",
+      "enum": ["draft", "ai_authored_pending_human_qa", "qa_fixture_pending_human_qa", "human_reviewed", "accepted"]
+    },
+    "revision": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["version", "updated_at", "notes"],
+      "properties": {
+        "version": { "type": "string", "minLength": 1 },
+        "updated_at": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" },
+        "notes": { "type": "string", "minLength": 1 }
+      }
+    },
+    "future_card_slots": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["cloze_prompt_ja", "production_prompt_en", "production_prompt_vi"],
+      "properties": {
+        "cloze_prompt_ja": { "type": "string" },
+        "production_prompt_en": { "type": "string" },
+        "production_prompt_vi": { "type": "string" }
+      }
+    }
+  }
+}

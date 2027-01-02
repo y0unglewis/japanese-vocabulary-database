@@ -1,0 +1,35 @@
+Anki backend version: 26.11
+
+--- Clean pilot import ---
+PASS | 27 notes and 27 cards imported | notes=27, cards=27
+PASS | All cards are ord 0 (recognition only)
+PASS | Exact 27 GUIDs match pilot JSON
+PASS | Note type name & ID match config | id=2047100001
+PASS | All 5 lesson decks present | found=['日本語::JLPT N5::文法 Grammar::Lesson 01', '日本語::JLPT N5::文法 Grammar::Lesson 02', '日本語::JLPT N5::文法 Grammar::Lesson 03', '日本語::JLPT N5::文法 Grammar::Lesson 04', '日本語::JLPT N5::文法 Grammar::Lesson 05']
+PASS | Anki renders all 27 fronts with zero leakage
+PASS | Anki renders all 27 backs with no empty audio section
+PASS | No unrendered placeholders or errors in Anki rendering
+PASS | Anki Check Database (fix_integrity) OK | True
+PASS | No empty cards
+PASS | Anki Check Media OK (0 missing, 0 unused)
+
+--- Repeated import ---
+PASS | Repeated import reports 0 new, 0 conflicting, 27 notes/cards | notes=27, cards=27, new=0, updated=0, dup=27, conflicting=0
+
+--- Lesson-to-full-deck upgrade with review history ---
+PASS | Importing L01-L05 individually yields 27 notes / 27 cards
+PASS | Full-deck upgrade adds 0 duplicate notes | new=0, updated=27, dup=0
+PASS | Updated field content applied by GUID
+PASS | Card scheduling states preserved across upgrade | before={1798866281244: (5, 1, 5), 1798866281240: (10, 3, 10), 1798866281241: (10, 3, 10)}, after={1798866281244: (5, 1, 5), 1798866281240: (10, 3, 10), 1798866281241: (10, 3, 10)}
+PASS | Review log count preserved across upgrade | revlog=2
+
+--- Separate QA fixture import ---
+PASS | QA fixture imports 6 notes / 6 cards into preview deck
+
+--- Vocabulary isolation ---
+PASS | Imported N5+N4 vocabulary baseline (1386 notes/cards) | notes=1386, cards=1386
+PASS | Combined total is 1419 notes/cards (1386 vocab + 27 pilot + 6 QA) | notes=1419, cards=1419
+PASS | All 1386 vocabulary notes, fields, GUIDs, and model IDs completely unchanged
+PASS | Distinct note type IDs coexist (2000494194 and 2047100001) | models=[2000494194, 2047100001, 1798866281669, 1798866281670, 1798866281671, 1798866281672, 1798866281673, 1798866281674]
+
+SUMMARY: 22/22 passed (Anki 26.11)

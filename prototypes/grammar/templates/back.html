@@ -1,0 +1,59 @@
+<main class="card-body grammar-back">
+  <header class="pattern-header">
+    {{#front_label_ja}}<div class="section-label" lang="ja">{{front_label_ja}}</div>{{/front_label_ja}}
+    <div class="pattern" lang="ja">{{pattern_ja}}</div>
+    {{#reading_ja}}<div class="reading" lang="ja">{{reading_ja}}</div>{{/reading_ja}}
+    <div class="meta-chips">
+      <span class="chip">{{jlpt_level}}</span>
+      <span class="chip">{{minna_lesson}}</span>
+      {{#register}}<span class="chip">{{register}}</span>{{/register}}
+    </div>
+  </header>
+
+  <section class="meanings">
+    <div class="meaning-en" lang="en">{{meaning_en}}</div>
+    <div class="meaning-vi" lang="vi">{{meaning_vi}}</div>
+  </section>
+
+  {{#formation_html}}
+  <section class="block block-formation">
+    <h2 class="block-title">Formation</h2>
+    {{formation_html}}
+  </section>
+  {{/formation_html}}
+
+  {{#explanation_html}}
+  <section class="block block-explanation">
+    <h2 class="block-title">Usage</h2>
+    {{explanation_html}}
+  </section>
+  {{/explanation_html}}
+
+  {{#restrictions_html}}
+  <section class="block block-restrictions">
+    <h2 class="block-title">Restrictions &amp; Common Mistakes</h2>
+    {{restrictions_html}}
+  </section>
+  {{/restrictions_html}}
+
+  {{#examples_html}}
+  <section class="block block-examples">
+    <h2 class="block-title">Examples</h2>
+    {{examples_html}}
+  </section>
+  {{/examples_html}}
+
+  {{#related_html}}
+  <section class="block block-related">
+    <h2 class="block-title">Related &amp; Contrasts</h2>
+    {{related_html}}
+  </section>
+  {{/related_html}}
+
+  {{#example_audio}}
+  <section class="block block-audio">
+    <h2 class="block-title">Audio</h2>
+    {{example_audio}}
+  </section>
+  {{/example_audio}}
+</main>
