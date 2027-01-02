@@ -1,0 +1,2286 @@
+{
+  "version": "0.1.0",
+  "scope": "Minna no Nihongo Lessons 1-5 core grammar pilot",
+  "editorial_note": "All 27 entries are independently authored original content pending owner/human linguistic QA.",
+  "count": 27,
+  "entries": [
+    {
+      "grammar_id": "oe-grm-001",
+      "guid": "SO&2x.KF.P",
+      "jlpt_estimate": "N5",
+      "minna_lesson": 1,
+      "secondary_lessons": [],
+      "pattern_ja": "N₁ は N₂ です",
+      "front_label_ja": "",
+      "reading_ja": "〜わ 〜です",
+      "meaning_en": "N₁ is N₂ (polite statement)",
+      "meaning_vi": "N₁ là N₂ (câu khẳng định lịch sự)",
+      "formations": [
+        {
+          "pos": "Noun",
+          "rule": "N₁ + は + N₂ + です",
+          "note_en": "Marks N₁ as the topic and links it politely to N₂.",
+          "note_vi": "Đặt は sau chủ đề N₁, kết thúc bằng です để nối với N₂."
+        }
+      ],
+      "explanation_en": "Introduces or identifies what N₁ is. The topic particle は sets the frame of what you are talking about; です makes the sentence polite.",
+      "explanation_vi": "Dùng để giới thiệu hoặc xác định N₁ là N₂. Trợ từ は đánh dấu chủ đề đang nói tới, còn です tạo sắc thái lịch sự cho câu.",
+      "usage_conditions_en": "Use when stating identity, role, nationality, or category in polite conversation.",
+      "usage_conditions_vi": "Dùng khi nói về danh tính, nghề nghiệp, quốc tịch hoặc phân loại trong giao tiếp lịch sự.",
+      "restrictions_en": "は is pronounced 'wa' (わ) when used as a particle, not 'ha'. It does not automatically mean 'subject'.",
+      "restrictions_vi": "Khi làm trợ từ, は đọc là わ (wa), không đọc là は (ha). Chủ đề (は) không phải lúc nào cũng là chủ ngữ (が).",
+      "register": "polite",
+      "related_grammar_ids": [
+        "oe-grm-002",
+        "oe-grm-003"
+      ],
+      "contrasting_grammar_ids": [
+        "oe-grm-005",
+        "oe-grm-045"
+      ],
+      "contrast_notes_en": "は sets a known topic ('As for N₁...'). Later in L09/L10, が marks new or focused information and objects of liking/existence.",
+      "contrast_notes_vi": "は nêu chủ đề đã biết ('Nói về N₁ thì...'). Từ Bài 9–10 trở đi, が đánh dấu thông tin mới hoặc trọng tâm (sở thích, tồn tại).",
+      "common_mistakes": [
+        {
+          "wrong_ja": "私 は エンジニア じゃです。",
+          "correct_ja": "私はエンジニアです。",
+          "note_en": "Do not stack じゃ with です.",
+          "note_vi": "Không ghép じゃ vào câu khẳng định です."
+        }
+      ],
+      "examples": [
+        {
+          "ja": "私はデザイン関係の会社員です。",
+          "en": "I am an office worker in design.",
+          "vi": "Tôi là nhân viên công ty về thiết kế.",
+          "audio": ""
+        },
+        {
+          "ja": "ミンさんはベトナム人です。",
+          "en": "Minh is Vietnamese.",
+          "vi": "Anh Minh là người Việt Nam.",
+          "audio": ""
+        },
+        {
+          "ja": "今日は水曜日です。",
+          "en": "Today is Wednesday.",
+          "vi": "Hôm nay là thứ Tư.",
+          "audio": ""
+        }
+      ],
+      "source_evidence": [
+        {
+          "source_id": "LOCAL_MASTER_GRAMMAR_227",
+          "locator": "B01",
+          "role": "curriculum_mapping"
+        },
+        {
+          "source_id": "OCEAN_EMBER_ORIGINAL_V010",
+          "locator": "oe-grm-001",
+          "role": "original_authoring"
+        }
+      ],
+      "attribution": "Independently authored original content for Ocean & Ember JLPT Grammar v0.1.0.",
+      "editorial_status": "ai_authored_pending_human_qa",
+      "revision": {
+        "version": "0.1.0",
+        "updated_at": "2027-01-02",
+        "notes": "Initial v0.1.0 original authoring."
+      },
+      "future_card_slots": {
+        "cloze_prompt_ja": "私はエンジニア＿＿。",
+        "production_prompt_en": "Say politely that you are a designer.",
+        "production_prompt_vi": "Hãy nói lịch sự rằng bạn là nhà thiết kế."
+      }
+    },
+    {
+      "grammar_id": "oe-grm-002",
+      "guid": "Uc`rDcBN9H",
+      "jlpt_estimate": "N5",
+      "minna_lesson": 1,
+      "secondary_lessons": [],
+      "pattern_ja": "N₁ は N₂ じゃありません",
+      "front_label_ja": "",
+      "reading_ja": "〜わ 〜じゃありません",
+      "meaning_en": "N₁ is not N₂ (polite negative)",
+      "meaning_vi": "N₁ không phải là N₂ (phủ định lịch sự)",
+      "formations": [
+        {
+          "pos": "Noun",
+          "rule": "N₁ + は + N₂ + じゃありません",
+          "note_en": "Everyday polite negative.",
+          "note_vi": "Phủ định lịch sự dùng hằng ngày."
+        },
+        {
+          "pos": "Noun (formal)",
+          "rule": "N₁ + は + N₂ + ではありません",
+          "note_en": "More formal written or spoken negative.",
+          "note_vi": "Trang trọng hơn, thường dùng khi viết hoặc phát biểu."
+        }
+      ],
+      "explanation_en": "Negates a noun equation politely. じゃ is a contracted spoken form of では; both mean the exact same thing.",
+      "explanation_vi": "Phủ định câu danh từ một cách lịch sự. じゃ là dạng rút gọn khi nói của では, nghĩa hoàn toàn giống nhau.",
+      "usage_conditions_en": "Use in polite speech to correct an assumption or state what someone/something is not.",
+      "usage_conditions_vi": "Dùng trong giao tiếp lịch sự để đính chính hoặc nói điều gì/ai đó không phải là N₂.",
+      "restrictions_en": "In formal emails or speeches, prefer ではありません over じゃありません. (Note: 〜じゃないです appears in later casual-polite speech.)",
+      "restrictions_vi": "Trong email hoặc phát biểu trang trọng, nên dùng ではありません thay cho じゃありません.",
+      "register": "polite",
+      "related_grammar_ids": [
+        "oe-grm-001",
+        "oe-grm-003"
+      ],
+      "contrasting_grammar_ids": [
+        "oe-grm-060"
+      ],
+      "contrast_notes_en": "Use じゃありません for present/general negation; use じゃありませんでした (L12) for past negation.",
+      "contrast_notes_vi": "Dùng じゃありません cho hiện tại/thói quen; dùng じゃありませんでした (Bài 12) cho quá khứ.",
+      "common_mistakes": [
+        {
+          "wrong_ja": "私は先生じゃないでした。",
+          "correct_ja": "私は先生じゃありません。",
+          "note_en": "Keep present negative as じゃありません.",
+          "note_vi": "Phủ định hiện tại dùng じゃありません, không trộn quá khứ."
+        }
+      ],
+      "examples": [
+        {
+          "ja": "あの方は店長じゃありません。",
+          "en": "That person is not the store manager.",
+          "vi": "Vị kia không phải là quản lý cửa hàng.",
+          "audio": ""
+        },
+        {
+          "ja": "これは私の傘ではありません。",
+          "en": "This is not my umbrella.",
+          "vi": "Cái này không phải ô của tôi.",
+          "audio": ""
+        }
+      ],
+      "source_evidence": [
+        {
+          "source_id": "LOCAL_MASTER_GRAMMAR_227",
+          "locator": "B01",
+          "role": "curriculum_mapping"
+        },
+        {
+          "source_id": "OCEAN_EMBER_ORIGINAL_V010",
+          "locator": "oe-grm-002",
+          "role": "original_authoring"
+        }
+      ],
+      "attribution": "Independently authored original content for Ocean & Ember JLPT Grammar v0.1.0.",
+      "editorial_status": "ai_authored_pending_human_qa",
+      "revision": {
+        "version": "0.1.0",
+        "updated_at": "2027-01-02",
+        "notes": "Initial v0.1.0 original authoring."
+      },
+      "future_card_slots": {
+        "cloze_prompt_ja": "佐藤さんは医者＿＿。",
+        "production_prompt_en": "Say politely that Sato is not a doctor.",
+        "production_prompt_vi": "Hãy nói lịch sự rằng anh Sato không phải là bác sĩ."
+      }
+    },
+    {
+      "grammar_id": "oe-grm-003",
+      "guid": "t<:%VxJ/pl",
+      "jlpt_estimate": "N5",
+      "minna_lesson": 1,
+      "secondary_lessons": [],
+      "pattern_ja": "〜ですか",
+      "front_label_ja": "",
+      "reading_ja": "〜ですか",
+      "meaning_en": "Is it ...? (polite question)",
+      "meaning_vi": "... phải không? / ... à? (câu hỏi lịch sự)",
+      "formations": [
+        {
+          "pos": "Statement",
+          "rule": "Sentence (polite) + か",
+          "note_en": "Attach か to the end of a polite sentence.",
+          "note_vi": "Thêm か vào cuối câu lịch sự."
+        }
+      ],
+      "explanation_en": "Turns any polite statement into a question by adding か with rising intonation. The word order does not change.",
+      "explanation_vi": "Biến câu khẳng định hoặc phủ định lịch sự thành câu hỏi chỉ bằng cách thêm か ở cuối và lên giọng. Trật tự từ không đổi.",
+      "usage_conditions_en": "Use for yes/no questions and information questions containing question words like だれ or 何.",
+      "usage_conditions_vi": "Dùng cho câu hỏi có/không và câu hỏi có từ để hỏi như だれ, 何.",
+      "restrictions_en": "Do not combine か with a Japanese question mark in formal writing; the period 。 is standard after か.",
+      "restrictions_vi": "Trong văn viết chuẩn, sau か dùng dấu chấm 。, không bắt buộc dùng dấu hỏi ？.",
+      "register": "polite",
+      "related_grammar_ids": [
+        "oe-grm-001",
+        "oe-grm-009"
+      ],
+      "contrasting_grammar_ids": [
+        "oe-grm-097"
+      ],
+      "contrast_notes_en": "Polite questions use か explicitly. Casual questions (L20) often drop か and rely on rising intonation.",
+      "contrast_notes_vi": "Câu hỏi lịch sự luôn có か. Câu hỏi thân mật (Bài 20) thường lược か và chỉ lên giọng.",
+      "common_mistakes": [
+        {
+          "wrong_ja": "あなたは学生です。",
+          "correct_ja": "あなたは学生ですか。",
+          "note_en": "Add か to form a neutral polite question.",
+          "note_vi": "Cần thêm か để tạo câu hỏi lịch sự rõ ràng."
+        }
+      ],
+      "examples": [
+        {
+          "ja": "ケンさんはデザイナーですか。",
+          "en": "Is Ken a designer?",
+          "vi": "Anh Ken là nhà thiết kế phải không?",
+          "audio": ""
+        },
+        {
+          "ja": "あの方はどなたですか。",
+          "en": "Who is that person (polite)?",
+          "vi": "Vị kia là ai vậy ạ?",
+          "audio": ""
+        }
+      ],
+      "source_evidence": [
+        {
+          "source_id": "LOCAL_MASTER_GRAMMAR_227",
+          "locator": "B01",
+          "role": "curriculum_mapping"
+        },
+        {
+          "source_id": "OCEAN_EMBER_ORIGINAL_V010",
+          "locator": "oe-grm-003",
+          "role": "original_authoring"
+        }
+      ],
+      "attribution": "Independently authored original content for Ocean & Ember JLPT Grammar v0.1.0.",
+      "editorial_status": "ai_authored_pending_human_qa",
+      "revision": {
+        "version": "0.1.0",
+        "updated_at": "2027-01-02",
+        "notes": "Initial v0.1.0 original authoring."
+      },
+      "future_card_slots": {
+        "cloze_prompt_ja": "あなたはデザイナー＿＿。",
+        "production_prompt_en": "Ask politely if the listener is a designer.",
+        "production_prompt_vi": "Hãy hỏi lịch sự xem người nghe có phải là nhà thiết kế không."
+      }
+    },
+    {
+      "grammar_id": "oe-grm-004",
+      "guid": "7Xy@@uOM!u",
+      "jlpt_estimate": "N5",
+      "minna_lesson": 1,
+      "secondary_lessons": [],
+      "pattern_ja": "N₁ の N₂",
+      "front_label_ja": "所属",
+      "reading_ja": "〜の〜",
+      "meaning_en": "N₂ belonging to / affiliated with N₁",
+      "meaning_vi": "N₂ trực thuộc N₁ (tổ chức, trường, công ty)",
+      "formations": [
+        {
+          "pos": "Noun + Noun",
+          "rule": "Organization/Group (N₁) + の + Person/Role (N₂)",
+          "note_en": "N₁ modifies N₂.",
+          "note_vi": "N₁ (tổ chức/nhóm) bổ nghĩa cho N₂ (người/vai trò)."
+        }
+      ],
+      "explanation_en": "Links a person or role to the organization, company, school, or group they belong to. The modifier always comes before the main noun.",
+      "explanation_vi": "Gắn người hoặc chức danh với công ty, trường học hay nhóm mà họ trực thuộc. Danh từ bổ nghĩa luôn đứng trước danh từ chính.",
+      "usage_conditions_en": "Use when introducing someone's workplace, university, or team affiliation.",
+      "usage_conditions_vi": "Dùng khi giới thiệu nơi làm việc, trường học hoặc nhóm của ai đó.",
+      "restrictions_en": "Order is opposite of English 'student of X': Japanese puts organization first (X の 学生).",
+      "restrictions_vi": "Trật tự ngược với tiếng Việt ('sinh viên của X'): tiếng Nhật đặt tổ chức trước (X の 学生).",
+      "register": "polite",
+      "related_grammar_ids": [
+        "oe-grm-010",
+        "oe-grm-011",
+        "oe-grm-015"
+      ],
+      "contrasting_grammar_ids": [],
+      "contrast_notes_en": "Same particle の marks affiliation (L01), content (L02), possession (L02), and origin (L03).",
+      "contrast_notes_vi": "Cùng trợ từ の nhưng thể hiện nhiều quan hệ: trực thuộc (Bài 1), nội dung (Bài 2), sở hữu (Bài 2), xuất xứ (Bài 3).",
+      "common_mistakes": [
+        {
+          "wrong_ja": "私は社員のさくら商事です。",
+          "correct_ja": "私はさくら商事の社員です。",
+          "note_en": "Put the company before の.",
+          "note_vi": "Phải đặt tên công ty trước の."
+        }
+      ],
+      "examples": [
+        {
+          "ja": "私は青葉銀行の社員です。",
+          "en": "I am an employee of Aoba Bank.",
+          "vi": "Tôi là nhân viên của Ngân hàng Aoba.",
+          "audio": ""
+        },
+        {
+          "ja": "ユミさんはみなみ大学の先生です。",
+          "en": "Yumi is a teacher at Minami University.",
+          "vi": "Chị Yumi là giảng viên Đại học Minami.",
+          "audio": ""
+        }
+      ],
+      "source_evidence": [
+        {
+          "source_id": "LOCAL_MASTER_GRAMMAR_227",
+          "locator": "B01",
+          "role": "curriculum_mapping"
+        },
+        {
+          "source_id": "OCEAN_EMBER_ORIGINAL_V010",
+          "locator": "oe-grm-004",
+          "role": "original_authoring"
+        }
+      ],
+      "attribution": "Independently authored original content for Ocean & Ember JLPT Grammar v0.1.0.",
+      "editorial_status": "ai_authored_pending_human_qa",
+      "revision": {
+        "version": "0.1.0",
+        "updated_at": "2027-01-02",
+        "notes": "Initial v0.1.0 original authoring."
+      },
+      "future_card_slots": {
+        "cloze_prompt_ja": "私は青葉銀行＿＿社員です。",
+        "production_prompt_en": "Say you are an employee of Aoba Bank.",
+        "production_prompt_vi": "Hãy nói bạn là nhân viên của Ngân hàng Aoba."
+      }
+    },
+    {
+      "grammar_id": "oe-grm-005",
+      "guid": "f+_J.YSzUM",
+      "jlpt_estimate": "N5",
+      "minna_lesson": 1,
+      "secondary_lessons": [],
+      "pattern_ja": "N も 〜",
+      "front_label_ja": "",
+      "reading_ja": "〜も〜",
+      "meaning_en": "N also / too",
+      "meaning_vi": "N cũng ...",
+      "formations": [
+        {
+          "pos": "Noun",
+          "rule": "N + も + Predicate",
+          "note_en": "Replaces は when the same predicate applies to N.",
+          "note_vi": "Thay thế は khi cùng một đặc điểm/trạng thái áp dụng cho N."
+        }
+      ],
+      "explanation_en": "Replaces は to mean 'also' or 'too' when a noun shares the same attribute or action already stated for another item.",
+      "explanation_vi": "Thay thế trợ từ は để mang nghĩa 'cũng' khi danh từ mới có cùng đặc điểm hoặc hành động với đối tượng đã nêu trước đó.",
+      "usage_conditions_en": "Use only after a matching statement has been established in context.",
+      "usage_conditions_vi": "Chỉ dùng khi trong ngữ cảnh đã có một đối tượng mang cùng đặc điểm.",
+      "restrictions_en": "Never stack はも together. も directly replaces は (and が/を in later lessons).",
+      "restrictions_vi": "Không bao giờ ghép はも. も thay thế trực tiếp cho は (và cả が/を ở các bài sau).",
+      "register": "polite",
+      "related_grammar_ids": [
+        "oe-grm-001"
+      ],
+      "contrasting_grammar_ids": [
+        "oe-grm-001"
+      ],
+      "contrast_notes_en": "は introduces/contrasts a topic; も adds a noun sharing the same predicate.",
+      "contrast_notes_vi": "は nêu/đối chiếu chủ đề; も bổ sung danh từ có cùng vị ngữ.",
+      "common_mistakes": [
+        {
+          "wrong_ja": "私もは学生です。",
+          "correct_ja": "私も学生です。",
+          "note_en": "Do not write もは together.",
+          "note_vi": "Không dùng も và は cạnh nhau."
+        }
+      ],
+      "examples": [
+        {
+          "ja": "リョウさんは記者です。私も記者です。",
+          "en": "Ryo is a journalist. I am also a journalist.",
+          "vi": "Anh Ryo là nhà báo. Tôi cũng là nhà báo.",
+          "audio": ""
+        },
+        {
+          "ja": "このかばんも軽いです。",
+          "en": "This bag is light too.",
+          "vi": "Cái túi này cũng nhẹ.",
+          "audio": ""
+        }
+      ],
+      "source_evidence": [
+        {
+          "source_id": "LOCAL_MASTER_GRAMMAR_227",
+          "locator": "B01",
+          "role": "curriculum_mapping"
+        },
+        {
+          "source_id": "OCEAN_EMBER_ORIGINAL_V010",
+          "locator": "oe-grm-005",
+          "role": "original_authoring"
+        }
+      ],
+      "attribution": "Independently authored original content for Ocean & Ember JLPT Grammar v0.1.0.",
+      "editorial_status": "ai_authored_pending_human_qa",
+      "revision": {
+        "version": "0.1.0",
+        "updated_at": "2027-01-02",
+        "notes": "Initial v0.1.0 original authoring."
+      },
+      "future_card_slots": {
+        "cloze_prompt_ja": "兄は学生です。妹＿＿学生です。",
+        "production_prompt_en": "Say your younger sister is also a student.",
+        "production_prompt_vi": "Hãy nói em gái bạn cũng là học sinh."
+      }
+    },
+    {
+      "grammar_id": "oe-grm-006",
+      "guid": "`Dy8F.vJ<w",
+      "jlpt_estimate": "N5",
+      "minna_lesson": 1,
+      "secondary_lessons": [],
+      "pattern_ja": "〜歳です／何歳ですか",
+      "front_label_ja": "",
+      "reading_ja": "〜さいです／なんさいですか",
+      "meaning_en": "to be ... years old / how old?",
+      "meaning_vi": "... tuổi / bao nhiêu tuổi?",
+      "formations": [
+        {
+          "pos": "Number",
+          "rule": "Number + 歳(さい) + です",
+          "note_en": "Special readings: 1歳(いっさい), 8歳(はっさい), 10歳(じゅっさい), 20歳(はたち).",
+          "note_vi": "Âm đặc biệt: 1歳(いっさい), 8歳(はっさい), 10歳(じゅっさい), 20歳(はたち)."
+        },
+        {
+          "pos": "Question",
+          "rule": "何歳(なんさい)ですか / おいくつですか",
+          "note_en": "おいくつ is more polite for adults.",
+          "note_vi": "おいくつ lịch sự hơn khi hỏi người lớn."
+        }
+      ],
+      "explanation_en": "States or asks a person's age. 何歳 is standard polite, while おいくつ is softer and preferred when addressing older adults or strangers.",
+      "explanation_vi": "Dùng để nói hoặc hỏi tuổi. 何歳 là lịch sự thông thường, còn おいくつ lịch sự và nhẹ nhàng hơn khi hỏi người lớn tuổi.",
+      "usage_conditions_en": "Use when asking ages politely or introducing yourself or family members.",
+      "usage_conditions_vi": "Dùng khi giới thiệu tuổi của bản thân hoặc người thân.",
+      "restrictions_en": "Remember はたち for 20 years old (not にじゅっさい in natural speech) and avoid asking age unnecessarily to strangers.",
+      "restrictions_vi": "Nhớ đọc 20歳 là はたち; tránh hỏi tuổi người lạ nếu không cần thiết.",
+      "register": "polite",
+      "related_grammar_ids": [
+        "oe-grm-016",
+        "oe-grm-017"
+      ],
+      "contrasting_grammar_ids": [],
+      "contrast_notes_en": "Part of the N5 counter foundation alongside 円 (L03) and 時/分 (L04).",
+      "contrast_notes_vi": "Thuộc nhóm lượng từ nền tảng N5 cùng với 円 (Bài 3) và 時/分 (Bài 4).",
+      "common_mistakes": [
+        {
+          "wrong_ja": "私は二十歳（にじゅうさい）です。",
+          "correct_ja": "私は二十歳（はたち）です。",
+          "note_en": "Use はたち for age 20.",
+          "note_vi": "Tuổi 20 tự nhiên đọc là はたち."
+        }
+      ],
+      "examples": [
+        {
+          "ja": "息子は今年八歳です。",
+          "en": "My son is eight years old this year.",
+          "vi": "Con trai tôi năm nay tám tuổi.",
+          "audio": ""
+        },
+        {
+          "ja": "おばあさんはおいくつですか。",
+          "en": "How old is your grandmother (polite)?",
+          "vi": "Bà của bạn bao nhiêu tuổi ạ?",
+          "audio": ""
+        }
+      ],
+      "source_evidence": [
+        {
+          "source_id": "LOCAL_MASTER_GRAMMAR_227",
+          "locator": "B01",
+          "role": "curriculum_mapping"
+        },
+        {
+          "source_id": "OCEAN_EMBER_ORIGINAL_V010",
+          "locator": "oe-grm-006",
+          "role": "original_authoring"
+        }
+      ],
+      "attribution": "Independently authored original content for Ocean & Ember JLPT Grammar v0.1.0.",
+      "editorial_status": "ai_authored_pending_human_qa",
+      "revision": {
+        "version": "0.1.0",
+        "updated_at": "2027-01-02",
+        "notes": "Initial v0.1.0 original authoring."
+      },
+      "future_card_slots": {
+        "cloze_prompt_ja": "娘は今年十＿＿です。",
+        "production_prompt_en": "Say your daughter is ten years old.",
+        "production_prompt_vi": "Hãy nói con gái bạn mười tuổi."
+      }
+    },
+    {
+      "grammar_id": "oe-grm-007",
+      "guid": "6t_OMWTsNk",
+      "jlpt_estimate": "N5",
+      "minna_lesson": 2,
+      "secondary_lessons": [],
+      "pattern_ja": "これ／それ／あれ",
+      "front_label_ja": "",
+      "reading_ja": "これ／それ／あれ",
+      "meaning_en": "this / that / that over there (pronouns)",
+      "meaning_vi": "cái này / cái đó / cái kia (đại từ)",
+      "formations": [
+        {
+          "pos": "Pronoun",
+          "rule": "これ・それ・あれ + は + N + です",
+          "note_en": "Stand alone as nouns; never place a noun right after them.",
+          "note_vi": "Đứng độc lập như danh từ, không đặt danh từ ngay phía sau."
+        }
+      ],
+      "explanation_en": "Demonstrative pronouns that refer to objects based on distance from speaker and listener: これ (near speaker), それ (near listener), あれ (far from both).",
+      "explanation_vi": "Đại từ chỉ vật dựa trên khoảng cách với người nói và người nghe: これ (gần người nói), それ (gần người nghe), あれ (xa cả hai).",
+      "usage_conditions_en": "Use when pointing to or referring to things without repeating the noun.",
+      "usage_conditions_vi": "Dùng khi chỉ vào đồ vật mà không cần nhắc lại tên danh từ.",
+      "restrictions_en": "Do NOT use これ/それ/あれ directly before a noun (use この/その/あの instead). Avoid using them to point directly at people.",
+      "restrictions_vi": "Không đặt danh từ ngay sau これ/それ/あれ (phải dùng この/その/あの). Không dùng để chỉ thẳng vào người.",
+      "register": "polite",
+      "related_grammar_ids": [
+        "oe-grm-008",
+        "oe-grm-012"
+      ],
+      "contrasting_grammar_ids": [
+        "oe-grm-008"
+      ],
+      "contrast_notes_en": "これ/それ/あれ stand alone as pronouns; この/その/あの must modify a noun immediately after them.",
+      "contrast_notes_vi": "これ/それ/あれ đứng một mình làm đại từ; この/その/あの bắt buộc đi kèm danh từ ngay phía sau.",
+      "common_mistakes": [
+        {
+          "wrong_ja": "これ本は私のです。",
+          "correct_ja": "この本は私のです。",
+          "note_en": "Use この before a noun, not これ.",
+          "note_vi": "Trước danh từ phải dùng この, không dùng これ."
+        }
+      ],
+      "examples": [
+        {
+          "ja": "それは図書館の地図ですか。",
+          "en": "Is that (by you) a map of the library?",
+          "vi": "Cái đó có phải bản đồ thư viện không?",
+          "audio": ""
+        },
+        {
+          "ja": "あれは古い駅舎です。",
+          "en": "That over there is an old station building.",
+          "vi": "Cái đằng kia là tòa nhà ga cũ.",
+          "audio": ""
+        }
+      ],
+      "source_evidence": [
+        {
+          "source_id": "LOCAL_MASTER_GRAMMAR_227",
+          "locator": "B02",
+          "role": "curriculum_mapping"
+        },
+        {
+          "source_id": "OCEAN_EMBER_ORIGINAL_V010",
+          "locator": "oe-grm-007",
+          "role": "original_authoring"
+        }
+      ],
+      "attribution": "Independently authored original content for Ocean & Ember JLPT Grammar v0.1.0.",
+      "editorial_status": "ai_authored_pending_human_qa",
+      "revision": {
+        "version": "0.1.0",
+        "updated_at": "2027-01-02",
+        "notes": "Initial v0.1.0 original authoring."
+      },
+      "future_card_slots": {
+        "cloze_prompt_ja": "＿＿は私のノートです。",
+        "production_prompt_en": "Point to a notebook near yourself and say it is yours.",
+        "production_prompt_vi": "Chỉ vào cuốn sổ gần bạn và nói đó là sổ của bạn."
+      }
+    },
+    {
+      "grammar_id": "oe-grm-008",
+      "guid": "EPe4qx+m8d",
+      "jlpt_estimate": "N5",
+      "minna_lesson": 2,
+      "secondary_lessons": [],
+      "pattern_ja": "この／その／あの + N",
+      "front_label_ja": "",
+      "reading_ja": "この／その／あの + N",
+      "meaning_en": "this N / that N / that N over there",
+      "meaning_vi": "N này / N đó / N kia",
+      "formations": [
+        {
+          "pos": "Modifier + Noun",
+          "rule": "この／その／あの + N",
+          "note_en": "Must always be followed directly by a noun.",
+          "note_vi": "Bắt buộc có danh từ đứng ngay sau."
+        }
+      ],
+      "explanation_en": "Demonstrative modifiers attached directly to a noun to specify which one based on distance: この (near speaker), その (near listener), あの (far from both).",
+      "explanation_vi": "Từ chỉ định gắn trực tiếp trước danh từ để xác định đối tượng theo khoảng cách: この (gần mình), その (gần người nghe), あの (xa cả hai).",
+      "usage_conditions_en": "Use when the noun itself needs to be named or when pointing politely to a person (e.g., あの人).",
+      "usage_conditions_vi": "Dùng khi cần nêu rõ tên danh từ hoặc chỉ người một cách lịch sự (ví dụ あの人).",
+      "restrictions_en": "Cannot stand alone before は or です; a noun must follow immediately.",
+      "restrictions_vi": "Không thể đứng một mình trước は hay です; phải có danh từ theo sau ngay.",
+      "register": "polite",
+      "related_grammar_ids": [
+        "oe-grm-007"
+      ],
+      "contrasting_grammar_ids": [
+        "oe-grm-007"
+      ],
+      "contrast_notes_en": "Use これ alone; use この + N when the noun follows.",
+      "contrast_notes_vi": "Dùng これ khi đứng một mình; dùng この + N khi có danh từ theo sau.",
+      "common_mistakes": [
+        {
+          "wrong_ja": "このはいくらですか。",
+          "correct_ja": "これはいくらですか。",
+          "note_en": "この cannot stand alone without a noun.",
+          "note_vi": "この không đứng một mình nếu thiếu danh từ."
+        }
+      ],
+      "examples": [
+        {
+          "ja": "この鍵は会議室の鍵です。",
+          "en": "This key is for the meeting room.",
+          "vi": "Chìa khóa này là chìa phòng họp.",
+          "audio": ""
+        },
+        {
+          "ja": "その辞書を少し見せてください。",
+          "en": "Please let me look at that dictionary briefly.",
+          "vi": "Cho tôi xem cuốn từ điển đó một chút nhé.",
+          "audio": ""
+        }
+      ],
+      "source_evidence": [
+        {
+          "source_id": "LOCAL_MASTER_GRAMMAR_227",
+          "locator": "B02",
+          "role": "curriculum_mapping"
+        },
+        {
+          "source_id": "OCEAN_EMBER_ORIGINAL_V010",
+          "locator": "oe-grm-008",
+          "role": "original_authoring"
+        }
+      ],
+      "attribution": "Independently authored original content for Ocean & Ember JLPT Grammar v0.1.0.",
+      "editorial_status": "ai_authored_pending_human_qa",
+      "revision": {
+        "version": "0.1.0",
+        "updated_at": "2027-01-02",
+        "notes": "Initial v0.1.0 original authoring."
+      },
+      "future_card_slots": {
+        "cloze_prompt_ja": "＿＿時計は日本製です。",
+        "production_prompt_en": "Say 'this watch is made in Japan'.",
+        "production_prompt_vi": "Hãy nói 'chiếc đồng hồ này sản xuất ở Nhật'."
+      }
+    },
+    {
+      "grammar_id": "oe-grm-009",
+      "guid": "S0PmbfDYiw",
+      "jlpt_estimate": "N5",
+      "minna_lesson": 2,
+      "secondary_lessons": [],
+      "pattern_ja": "N₁ ですか、N₂ ですか",
+      "front_label_ja": "",
+      "reading_ja": "〜ですか、〜ですか",
+      "meaning_en": "Is it N₁ or N₂?",
+      "meaning_vi": "Là N₁ hay là N₂?",
+      "formations": [
+        {
+          "pos": "Choice question",
+          "rule": "N₁ + ですか、+ N₂ + ですか",
+          "note_en": "Both options take ですか.",
+          "note_vi": "Cả hai lựa chọn đều gắn ですか."
+        }
+      ],
+      "explanation_en": "Asks the listener to choose between two (or more) alternatives. Answer by naming the chosen option directly — never with はい or いいえ.",
+      "explanation_vi": "Hỏi người nghe chọn giữa hai khả năng. Khi trả lời, nêu thẳng lựa chọn đúng — không trả lời bằng はい hay いいえ.",
+      "usage_conditions_en": "Use when clarifying between two distinct nouns or states.",
+      "usage_conditions_vi": "Dùng khi cần xác nhận một trong hai lựa chọn cụ thể.",
+      "restrictions_en": "Never begin the answer with はい or いいえ; simply state the correct choice (e.g., B です).",
+      "restrictions_vi": "Không mở đầu câu trả lời bằng はい hoặc いいえ; chỉ cần nêu trực tiếp lựa chọn đúng.",
+      "register": "polite",
+      "related_grammar_ids": [
+        "oe-grm-003"
+      ],
+      "contrasting_grammar_ids": [],
+      "contrast_notes_en": "Contrasts with simple yes/no 〜ですか questions because the listener must pick an item.",
+      "contrast_notes_vi": "Khác với câu hỏi có/không 〜ですか vì người nghe phải chọn một phương án.",
+      "common_mistakes": [
+        {
+          "wrong_ja": "はい、コーヒーです。",
+          "correct_ja": "コーヒーです。",
+          "note_en": "Do not answer choice questions with はい.",
+          "note_vi": "Không dùng はい để trả lời câu hỏi lựa chọn."
+        }
+      ],
+      "examples": [
+        {
+          "ja": "ここは教室ですか、研究室ですか。",
+          "en": "Is this a classroom or a research lab?",
+          "vi": "Đây là phòng học hay phòng nghiên cứu?",
+          "audio": ""
+        },
+        {
+          "ja": "お飲み物はお茶ですか、水ですか。",
+          "en": "Would you like tea or water?",
+          "vi": "Bạn dùng trà hay nước?",
+          "audio": ""
+        }
+      ],
+      "source_evidence": [
+        {
+          "source_id": "LOCAL_MASTER_GRAMMAR_227",
+          "locator": "B02",
+          "role": "curriculum_mapping"
+        },
+        {
+          "source_id": "OCEAN_EMBER_ORIGINAL_V010",
+          "locator": "oe-grm-009",
+          "role": "original_authoring"
+        }
+      ],
+      "attribution": "Independently authored original content for Ocean & Ember JLPT Grammar v0.1.0.",
+      "editorial_status": "ai_authored_pending_human_qa",
+      "revision": {
+        "version": "0.1.0",
+        "updated_at": "2027-01-02",
+        "notes": "Initial v0.1.0 original authoring."
+      },
+      "future_card_slots": {
+        "cloze_prompt_ja": "それはボールペン＿＿、シャーペン＿＿。",
+        "production_prompt_en": "Ask whether that item is a ballpoint pen or a mechanical pencil.",
+        "production_prompt_vi": "Hỏi xem vật đó là bút bi hay bút chì bấm."
+      }
+    },
+    {
+      "grammar_id": "oe-grm-010",
+      "guid": "?kJQ0MA;Rx",
+      "jlpt_estimate": "N5",
+      "minna_lesson": 2,
+      "secondary_lessons": [],
+      "pattern_ja": "N₁ の N₂",
+      "front_label_ja": "内容",
+      "reading_ja": "〜の〜",
+      "meaning_en": "N₂ about / on the subject of N₁",
+      "meaning_vi": "N₂ về chủ đề/nội dung N₁",
+      "formations": [
+        {
+          "pos": "Noun + Noun",
+          "rule": "Topic/Subject (N₁) + の + Media/Item (N₂)",
+          "note_en": "N₁ names the subject matter of N₂.",
+          "note_vi": "N₁ nêu nội dung hoặc chủ đề của N₂."
+        }
+      ],
+      "explanation_en": "Specifies what subject, field, or content a book, magazine, class, or tape is about.",
+      "explanation_vi": "Cho biết cuốn sách, tạp chí, lớp học hoặc bài giảng nói về chủ đề hay lĩnh vực nào.",
+      "usage_conditions_en": "Use with content-bearing nouns like 本, 雑誌, 授業, ビデオ, ニュース.",
+      "usage_conditions_vi": "Dùng với các danh từ chứa nội dung như 本, 雑誌, 授業, ビデオ, ニュース.",
+      "restrictions_en": "Do not confuse with possession: 日本語の本 means a book about Japanese, not a book owned by the Japanese language.",
+      "restrictions_vi": "Đừng nhầm với sở hữu: 日本語の本 là sách về tiếng Nhật, không phải sách thuộc sở hữu của tiếng Nhật.",
+      "register": "polite",
+      "related_grammar_ids": [
+        "oe-grm-004",
+        "oe-grm-011",
+        "oe-grm-015"
+      ],
+      "contrasting_grammar_ids": [
+        "oe-grm-011"
+      ],
+      "contrast_notes_en": "Same の particle as L01 affiliation and L02 possession, distinguished by the semantic relation of N₁ and N₂.",
+      "contrast_notes_vi": "Cùng trợ từ の với trực thuộc (Bài 1) và sở hữu (Bài 2), phân biệt qua mối quan hệ giữa N₁ và N₂.",
+      "common_mistakes": [
+        {
+          "wrong_ja": "本の歴史を買いました。",
+          "correct_ja": "歴史の本を買いました。",
+          "note_en": "Place the topic (歴史) before the media noun (本).",
+          "note_vi": "Đặt chủ đề (歴史) trước danh từ chỉ vật mang nội dung (本)."
+        }
+      ],
+      "examples": [
+        {
+          "ja": "これは日本の建築の本です。",
+          "en": "This is a book about Japanese architecture.",
+          "vi": "Đây là cuốn sách về kiến trúc Nhật Bản.",
+          "audio": ""
+        },
+        {
+          "ja": "土曜日に料理の教室があります。",
+          "en": "There is a cooking class on Saturday.",
+          "vi": "Thứ Bảy có lớp học nấu ăn.",
+          "audio": ""
+        }
+      ],
+      "source_evidence": [
+        {
+          "source_id": "LOCAL_MASTER_GRAMMAR_227",
+          "locator": "B02",
+          "role": "curriculum_mapping"
+        },
+        {
+          "source_id": "OCEAN_EMBER_ORIGINAL_V010",
+          "locator": "oe-grm-010",
+          "role": "original_authoring"
+        }
+      ],
+      "attribution": "Independently authored original content for Ocean & Ember JLPT Grammar v0.1.0.",
+      "editorial_status": "ai_authored_pending_human_qa",
+      "revision": {
+        "version": "0.1.0",
+        "updated_at": "2027-01-02",
+        "notes": "Initial v0.1.0 original authoring."
+      },
+      "future_card_slots": {
+        "cloze_prompt_ja": "これは科学＿＿雑誌です。",
+        "production_prompt_en": "Say 'this is a science magazine'.",
+        "production_prompt_vi": "Hãy nói 'đây là tạp chí khoa học'."
+      }
+    },
+    {
+      "grammar_id": "oe-grm-011",
+      "guid": "/KR%GD9[LJ",
+      "jlpt_estimate": "N5",
+      "minna_lesson": 2,
+      "secondary_lessons": [],
+      "pattern_ja": "N の",
+      "front_label_ja": "所有",
+      "reading_ja": "〜の",
+      "meaning_en": "N's (possessive; head noun omitted)",
+      "meaning_vi": "của N (sở hữu; có thể lược danh từ sau の)",
+      "formations": [
+        {
+          "pos": "Possessor + Noun",
+          "rule": "Owner + の + Item",
+          "note_en": "Full possessive phrase.",
+          "note_vi": "Cụm sở hữu đầy đủ."
+        },
+        {
+          "pos": "Pronoun form",
+          "rule": "Owner + の",
+          "note_en": "Omit the item noun when it is already clear in context.",
+          "note_vi": "Lược bỏ danh từ chỉ vật khi hai bên đã rõ đang nói tới vật nào."
+        }
+      ],
+      "explanation_en": "Marks ownership. When the object being discussed is already obvious, the noun after の can be omitted so 私 の functions like 'mine'.",
+      "explanation_vi": "Đánh dấu sự sở hữu. Khi đã rõ đang nói đến đồ vật nào, có thể lược bỏ danh từ sau の để 私の mang nghĩa 'của tôi'.",
+      "usage_conditions_en": "Use when answering だれのですか or contrasting who owns similar items.",
+      "usage_conditions_vi": "Dùng khi trả lời だれのですか hoặc phân biệt đồ của từng người.",
+      "restrictions_en": "Do not omit the noun if it would be ambiguous what object you mean.",
+      "restrictions_vi": "Không lược danh từ nếu ngữ cảnh chưa rõ đang nói tới đồ vật nào.",
+      "register": "polite",
+      "related_grammar_ids": [
+        "oe-grm-004",
+        "oe-grm-010",
+        "oe-grm-015"
+      ],
+      "contrasting_grammar_ids": [
+        "oe-grm-010"
+      ],
+      "contrast_notes_en": "In N₁ の N₂ (content), N₂ usually cannot be omitted as freely as in clear ownership questions.",
+      "contrast_notes_vi": "Ở mẫu sở hữu, lược N₂ rất tự nhiên khi đối tượng đã rõ.",
+      "common_mistakes": [
+        {
+          "wrong_ja": "この傘は私です。",
+          "correct_ja": "この傘は私のです。",
+          "note_en": "Do not drop の; otherwise the sentence literally says 'this umbrella is me'.",
+          "note_vi": "Đừng bỏ の, nếu không câu thành 'chiếc ô này là tôi'."
+        }
+      ],
+      "examples": [
+        {
+          "ja": "そのノートはタケシさんのです。",
+          "en": "That notebook is Takeshi's.",
+          "vi": "Cuốn sổ đó là của anh Takeshi.",
+          "audio": ""
+        },
+        {
+          "ja": "このカードはあなたのですか。",
+          "en": "Is this card yours?",
+          "vi": "Cái thẻ này là của bạn à?",
+          "audio": ""
+        }
+      ],
+      "source_evidence": [
+        {
+          "source_id": "LOCAL_MASTER_GRAMMAR_227",
+          "locator": "B02",
+          "role": "curriculum_mapping"
+        },
+        {
+          "source_id": "OCEAN_EMBER_ORIGINAL_V010",
+          "locator": "oe-grm-011",
+          "role": "original_authoring"
+        }
+      ],
+      "attribution": "Independently authored original content for Ocean & Ember JLPT Grammar v0.1.0.",
+      "editorial_status": "ai_authored_pending_human_qa",
+      "revision": {
+        "version": "0.1.0",
+        "updated_at": "2027-01-02",
+        "notes": "Initial v0.1.0 original authoring."
+      },
+      "future_card_slots": {
+        "cloze_prompt_ja": "この充電器は私＿＿です。",
+        "production_prompt_en": "Say 'this charger is mine'.",
+        "production_prompt_vi": "Hãy nói 'cục sạc này là của tôi'."
+      }
+    },
+    {
+      "grammar_id": "oe-grm-012",
+      "guid": "A#B[&i*<`d",
+      "jlpt_estimate": "N5",
+      "minna_lesson": 3,
+      "secondary_lessons": [],
+      "pattern_ja": "ここ／そこ／あそこ",
+      "front_label_ja": "",
+      "reading_ja": "ここ／そこ／あそこ",
+      "meaning_en": "here / there / over there (places)",
+      "meaning_vi": "ở đây / ở đó / ở đằng kia",
+      "formations": [
+        {
+          "pos": "Place Pronoun",
+          "rule": "ここ／そこ／あそこ + は + Place + です",
+          "note_en": "Refers to physical locations by distance.",
+          "note_vi": "Chỉ địa điểm theo khoảng cách với người nói và người nghe."
+        }
+      ],
+      "explanation_en": "Place demonstratives following the same ko-so-a distance system as これ/それ/あれ: ここ (here), そこ (there near listener), あそこ (over there away from both).",
+      "explanation_vi": "Đại từ chỉ nơi chốn theo cùng hệ khoảng cách ko-so-a: ここ (chỗ mình), そこ (chỗ người nghe), あそこ (chỗ xa cả hai).",
+      "usage_conditions_en": "Use when identifying rooms, buildings, or spots around you.",
+      "usage_conditions_vi": "Dùng khi giới thiệu phòng ốc, tòa nhà hoặc vị trí xung quanh.",
+      "restrictions_en": "They denote places, not objects. Use これ/それ/あれ for objects.",
+      "restrictions_vi": "Dùng cho nơi chốn, không dùng cho đồ vật.",
+      "register": "polite",
+      "related_grammar_ids": [
+        "oe-grm-013",
+        "oe-grm-014"
+      ],
+      "contrasting_grammar_ids": [
+        "oe-grm-007",
+        "oe-grm-014"
+      ],
+      "contrast_notes_en": "こちら/そちら/あちら (L03) are the more polite equivalents for directions and places.",
+      "contrast_notes_vi": "こちら/そちら/あちら (Bài 3) là cách nói lịch sự hơn của ここ/そこ/あそこ.",
+      "common_mistakes": [
+        {
+          "wrong_ja": "ここはペンです。",
+          "correct_ja": "これはペンです。",
+          "note_en": "Use これ for objects, ここ for locations.",
+          "note_vi": "Dùng これ cho đồ vật, ここ cho địa điểm."
+        }
+      ],
+      "examples": [
+        {
+          "ja": "ここは新しい図書室です。",
+          "en": "This place is the new reading room.",
+          "vi": "Đây là phòng đọc mới.",
+          "audio": ""
+        },
+        {
+          "ja": "あそこに自動販売機があります。",
+          "en": "There is a vending machine over there.",
+          "vi": "Đằng kia có máy bán hàng tự động.",
+          "audio": ""
+        }
+      ],
+      "source_evidence": [
+        {
+          "source_id": "LOCAL_MASTER_GRAMMAR_227",
+          "locator": "B03",
+          "role": "curriculum_mapping"
+        },
+        {
+          "source_id": "OCEAN_EMBER_ORIGINAL_V010",
+          "locator": "oe-grm-012",
+          "role": "original_authoring"
+        }
+      ],
+      "attribution": "Independently authored original content for Ocean & Ember JLPT Grammar v0.1.0.",
+      "editorial_status": "ai_authored_pending_human_qa",
+      "revision": {
+        "version": "0.1.0",
+        "updated_at": "2027-01-02",
+        "notes": "Initial v0.1.0 original authoring."
+      },
+      "future_card_slots": {
+        "cloze_prompt_ja": "＿＿は受付です。",
+        "production_prompt_en": "Say 'here is the reception desk'.",
+        "production_prompt_vi": "Hãy nói 'đây là quầy lễ tân'."
+      }
+    },
+    {
+      "grammar_id": "oe-grm-013",
+      "guid": "~A:v!EPQ#w",
+      "jlpt_estimate": "N5",
+      "minna_lesson": 3,
+      "secondary_lessons": [],
+      "pattern_ja": "N は どこですか",
+      "front_label_ja": "",
+      "reading_ja": "〜は どこですか",
+      "meaning_en": "Where is N?",
+      "meaning_vi": "N ở đâu?",
+      "formations": [
+        {
+          "pos": "Question",
+          "rule": "N + は + どこですか",
+          "note_en": "Standard polite question for location.",
+          "note_vi": "Câu hỏi vị trí lịch sự thông thường."
+        }
+      ],
+      "explanation_en": "Asks for the location of a person, room, building, or object. どちらですか is the more polite alternative.",
+      "explanation_vi": "Hỏi vị trí của người, phòng ốc, tòa nhà hoặc đồ vật. どちらですか là cách hỏi lịch sự hơn.",
+      "usage_conditions_en": "Use when asking directions or finding where a facility is located.",
+      "usage_conditions_vi": "Dùng khi hỏi đường hoặc tìm vị trí một khu vực.",
+      "restrictions_en": "Always attach は after N when N is already the item you are asking about.",
+      "restrictions_vi": "Dùng は sau đối tượng N đang được hỏi vị trí.",
+      "register": "polite",
+      "related_grammar_ids": [
+        "oe-grm-012",
+        "oe-grm-014"
+      ],
+      "contrasting_grammar_ids": [
+        "oe-grm-050"
+      ],
+      "contrast_notes_en": "はどこですか asks the location of a known item; どこに N がありますか asks what is at a place (L10).",
+      "contrast_notes_vi": "はどこですか hỏi vị trí của vật đã biết; どこに N がありますか hỏi có vật gì ở đó (Bài 10).",
+      "common_mistakes": [
+        {
+          "wrong_ja": "エレベーターはどこがですか。",
+          "correct_ja": "エレベーターはどこですか。",
+          "note_en": "Do not insert が before ですか.",
+          "note_vi": "Không thêm が trước ですか."
+        }
+      ],
+      "examples": [
+        {
+          "ja": "お手洗いはどこですか。",
+          "en": "Where is the restroom?",
+          "vi": "Nhà vệ sinh ở đâu ạ?",
+          "audio": ""
+        },
+        {
+          "ja": "改札口はどこですか。",
+          "en": "Where is the ticket gate?",
+          "vi": "Cổng soát vé ở đâu?",
+          "audio": ""
+        }
+      ],
+      "source_evidence": [
+        {
+          "source_id": "LOCAL_MASTER_GRAMMAR_227",
+          "locator": "B03",
+          "role": "curriculum_mapping"
+        },
+        {
+          "source_id": "OCEAN_EMBER_ORIGINAL_V010",
+          "locator": "oe-grm-013",
+          "role": "original_authoring"
+        }
+      ],
+      "attribution": "Independently authored original content for Ocean & Ember JLPT Grammar v0.1.0.",
+      "editorial_status": "ai_authored_pending_human_qa",
+      "revision": {
+        "version": "0.1.0",
+        "updated_at": "2027-01-02",
+        "notes": "Initial v0.1.0 original authoring."
+      },
+      "future_card_slots": {
+        "cloze_prompt_ja": "会議室は＿＿ですか。",
+        "production_prompt_en": "Ask where the meeting room is.",
+        "production_prompt_vi": "Hãy hỏi phòng họp ở đâu."
+      }
+    },
+    {
+      "grammar_id": "oe-grm-014",
+      "guid": "FT7[Bs}_ow",
+      "jlpt_estimate": "N5",
+      "minna_lesson": 3,
+      "secondary_lessons": [],
+      "pattern_ja": "こちら／そちら／あちら／どちら",
+      "front_label_ja": "",
+      "reading_ja": "こちら／そちら／あちら／どちら",
+      "meaning_en": "this way / that way / over there / which (polite)",
+      "meaning_vi": "phía này / phía đó / phía kia / phía nào (lịch sự)",
+      "formations": [
+        {
+          "pos": "Polite place/direction",
+          "rule": "こちら／そちら／あちら／どちら + です",
+          "note_en": "Polite equivalent of ここ／そこ／あそこ／どこ.",
+          "note_vi": "Dạng lịch sự tương ứng với ここ／そこ／あそこ／どこ."
+        }
+      ],
+      "explanation_en": "Indicates direction, location, or politely introduces a person, company, or country (e.g., お国はどちらですか).",
+      "explanation_vi": "Chỉ hướng, địa điểm hoặc dùng rất lịch sự để hỏi về đất nước, công ty hay giới thiệu người (ví dụ お国はどちらですか).",
+      "usage_conditions_en": "Use in customer service, offices, and polite introductions.",
+      "usage_conditions_vi": "Dùng trong môi trường công sở, dịch vụ hoặc khi giao tiếp trang trọng.",
+      "restrictions_en": "Also means 'which one of two' in L12 comparison questions.",
+      "restrictions_vi": "Ở Bài 12, どちら còn dùng để hỏi 'bên nào' trong câu so sánh hai đối tượng.",
+      "register": "polite_formal",
+      "related_grammar_ids": [
+        "oe-grm-012",
+        "oe-grm-013"
+      ],
+      "contrasting_grammar_ids": [
+        "oe-grm-012"
+      ],
+      "contrast_notes_en": "Prefer どちら over どこ when asking an adult where they work or come from.",
+      "contrast_notes_vi": "Nên dùng どちら thay cho どこ khi hỏi lịch sự về quê quán hay công ty.",
+      "common_mistakes": [
+        {
+          "wrong_ja": "お国はどこですか（to a client）。",
+          "correct_ja": "お国はどちらですか。",
+          "note_en": "どちら sounds noticeably more polite with clients.",
+          "note_vi": "どちら lịch sự hơn hẳn khi nói với khách."
+        }
+      ],
+      "examples": [
+        {
+          "ja": "エレベーターはこちらです。",
+          "en": "The elevator is this way.",
+          "vi": "Thang máy ở lối này ạ.",
+          "audio": ""
+        },
+        {
+          "ja": "会社はどちらですか。",
+          "en": "Which company are you with?",
+          "vi": "Công ty bạn là công ty nào vậy ạ?",
+          "audio": ""
+        }
+      ],
+      "source_evidence": [
+        {
+          "source_id": "LOCAL_MASTER_GRAMMAR_227",
+          "locator": "B03",
+          "role": "curriculum_mapping"
+        },
+        {
+          "source_id": "OCEAN_EMBER_ORIGINAL_V010",
+          "locator": "oe-grm-014",
+          "role": "original_authoring"
+        }
+      ],
+      "attribution": "Independently authored original content for Ocean & Ember JLPT Grammar v0.1.0.",
+      "editorial_status": "ai_authored_pending_human_qa",
+      "revision": {
+        "version": "0.1.0",
+        "updated_at": "2027-01-02",
+        "notes": "Initial v0.1.0 original authoring."
+      },
+      "future_card_slots": {
+        "cloze_prompt_ja": "受付は＿＿です。",
+        "production_prompt_en": "Politely indicate the reception desk is this way.",
+        "production_prompt_vi": "Hãy chỉ lịch sự rằng quầy lễ tân ở phía này."
+      }
+    },
+    {
+      "grammar_id": "oe-grm-015",
+      "guid": "6d*_IQaVzI",
+      "jlpt_estimate": "N5",
+      "minna_lesson": 3,
+      "secondary_lessons": [],
+      "pattern_ja": "N₁ の N₂",
+      "front_label_ja": "産地",
+      "reading_ja": "〜の〜",
+      "meaning_en": "N₂ made in / from N₁",
+      "meaning_vi": "N₂ xuất xứ từ / của hãng N₁",
+      "formations": [
+        {
+          "pos": "Origin + Noun",
+          "rule": "Country/Brand (N₁) + の + Product (N₂)",
+          "note_en": "N₁ names the country, region, or maker.",
+          "note_vi": "N₁ là tên quốc gia, vùng hoặc hãng sản xuất."
+        }
+      ],
+      "explanation_en": "States where a product comes from or which brand/manufacturer made it.",
+      "explanation_vi": "Nêu xuất xứ (quốc gia/vùng) hoặc thương hiệu/hãng sản xuất của đồ vật.",
+      "usage_conditions_en": "Use when shopping, asking about brands, or describing regional specialties.",
+      "usage_conditions_vi": "Dùng khi mua sắm, hỏi về hãng sản xuất hoặc đặc sản vùng miền.",
+      "restrictions_en": "Ask origin with どこ の (not なに の) when asking which country or brand made something.",
+      "restrictions_vi": "Dùng どこの (không phải なにの) khi hỏi sản phẩm của nước nào hoặc hãng nào.",
+      "register": "polite",
+      "related_grammar_ids": [
+        "oe-grm-004",
+        "oe-grm-010",
+        "oe-grm-011"
+      ],
+      "contrasting_grammar_ids": [],
+      "contrast_notes_en": "Same の structure as L01 affiliation and L02 content/possession; context distinguishes origin.",
+      "contrast_notes_vi": "Cùng cấu trúc の như Bài 1–2; ngữ cảnh cho biết quan hệ là xuất xứ/hãng.",
+      "common_mistakes": [
+        {
+          "wrong_ja": "このカメラは何のカメラですか（for brand）。",
+          "correct_ja": "このカメラはどこのカメラですか。",
+          "note_en": "Use どこの when asking for country or maker.",
+          "note_vi": "Dùng どこの khi hỏi hãng hoặc nước sản xuất."
+        }
+      ],
+      "examples": [
+        {
+          "ja": "これはフランスのチーズです。",
+          "en": "This is French cheese.",
+          "vi": "Đây là phô mai của Pháp.",
+          "audio": ""
+        },
+        {
+          "ja": "その靴はどこの靴ですか。",
+          "en": "Where are those shoes from (what brand)?",
+          "vi": "Đôi giày đó của hãng/nước nào vậy?",
+          "audio": ""
+        }
+      ],
+      "source_evidence": [
+        {
+          "source_id": "LOCAL_MASTER_GRAMMAR_227",
+          "locator": "B03",
+          "role": "curriculum_mapping"
+        },
+        {
+          "source_id": "OCEAN_EMBER_ORIGINAL_V010",
+          "locator": "oe-grm-015",
+          "role": "original_authoring"
+        }
+      ],
+      "attribution": "Independently authored original content for Ocean & Ember JLPT Grammar v0.1.0.",
+      "editorial_status": "ai_authored_pending_human_qa",
+      "revision": {
+        "version": "0.1.0",
+        "updated_at": "2027-01-02",
+        "notes": "Initial v0.1.0 original authoring."
+      },
+      "future_card_slots": {
+        "cloze_prompt_ja": "これはイタリア＿＿ワインです。",
+        "production_prompt_en": "Say 'this is Italian wine'.",
+        "production_prompt_vi": "Hãy nói 'đây là rượu vang Ý'."
+      }
+    },
+    {
+      "grammar_id": "oe-grm-016",
+      "guid": "lYwguSvMXl",
+      "jlpt_estimate": "N5",
+      "minna_lesson": 3,
+      "secondary_lessons": [],
+      "pattern_ja": "〜円です／いくらですか",
+      "front_label_ja": "",
+      "reading_ja": "〜えんです／いくらですか",
+      "meaning_en": "... yen / how much is it?",
+      "meaning_vi": "... yên / giá bao nhiêu?",
+      "formations": [
+        {
+          "pos": "Price statement",
+          "rule": "Number + 円(えん) + です",
+          "note_en": "Example: 500円(ごひゃくえん), 1,200円(せんにひゃくえん).",
+          "note_vi": "Ví dụ: 500円(ごひゃくえん), 1,200円(せんにひゃくえん)."
+        },
+        {
+          "pos": "Price question",
+          "rule": "N + は + いくらですか",
+          "note_en": "Standard polite question for cost.",
+          "note_vi": "Câu hỏi giá lịch sự thông thường."
+        }
+      ],
+      "explanation_en": "States or asks the price of an item in yen. Watch sound changes for large numbers (300 さんびゃく, 600 ろっぴゃく, 800 はっぴゃく, 3,000 さんぜん, 8,000 はっせん).",
+      "explanation_vi": "Nói hoặc hỏi giá bằng đơn vị yên. Lưu ý biến âm khi đọc số lớn (300 さんびゃく, 600 ろっぴゃく, 800 はっぴゃく, 3,000 さんぜん, 8,000 はっせん).",
+      "usage_conditions_en": "Use when shopping, ordering food, or budgeting.",
+      "usage_conditions_vi": "Dùng khi mua sắm, gọi món hoặc hỏi chi phí.",
+      "restrictions_en": "Use いくら (not 何円) in everyday questions for price.",
+      "restrictions_vi": "Trong giao tiếp hằng ngày, hỏi giá bằng いくら thay vì 何円.",
+      "register": "polite",
+      "related_grammar_ids": [
+        "oe-grm-006",
+        "oe-grm-017"
+      ],
+      "contrasting_grammar_ids": [],
+      "contrast_notes_en": "Part of the foundational N5 number/counter system.",
+      "contrast_notes_vi": "Thuộc hệ thống số đếm và lượng từ nền tảng N5.",
+      "common_mistakes": [
+        {
+          "wrong_ja": "このケーキは何円ですか。",
+          "correct_ja": "このケーキはいくらですか。",
+          "note_en": "Use いくらですか for natural price questions.",
+          "note_vi": "Dùng いくらですか sẽ tự nhiên hơn."
+        }
+      ],
+      "examples": [
+        {
+          "ja": "このシャツは三千八百円です。",
+          "en": "This shirt is 3,800 yen.",
+          "vi": "Chiếc áo sơ mi này giá 3.800 yên.",
+          "audio": ""
+        },
+        {
+          "ja": "あのバッグはいくらですか。",
+          "en": "How much is that bag over there?",
+          "vi": "Cái túi đằng kia giá bao nhiêu?",
+          "audio": ""
+        }
+      ],
+      "source_evidence": [
+        {
+          "source_id": "LOCAL_MASTER_GRAMMAR_227",
+          "locator": "B03",
+          "role": "curriculum_mapping"
+        },
+        {
+          "source_id": "OCEAN_EMBER_ORIGINAL_V010",
+          "locator": "oe-grm-016",
+          "role": "original_authoring"
+        }
+      ],
+      "attribution": "Independently authored original content for Ocean & Ember JLPT Grammar v0.1.0.",
+      "editorial_status": "ai_authored_pending_human_qa",
+      "revision": {
+        "version": "0.1.0",
+        "updated_at": "2027-01-02",
+        "notes": "Initial v0.1.0 original authoring."
+      },
+      "future_card_slots": {
+        "cloze_prompt_ja": "この本は＿＿ですか。",
+        "production_prompt_en": "Ask politely how much this book costs.",
+        "production_prompt_vi": "Hãy hỏi lịch sự cuốn sách này giá bao nhiêu."
+      }
+    },
+    {
+      "grammar_id": "oe-grm-017",
+      "guid": ":S.8Xmv9So",
+      "jlpt_estimate": "N5",
+      "minna_lesson": 4,
+      "secondary_lessons": [],
+      "pattern_ja": "〜時〜分です",
+      "front_label_ja": "",
+      "reading_ja": "〜じ〜ふんです",
+      "meaning_en": "it is ... o'clock ... minutes",
+      "meaning_vi": "... giờ ... phút",
+      "formations": [
+        {
+          "pos": "Time statement",
+          "rule": "Hour + 時(じ) + Minute + 分(ふん／ぷん) + です",
+          "note_en": "Special hours: 4時(よじ), 7時(しちじ), 9時(くじ). Minutes alternate ふん/ぷん (1いっぷん, 3さんぷん, 4よんぷん, 6ろっぷん, 8はっぷん, 10じゅっぷん).",
+          "note_vi": "Giờ đặc biệt: 4時(よじ), 7時(しちじ), 9時(くじ). Phút đổi âm ふん/ぷん (1いっぷん, 3さんぷん, 4よんぷん, 6ろっぷん, 8はっぷん, 10じゅっぷん)."
+        },
+        {
+          "pos": "Question",
+          "rule": "今 何時(なんじ)ですか",
+          "note_en": "Ask the current time.",
+          "note_vi": "Hỏi bây giờ là mấy giờ."
+        }
+      ],
+      "explanation_en": "States or asks clock time. Add 午前 (AM) or 午後 (PM) before the hour when needed, and 半 (はん) for ':30'.",
+      "explanation_vi": "Nói hoặc hỏi giờ giấc. Đặt 午前 (sáng) hoặc 午後 (chiều) trước số giờ nếu cần, và dùng 半 (はん) cho 30 phút.",
+      "usage_conditions_en": "Use for telling current time, schedules, or operating hours.",
+      "usage_conditions_vi": "Dùng khi nói giờ hiện tại, lịch trình hoặc giờ mở cửa.",
+      "restrictions_en": "Always say よじ (4:00), くじ (9:00), and なんぷん (how many minutes) — avoid regular readings for those.",
+      "restrictions_vi": "Luôn đọc 4時 là よじ, 9時 là くじ, và 何分 là なんぷん.",
+      "register": "polite",
+      "related_grammar_ids": [
+        "oe-grm-018",
+        "oe-grm-019",
+        "oe-grm-020"
+      ],
+      "contrasting_grammar_ids": [],
+      "contrast_notes_en": "Does not take に when simply stating what time it is now (今三時です). Use に when an action occurs at that time.",
+      "contrast_notes_vi": "Không thêm に khi chỉ nói bây giờ mấy giờ. Chỉ thêm に khi nêu thời điểm thực hiện hành động.",
+      "common_mistakes": [
+        {
+          "wrong_ja": "今、九時（きゅうじ）です。",
+          "correct_ja": "今、九時（くじ）です。",
+          "note_en": "Read 9時 as くじ.",
+          "note_vi": "9時 đọc là くじ, không phải きゅうじ."
+        }
+      ],
+      "examples": [
+        {
+          "ja": "今、午前八時十五分です。",
+          "en": "It is 8:15 AM now.",
+          "vi": "Bây giờ là 8 giờ 15 phút sáng.",
+          "audio": ""
+        },
+        {
+          "ja": "会議は午後二時半です。",
+          "en": "The meeting is at 2:30 PM.",
+          "vi": "Cuộc họp lúc 2 giờ rưỡi chiều.",
+          "audio": ""
+        }
+      ],
+      "source_evidence": [
+        {
+          "source_id": "LOCAL_MASTER_GRAMMAR_227",
+          "locator": "B04",
+          "role": "curriculum_mapping"
+        },
+        {
+          "source_id": "OCEAN_EMBER_ORIGINAL_V010",
+          "locator": "oe-grm-017",
+          "role": "original_authoring"
+        }
+      ],
+      "attribution": "Independently authored original content for Ocean & Ember JLPT Grammar v0.1.0.",
+      "editorial_status": "ai_authored_pending_human_qa",
+      "revision": {
+        "version": "0.1.0",
+        "updated_at": "2027-01-02",
+        "notes": "Initial v0.1.0 original authoring."
+      },
+      "future_card_slots": {
+        "cloze_prompt_ja": "今、何＿＿ですか。",
+        "production_prompt_en": "Ask politely what time it is now.",
+        "production_prompt_vi": "Hãy hỏi lịch sự bây giờ là mấy giờ."
+      }
+    },
+    {
+      "grammar_id": "oe-grm-018",
+      "guid": "TetS/G:k*a",
+      "jlpt_estimate": "N5",
+      "minna_lesson": 4,
+      "secondary_lessons": [],
+      "pattern_ja": "何曜日ですか",
+      "front_label_ja": "",
+      "reading_ja": "なんようびですか",
+      "meaning_en": "What day of the week is it?",
+      "meaning_vi": "Hôm nay là thứ mấy?",
+      "formations": [
+        {
+          "pos": "Question",
+          "rule": "Time/Event + は + 何曜日(なんようび)ですか",
+          "note_en": "Ask the day of the week.",
+          "note_vi": "Hỏi thứ trong tuần."
+        },
+        {
+          "pos": "Answer",
+          "rule": "Day + 曜日(ようび) + です",
+          "note_en": "月・火・水・木・金・土・日曜日.",
+          "note_vi": "Thứ Hai đến Chủ Nhật: 月・火・水・木・金・土・日曜日."
+        }
+      ],
+      "explanation_en": "Asks or states the day of the week for today, tomorrow, or a scheduled event.",
+      "explanation_vi": "Hỏi hoặc nêu thứ trong tuần cho hôm nay, ngày mai hoặc một sự kiện.",
+      "usage_conditions_en": "Use with relative time words (今日, 明日, あさって) or event nouns (テスト, 会議).",
+      "usage_conditions_vi": "Dùng với từ chỉ thời gian (今日, 明日) hoặc tên sự kiện.",
+      "restrictions_en": "Question word is なんようび (not なにようび).",
+      "restrictions_vi": "Từ để hỏi đọc là なんようび, không đọc なにようび.",
+      "register": "polite",
+      "related_grammar_ids": [
+        "oe-grm-017",
+        "oe-grm-027"
+      ],
+      "contrasting_grammar_ids": [],
+      "contrast_notes_en": "Relative day words (今日, 明日, 昨日) do not take に.",
+      "contrast_notes_vi": "Các từ chỉ ngày tương đối (今日, 明日, 昨日) không đi với に.",
+      "common_mistakes": [
+        {
+          "wrong_ja": "明日はなに曜日ですか。",
+          "correct_ja": "明日は何曜日（なんようび）ですか。",
+          "note_en": "Use なんようび, not なにようび.",
+          "note_vi": "Phải đọc là なんようび."
+        }
+      ],
+      "examples": [
+        {
+          "ja": "試験は何曜日ですか。",
+          "en": "What day of the week is the exam?",
+          "vi": "Kỳ thi vào thứ mấy vậy?",
+          "audio": ""
+        },
+        {
+          "ja": "休みの日は日曜日です。",
+          "en": "My day off is Sunday.",
+          "vi": "Ngày nghỉ của tôi là Chủ Nhật.",
+          "audio": ""
+        }
+      ],
+      "source_evidence": [
+        {
+          "source_id": "LOCAL_MASTER_GRAMMAR_227",
+          "locator": "B04",
+          "role": "curriculum_mapping"
+        },
+        {
+          "source_id": "OCEAN_EMBER_ORIGINAL_V010",
+          "locator": "oe-grm-018",
+          "role": "original_authoring"
+        }
+      ],
+      "attribution": "Independently authored original content for Ocean & Ember JLPT Grammar v0.1.0.",
+      "editorial_status": "ai_authored_pending_human_qa",
+      "revision": {
+        "version": "0.1.0",
+        "updated_at": "2027-01-02",
+        "notes": "Initial v0.1.0 original authoring."
+      },
+      "future_card_slots": {
+        "cloze_prompt_ja": "明日は＿＿ですか。",
+        "production_prompt_en": "Ask what day of the week tomorrow is.",
+        "production_prompt_vi": "Hãy hỏi ngày mai là thứ mấy."
+      }
+    },
+    {
+      "grammar_id": "oe-grm-019",
+      "guid": "LB_@|$9Vwr",
+      "jlpt_estimate": "N5",
+      "minna_lesson": 4,
+      "secondary_lessons": [],
+      "pattern_ja": "〜から〜まで",
+      "front_label_ja": "時間",
+      "reading_ja": "〜から〜まで",
+      "meaning_en": "from ... to ... (time span)",
+      "meaning_vi": "từ ... đến ... (khoảng thời gian)",
+      "formations": [
+        {
+          "pos": "Time range",
+          "rule": "Start time + から + End time + まで",
+          "note_en": "Can use either から or まで alone as well.",
+          "note_vi": "Có thể dùng riêng から hoặc riêng まで."
+        }
+      ],
+      "explanation_en": "Marks the starting point (から) and ending point (まで) of a time range, shift, class, or opening period.",
+      "explanation_vi": "Chỉ mốc bắt đầu (から) và mốc kết thúc (まで) của khoảng thời gian hoạt động, giờ làm việc hay lớp học.",
+      "usage_conditions_en": "Use with clock times, days of the week, dates, or months.",
+      "usage_conditions_vi": "Dùng với giờ, thứ, ngày tháng hoặc năm.",
+      "restrictions_en": "Do not confuse with までに (deadline 'by', L17) or から (reason 'because', L09).",
+      "restrictions_vi": "Đừng nhầm với までに (hạn chót, Bài 17) hay から (lý do 'vì', Bài 9).",
+      "register": "polite",
+      "related_grammar_ids": [
+        "oe-grm-017",
+        "oe-grm-020"
+      ],
+      "contrasting_grammar_ids": [
+        "oe-grm-049",
+        "oe-grm-084"
+      ],
+      "contrast_notes_en": "まで marks a continuous span up to a point; までに (L17) marks a deadline before which a single action finishes.",
+      "contrast_notes_vi": "まで chỉ khoảng kéo dài tới mốc đó; までに (Bài 17) chỉ hạn chót phải xong việc.",
+      "common_mistakes": [
+        {
+          "wrong_ja": "銀行は三時までに開いています。",
+          "correct_ja": "銀行は三時まで開いています。",
+          "note_en": "Use まで (not までに) for continuous open hours.",
+          "note_vi": "Dùng まで cho khoảng thời gian mở cửa liên tục."
+        }
+      ],
+      "examples": [
+        {
+          "ja": "授業は九時から十二時までです。",
+          "en": "Class runs from 9 to 12.",
+          "vi": "Lớp học từ 9 giờ đến 12 giờ.",
+          "audio": ""
+        },
+        {
+          "ja": "火曜日から木曜日まで出張です。",
+          "en": "I am on a business trip from Tuesday to Thursday.",
+          "vi": "Tôi đi công tác từ thứ Ba đến thứ Năm.",
+          "audio": ""
+        }
+      ],
+      "source_evidence": [
+        {
+          "source_id": "LOCAL_MASTER_GRAMMAR_227",
+          "locator": "B04",
+          "role": "curriculum_mapping"
+        },
+        {
+          "source_id": "OCEAN_EMBER_ORIGINAL_V010",
+          "locator": "oe-grm-019",
+          "role": "original_authoring"
+        }
+      ],
+      "attribution": "Independently authored original content for Ocean & Ember JLPT Grammar v0.1.0.",
+      "editorial_status": "ai_authored_pending_human_qa",
+      "revision": {
+        "version": "0.1.0",
+        "updated_at": "2027-01-02",
+        "notes": "Initial v0.1.0 original authoring."
+      },
+      "future_card_slots": {
+        "cloze_prompt_ja": "仕事は九時＿＿五時＿＿です。",
+        "production_prompt_en": "Say work is from 9 to 5.",
+        "production_prompt_vi": "Hãy nói giờ làm từ 9 giờ đến 5 giờ."
+      }
+    },
+    {
+      "grammar_id": "oe-grm-020",
+      "guid": "oli:|*&82f",
+      "jlpt_estimate": "N5",
+      "minna_lesson": 4,
+      "secondary_lessons": [],
+      "pattern_ja": "時間 + に + V",
+      "front_label_ja": "",
+      "reading_ja": "〜に + V",
+      "meaning_en": "at/on (specific time point of action)",
+      "meaning_vi": "vào lúc (mốc thời gian diễn ra hành động)",
+      "formations": [
+        {
+          "pos": "Specific time",
+          "rule": "Clock time / Date / Day + に + Verb",
+          "note_en": "Takes に when pointing to a specific point on the clock or calendar.",
+          "note_vi": "Dùng に với mốc thời gian cụ thể trên đồng hồ hoặc lịch."
+        }
+      ],
+      "explanation_en": "Marks the specific time when an action happens. Relative time words (今日, 明日, 昨日, 毎日, 今朝, 来週) do NOT take に.",
+      "explanation_vi": "Đánh dấu thời điểm cụ thể xảy ra hành động. Các từ chỉ thời gian tương đối (今日, 明日, 昨日, 毎日, 来週...) KHÔNG dùng に.",
+      "usage_conditions_en": "Use for waking up, meeting, departing, submitting, or scheduling actions.",
+      "usage_conditions_vi": "Dùng khi nói giờ thức dậy, gặp gỡ, khởi hành hoặc lịch hẹn.",
+      "restrictions_en": "曜日 (days of week) can optionally omit に in casual speech, but relative words (今日, 毎日) must NEVER take に. Contrast with で (location of action, L06; means, L05).",
+      "restrictions_vi": "Các từ tương đối như 今日, 毎日, 今朝 TUYỆT ĐỐI không gắn に. Phân biệt với で (phương tiện Bài 5, nơi hành động Bài 6).",
+      "register": "polite",
+      "related_grammar_ids": [
+        "oe-grm-017",
+        "oe-grm-027"
+      ],
+      "contrasting_grammar_ids": [
+        "oe-grm-024",
+        "oe-grm-030"
+      ],
+      "contrast_notes_en": "に pinpoints a time point (or destination/existence place); で marks the means (L05), location of action (L06), or tool (L07).",
+      "contrast_notes_vi": "に định vị mốc thời gian (hoặc nơi tồn tại/đích đến); で chỉ phương tiện (Bài 5), nơi hành động (Bài 6) hoặc công cụ (Bài 7).",
+      "common_mistakes": [
+        {
+          "wrong_ja": "毎日に六時に起きます。",
+          "correct_ja": "毎日六時に起きます。",
+          "note_en": "Do not put に after 毎日.",
+          "note_vi": "Không thêm に sau 毎日."
+        }
+      ],
+      "examples": [
+        {
+          "ja": "毎朝六時半に起きます。",
+          "en": "I wake up at 6:30 every morning.",
+          "vi": "Mỗi sáng tôi dậy lúc 6 giờ rưỡi.",
+          "audio": ""
+        },
+        {
+          "ja": "午後の三時に客が来ます。",
+          "en": "A visitor is coming at 3 PM.",
+          "vi": "Khách sẽ đến lúc 3 giờ chiều.",
+          "audio": ""
+        }
+      ],
+      "source_evidence": [
+        {
+          "source_id": "LOCAL_MASTER_GRAMMAR_227",
+          "locator": "B04",
+          "role": "curriculum_mapping"
+        },
+        {
+          "source_id": "OCEAN_EMBER_ORIGINAL_V010",
+          "locator": "oe-grm-020",
+          "role": "original_authoring"
+        }
+      ],
+      "attribution": "Independently authored original content for Ocean & Ember JLPT Grammar v0.1.0.",
+      "editorial_status": "ai_authored_pending_human_qa",
+      "revision": {
+        "version": "0.1.0",
+        "updated_at": "2027-01-02",
+        "notes": "Initial v0.1.0 original authoring."
+      },
+      "future_card_slots": {
+        "cloze_prompt_ja": "私は七時＿＿家を出ます。",
+        "production_prompt_en": "Say you leave home at 7 o'clock.",
+        "production_prompt_vi": "Hãy nói bạn rời nhà lúc 7 giờ."
+      }
+    },
+    {
+      "grammar_id": "oe-grm-021",
+      "guid": "<=uoP5SJGE",
+      "jlpt_estimate": "N5",
+      "minna_lesson": 4,
+      "secondary_lessons": [],
+      "pattern_ja": "Vます／Vません",
+      "front_label_ja": "",
+      "reading_ja": "Vます／Vません",
+      "meaning_en": "polite non-past verb (do / do not)",
+      "meaning_vi": "động từ lịch sự hiện tại–tương lai (khẳng định / phủ định)",
+      "formations": [
+        {
+          "pos": "Affirmative",
+          "rule": "Verb stem + ます",
+          "note_en": "Polite present habit or future action.",
+          "note_vi": "Khẳng định lịch sự: thói quen hiện tại hoặc việc tương lai."
+        },
+        {
+          "pos": "Negative",
+          "rule": "Verb stem + ません",
+          "note_en": "Polite negative non-past.",
+          "note_vi": "Phủ định lịch sự ở hiện tại hoặc tương lai."
+        }
+      ],
+      "explanation_en": "The foundational polite verb form for habits, general truths, and future intentions. Context and time adverbs tell whether it means 'do' or 'will do'.",
+      "explanation_vi": "Dạng động từ lịch sự nền tảng cho thói quen, sự thật chung và dự định tương lai. Ngữ cảnh và trạng từ thời gian cho biết nghĩa hiện tại hay tương lai.",
+      "usage_conditions_en": "Use in everyday polite conversation.",
+      "usage_conditions_vi": "Dùng trong giao tiếp lịch sự hằng ngày.",
+      "restrictions_en": "Do not confuse with 〜ています (action in progress right now, L14).",
+      "restrictions_vi": "Đừng nhầm với 〜ています (hành động đang diễn ra ngay lúc này, Bài 14).",
+      "register": "polite",
+      "related_grammar_ids": [
+        "oe-grm-022"
+      ],
+      "contrasting_grammar_ids": [
+        "oe-grm-022",
+        "oe-grm-071"
+      ],
+      "contrast_notes_en": "Vます covers habits/future; Vました (L04) covers past completed actions; Vています (L14) covers ongoing actions.",
+      "contrast_notes_vi": "Vます dùng cho thói quen/tương lai; Vました dùng cho quá khứ; Vています dùng cho hành động đang diễn ra.",
+      "common_mistakes": [
+        {
+          "wrong_ja": "私は毎晩テレビを見ました（for habit）。",
+          "correct_ja": "私は毎晩テレビを見ます。",
+          "note_en": "Use ます for ongoing habits, not ました.",
+          "note_vi": "Thói quen hiện tại dùng ます, không dùng ました."
+        }
+      ],
+      "examples": [
+        {
+          "ja": "毎朝コーヒーを飲みます。",
+          "en": "I drink coffee every morning.",
+          "vi": "Mỗi sáng tôi uống cà phê.",
+          "audio": ""
+        },
+        {
+          "ja": "平日はあまりゲームをしません。",
+          "en": "I don't play games much on weekdays.",
+          "vi": "Ngày thường tôi ít chơi game.",
+          "audio": ""
+        }
+      ],
+      "source_evidence": [
+        {
+          "source_id": "LOCAL_MASTER_GRAMMAR_227",
+          "locator": "B04",
+          "role": "curriculum_mapping"
+        },
+        {
+          "source_id": "OCEAN_EMBER_ORIGINAL_V010",
+          "locator": "oe-grm-021",
+          "role": "original_authoring"
+        }
+      ],
+      "attribution": "Independently authored original content for Ocean & Ember JLPT Grammar v0.1.0.",
+      "editorial_status": "ai_authored_pending_human_qa",
+      "revision": {
+        "version": "0.1.0",
+        "updated_at": "2027-01-02",
+        "notes": "Initial v0.1.0 original authoring."
+      },
+      "future_card_slots": {
+        "cloze_prompt_ja": "明日、友達に会い＿＿。",
+        "production_prompt_en": "Say politely that you will meet a friend tomorrow.",
+        "production_prompt_vi": "Hãy nói lịch sự rằng ngày mai bạn sẽ gặp bạn."
+      }
+    },
+    {
+      "grammar_id": "oe-grm-022",
+      "guid": "F+II^|rrWN",
+      "jlpt_estimate": "N5",
+      "minna_lesson": 4,
+      "secondary_lessons": [],
+      "pattern_ja": "Vました／Vませんでした",
+      "front_label_ja": "",
+      "reading_ja": "Vました／Vませんでした",
+      "meaning_en": "polite past verb (did / did not)",
+      "meaning_vi": "động từ lịch sự quá khứ (đã làm / đã không làm)",
+      "formations": [
+        {
+          "pos": "Past affirmative",
+          "rule": "Verb stem + ました",
+          "note_en": "Replace ます with ました.",
+          "note_vi": "Đổi ます thành ました."
+        },
+        {
+          "pos": "Past negative",
+          "rule": "Verb stem + ませんでした",
+          "note_en": "Replace ません with ませんでした.",
+          "note_vi": "Đổi ません thành ませんでした."
+        }
+      ],
+      "explanation_en": "Expresses completed actions or past non-occurrences politely.",
+      "explanation_vi": "Diễn tả hành động đã hoàn thành hoặc đã không xảy ra trong quá khứ một cách lịch sự.",
+      "usage_conditions_en": "Use with past time markers such as 昨日, 先週, さっき, or 今朝.",
+      "usage_conditions_vi": "Dùng với các mốc thời gian quá khứ như 昨日, 先週, さっき, 今朝.",
+      "restrictions_en": "Never attach です after ました or ませんでした.",
+      "restrictions_vi": "Không bao giờ thêm です sau ました hay ませんでした.",
+      "register": "polite",
+      "related_grammar_ids": [
+        "oe-grm-021"
+      ],
+      "contrasting_grammar_ids": [
+        "oe-grm-021",
+        "oe-grm-091"
+      ],
+      "contrast_notes_en": "Vました reports a specific past event; Vたことがある (L19) states life experience ('have ever done').",
+      "contrast_notes_vi": "Vました kể một sự kiện đã qua cụ thể; Vたことがある (Bài 19) nói về kinh nghiệm từng trải.",
+      "common_mistakes": [
+        {
+          "wrong_ja": "昨日は勉強しませんでしたです。",
+          "correct_ja": "昨日は勉強しませんでした。",
+          "note_en": "Never add です after ませんでした.",
+          "note_vi": "Không thêm です sau ませんでした."
+        }
+      ],
+      "examples": [
+        {
+          "ja": "昨晩は早く寝ました。",
+          "en": "I went to bed early last night.",
+          "vi": "Tối qua tôi đã đi ngủ sớm.",
+          "audio": ""
+        },
+        {
+          "ja": "雨だったので、散歩しませんでした。",
+          "en": "Because it rained, I didn't go for a walk.",
+          "vi": "Vì trời mưa nên tôi đã không đi dạo.",
+          "audio": ""
+        }
+      ],
+      "source_evidence": [
+        {
+          "source_id": "LOCAL_MASTER_GRAMMAR_227",
+          "locator": "B04",
+          "role": "curriculum_mapping"
+        },
+        {
+          "source_id": "OCEAN_EMBER_ORIGINAL_V010",
+          "locator": "oe-grm-022",
+          "role": "original_authoring"
+        }
+      ],
+      "attribution": "Independently authored original content for Ocean & Ember JLPT Grammar v0.1.0.",
+      "editorial_status": "ai_authored_pending_human_qa",
+      "revision": {
+        "version": "0.1.0",
+        "updated_at": "2027-01-02",
+        "notes": "Initial v0.1.0 original authoring."
+      },
+      "future_card_slots": {
+        "cloze_prompt_ja": "今朝はパンを食べ＿＿。",
+        "production_prompt_en": "Say politely that you did not eat bread this morning.",
+        "production_prompt_vi": "Hãy nói lịch sự rằng sáng nay bạn đã không ăn bánh mì."
+      }
+    },
+    {
+      "grammar_id": "oe-grm-023",
+      "guid": "8NEj>Z@mof",
+      "jlpt_estimate": "N5",
+      "minna_lesson": 5,
+      "secondary_lessons": [],
+      "pattern_ja": "場所 + へ 行く／来る／帰る",
+      "front_label_ja": "",
+      "reading_ja": "〜え いく／くる／かえる",
+      "meaning_en": "go / come / return to a place",
+      "meaning_vi": "đi / đến / về (địa điểm)",
+      "formations": [
+        {
+          "pos": "Motion verb",
+          "rule": "Place + へ + 行きます／来ます／帰ります",
+          "note_en": "へ is pronounced え (e) as a particle.",
+          "note_vi": "Trợ từ へ đọc là え (e)."
+        }
+      ],
+      "explanation_en": "Marks the destination or direction of movement verbs such as 行く (go), 来る (come), and 帰る (return home).",
+      "explanation_vi": "Đánh dấu đích đến hoặc phương hướng của động từ di chuyển như 行く (đi), 来る (đến), 帰る (về).",
+      "usage_conditions_en": "Use with cities, countries, stations, schools, or 家.",
+      "usage_conditions_vi": "Dùng với tên thành phố, quốc gia, nhà ga, trường học hoặc 家.",
+      "restrictions_en": "へ is written へ but pronounced え. In everyday Japanese, に can also mark destinations of these verbs, though へ emphasizes direction.",
+      "restrictions_vi": "へ viết là へ nhưng đọc là え. Trong thực tế に cũng chỉ đích đến được, nhưng へ nhấn vào phương hướng di chuyển.",
+      "register": "polite",
+      "related_grammar_ids": [
+        "oe-grm-024",
+        "oe-grm-026"
+      ],
+      "contrasting_grammar_ids": [
+        "oe-grm-020",
+        "oe-grm-030"
+      ],
+      "contrast_notes_en": "へ marks direction/destination of motion; で (L06) marks where a stationary action takes place.",
+      "contrast_notes_vi": "へ chỉ hướng/đích đến của chuyển động; で (Bài 6) chỉ nơi thực hiện hành động tại chỗ.",
+      "common_mistakes": [
+        {
+          "wrong_ja": "昨日、東京で行きました。",
+          "correct_ja": "昨日、東京へ行きました。",
+          "note_en": "Use へ (or に) for destinations, not で.",
+          "note_vi": "Dùng へ (hoặc に) cho đích đến, không dùng で."
+        }
+      ],
+      "examples": [
+        {
+          "ja": "来月、大阪へ出張します。",
+          "en": "Next month I am going on a business trip to Osaka.",
+          "vi": "Tháng sau tôi đi công tác ở Osaka.",
+          "audio": ""
+        },
+        {
+          "ja": "金曜日に実家へ帰ります。",
+          "en": "I will return to my parents' home on Friday.",
+          "vi": "Thứ Sáu tôi sẽ về quê.",
+          "audio": ""
+        }
+      ],
+      "source_evidence": [
+        {
+          "source_id": "LOCAL_MASTER_GRAMMAR_227",
+          "locator": "B05",
+          "role": "curriculum_mapping"
+        },
+        {
+          "source_id": "OCEAN_EMBER_ORIGINAL_V010",
+          "locator": "oe-grm-023",
+          "role": "original_authoring"
+        }
+      ],
+      "attribution": "Independently authored original content for Ocean & Ember JLPT Grammar v0.1.0.",
+      "editorial_status": "ai_authored_pending_human_qa",
+      "revision": {
+        "version": "0.1.0",
+        "updated_at": "2027-01-02",
+        "notes": "Initial v0.1.0 original authoring."
+      },
+      "future_card_slots": {
+        "cloze_prompt_ja": "日曜日に公園＿＿行きます。",
+        "production_prompt_en": "Say you will go to the park on Sunday.",
+        "production_prompt_vi": "Hãy nói Chủ Nhật bạn sẽ đi công viên."
+      }
+    },
+    {
+      "grammar_id": "oe-grm-024",
+      "guid": "*H([uDEF:j",
+      "jlpt_estimate": "N5",
+      "minna_lesson": 5,
+      "secondary_lessons": [],
+      "pattern_ja": "交通手段 + で",
+      "front_label_ja": "",
+      "reading_ja": "〜で",
+      "meaning_en": "by (means of transport)",
+      "meaning_vi": "bằng (phương tiện đi lại)",
+      "formations": [
+        {
+          "pos": "Transport",
+          "rule": "Vehicle + で + 行く／来る／帰る",
+          "note_en": "Examples: 電車で, バスで, 自転車で, 飛行機で.",
+          "note_vi": "Ví dụ: 電車で, バスで, 自転車で, 飛行機で."
+        },
+        {
+          "pos": "Exception",
+          "rule": "歩いて + 行く／来る／帰る",
+          "note_en": "Walking uses 歩いて without で.",
+          "note_vi": "Đi bộ dùng 歩いて, không dùng で."
+        }
+      ],
+      "explanation_en": "Indicates the vehicle or method used to travel. Also previews the broader 'by means of / with' role of で seen again in L07.",
+      "explanation_vi": "Chỉ phương tiện dùng để di chuyển. Đây là một nhánh của nghĩa 'bằng công cụ/phương thức' của で (sẽ mở rộng ở Bài 7).",
+      "usage_conditions_en": "Use with motion verbs to state how you travel.",
+      "usage_conditions_vi": "Dùng với động từ di chuyển để nêu cách thức đi lại.",
+      "restrictions_en": "Never say 歩きで or 歩いてで; simply use 歩いて for walking.",
+      "restrictions_vi": "Không nói 歩きで hay 歩いてで; đi bộ luôn dùng 歩いて.",
+      "register": "polite",
+      "related_grammar_ids": [
+        "oe-grm-023",
+        "oe-grm-033"
+      ],
+      "contrasting_grammar_ids": [
+        "oe-grm-020",
+        "oe-grm-030"
+      ],
+      "contrast_notes_en": "Compare で (means of transport L05, action location L06, tool L07) vs に (time point L04, destination/existence L10).",
+      "contrast_notes_vi": "Phân biệt で (phương tiện Bài 5, nơi hành động Bài 6, dụng cụ Bài 7) với に (thời điểm Bài 4, đích/tồn tại Bài 10).",
+      "common_mistakes": [
+        {
+          "wrong_ja": "歩いてで駅へ行きます。",
+          "correct_ja": "歩いて駅へ行きます。",
+          "note_en": "Do not add で after 歩いて.",
+          "note_vi": "Không thêm で sau 歩いて."
+        }
+      ],
+      "examples": [
+        {
+          "ja": "毎日、自転車で大学へ通います。",
+          "en": "I commute to university by bicycle every day.",
+          "vi": "Mỗi ngày tôi đi học đại học bằng xe đạp.",
+          "audio": ""
+        },
+        {
+          "ja": "ここから空港までバスで行きました。",
+          "en": "I went from here to the airport by bus.",
+          "vi": "Tôi đã đi từ đây ra sân bay bằng xe buýt.",
+          "audio": ""
+        }
+      ],
+      "source_evidence": [
+        {
+          "source_id": "LOCAL_MASTER_GRAMMAR_227",
+          "locator": "B05",
+          "role": "curriculum_mapping"
+        },
+        {
+          "source_id": "OCEAN_EMBER_ORIGINAL_V010",
+          "locator": "oe-grm-024",
+          "role": "original_authoring"
+        }
+      ],
+      "attribution": "Independently authored original content for Ocean & Ember JLPT Grammar v0.1.0.",
+      "editorial_status": "ai_authored_pending_human_qa",
+      "revision": {
+        "version": "0.1.0",
+        "updated_at": "2027-01-02",
+        "notes": "Initial v0.1.0 original authoring."
+      },
+      "future_card_slots": {
+        "cloze_prompt_ja": "地下鉄＿＿会社へ行きます。",
+        "production_prompt_en": "Say you go to the office by subway.",
+        "production_prompt_vi": "Hãy nói bạn đi làm bằng tàu điện ngầm."
+      }
+    },
+    {
+      "grammar_id": "oe-grm-025",
+      "guid": "$-#MQpf8nH",
+      "jlpt_estimate": "N5",
+      "minna_lesson": 5,
+      "secondary_lessons": [],
+      "pattern_ja": "人 + と",
+      "front_label_ja": "同行",
+      "reading_ja": "〜と",
+      "meaning_en": "with (a person / companion)",
+      "meaning_vi": "cùng với (người đồng hành)",
+      "formations": [
+        {
+          "pos": "Companion",
+          "rule": "Person + と + Verb",
+          "note_en": "Example: 友達と, 家族と, 同僚と.",
+          "note_vi": "Ví dụ: 友達と, 家族と, 同僚と."
+        },
+        {
+          "pos": "Alone exception",
+          "rule": "一人で + Verb",
+          "note_en": "Doing something alone uses 一人で (no と).",
+          "note_vi": "Làm một mình dùng 一人で, không dùng と."
+        }
+      ],
+      "explanation_en": "Names the person who performs an action together with the speaker or subject.",
+      "explanation_vi": "Nêu người cùng thực hiện hành động với mình hoặc chủ ngữ.",
+      "usage_conditions_en": "Use when traveling, eating, studying, or talking with someone.",
+      "usage_conditions_vi": "Dùng khi đi lại, ăn uống, học tập hoặc nói chuyện cùng ai đó.",
+      "restrictions_en": "Say 一人で (not 一人と) when doing something alone.",
+      "restrictions_vi": "Khi làm một mình, phải nói 一人で (không nói 一人と).",
+      "register": "polite",
+      "related_grammar_ids": [
+        "oe-grm-023",
+        "oe-grm-024"
+      ],
+      "contrasting_grammar_ids": [
+        "oe-grm-054"
+      ],
+      "contrast_notes_en": "と marks a companion here (and exhaustive 'and' between nouns); や (L10) lists non-exhaustive examples.",
+      "contrast_notes_vi": "と ở đây chỉ người đi cùng (hoặc nối 'và' liệt kê hết); や (Bài 10) liệt kê một vài ví dụ.",
+      "common_mistakes": [
+        {
+          "wrong_ja": "一人と映画を見ました。",
+          "correct_ja": "一人で映画を見ました。",
+          "note_en": "Use 一人で for 'alone'.",
+          "note_vi": "Đi một mình phải dùng 一人で."
+        }
+      ],
+      "examples": [
+        {
+          "ja": "週末、同僚と山に登りました。",
+          "en": "I climbed a mountain with a coworker on the weekend.",
+          "vi": "Cuối tuần tôi đã leo núi cùng đồng nghiệp.",
+          "audio": ""
+        },
+        {
+          "ja": "昨日は一人で夕食を作りました。",
+          "en": "Yesterday I cooked dinner by myself.",
+          "vi": "Hôm qua tôi tự nấu bữa tối một mình.",
+          "audio": ""
+        }
+      ],
+      "source_evidence": [
+        {
+          "source_id": "LOCAL_MASTER_GRAMMAR_227",
+          "locator": "B05",
+          "role": "curriculum_mapping"
+        },
+        {
+          "source_id": "OCEAN_EMBER_ORIGINAL_V010",
+          "locator": "oe-grm-025",
+          "role": "original_authoring"
+        }
+      ],
+      "attribution": "Independently authored original content for Ocean & Ember JLPT Grammar v0.1.0.",
+      "editorial_status": "ai_authored_pending_human_qa",
+      "revision": {
+        "version": "0.1.0",
+        "updated_at": "2027-01-02",
+        "notes": "Initial v0.1.0 original authoring."
+      },
+      "future_card_slots": {
+        "cloze_prompt_ja": "家族＿＿旅行に行きます。",
+        "production_prompt_en": "Say you are going on a trip with your family.",
+        "production_prompt_vi": "Hãy nói bạn đi du lịch cùng gia đình."
+      }
+    },
+    {
+      "grammar_id": "oe-grm-026",
+      "guid": "81|S|fK97u",
+      "jlpt_estimate": "N5",
+      "minna_lesson": 5,
+      "secondary_lessons": [],
+      "pattern_ja": "どこへも 〜ません",
+      "front_label_ja": "",
+      "reading_ja": "どこへも 〜ません",
+      "meaning_en": "not (go) anywhere",
+      "meaning_vi": "không (đi) đâu cả",
+      "formations": [
+        {
+          "pos": "Negative direction",
+          "rule": "どこ(へ)も + 行きません／行きませんでした",
+          "note_en": "Also parallels 何 も 〜ません and だれも 〜ません.",
+          "note_vi": "Tương tự mẫu 何も 〜ません và だれも 〜ません."
+        }
+      ],
+      "explanation_en": "Combines the question word どこ with へ (optional) + も and a negative verb to mean 'nowhere / not anywhere'.",
+      "explanation_vi": "Kết hợp từ để hỏi どこ + (へ) + も và động từ phủ định để diễn đạt 'không đi đâu cả'.",
+      "usage_conditions_en": "Use when answering どこへ行きますか or stating you stayed home.",
+      "usage_conditions_vi": "Dùng khi trả lời どこへ行きますか hoặc nói mình không đi đâu cả.",
+      "restrictions_en": "The verb MUST be negative. Do not say どこへも行きます to mean 'nowhere'. へ may be dropped in casual speech (どこも).",
+      "restrictions_vi": "Động từ BẮT BUỘC ở thể phủ định. Trong giao tiếp thân mật có thể lược へ thành どこも.",
+      "register": "polite",
+      "related_grammar_ids": [
+        "oe-grm-005",
+        "oe-grm-023"
+      ],
+      "contrasting_grammar_ids": [
+        "oe-grm-023"
+      ],
+      "contrast_notes_en": "Single-word answer can be どこへも行きません; keep the negative verb matching tense (行きません / 行きませんでした).",
+      "contrast_notes_vi": "Giữ đúng thì của động từ phủ định (行きません cho hiện tại/tương lai, 行きませんでした cho quá khứ).",
+      "common_mistakes": [
+        {
+          "wrong_ja": "連休はどこへも行きます。",
+          "correct_ja": "連休はどこへも行きません。",
+          "note_en": "Question word + も in this sense requires a negative verb.",
+          "note_vi": "Mẫu どこへも bắt buộc đi với động từ phủ định."
+        }
+      ],
+      "examples": [
+        {
+          "ja": "先週の日曜日はどこへも行きませんでした。",
+          "en": "I didn't go anywhere last Sunday.",
+          "vi": "Chủ Nhật tuần trước tôi không đi đâu cả.",
+          "audio": ""
+        },
+        {
+          "ja": "疲れたので、今日はどこへも出かけません。",
+          "en": "I'm tired, so I'm not going out anywhere today.",
+          "vi": "Vì mệt nên hôm nay tôi không ra ngoài đâu cả.",
+          "audio": ""
+        }
+      ],
+      "source_evidence": [
+        {
+          "source_id": "LOCAL_MASTER_GRAMMAR_227",
+          "locator": "B05",
+          "role": "curriculum_mapping"
+        },
+        {
+          "source_id": "OCEAN_EMBER_ORIGINAL_V010",
+          "locator": "oe-grm-026",
+          "role": "original_authoring"
+        }
+      ],
+      "attribution": "Independently authored original content for Ocean & Ember JLPT Grammar v0.1.0.",
+      "editorial_status": "ai_authored_pending_human_qa",
+      "revision": {
+        "version": "0.1.0",
+        "updated_at": "2027-01-02",
+        "notes": "Initial v0.1.0 original authoring."
+      },
+      "future_card_slots": {
+        "cloze_prompt_ja": "週末は＿＿行きません。",
+        "production_prompt_en": "Say you are not going anywhere on the weekend.",
+        "production_prompt_vi": "Hãy nói cuối tuần bạn không đi đâu cả."
+      }
+    },
+    {
+      "grammar_id": "oe-grm-027",
+      "guid": "<zuP8djN<M",
+      "jlpt_estimate": "N5",
+      "minna_lesson": 5,
+      "secondary_lessons": [],
+      "pattern_ja": "〜月〜日（に）",
+      "front_label_ja": "",
+      "reading_ja": "〜がつ〜にち（に）",
+      "meaning_en": "month ... day ... (on a date)",
+      "meaning_vi": "ngày ... tháng ... (vào ngày ...)",
+      "formations": [
+        {
+          "pos": "Date",
+          "rule": "Month + 月(がつ) + Day + 日(にち／か)",
+          "note_en": "Special days: 1日(ついたち), 2日(ふつか), 3日(みっか), 4日(よっか), 5日(いつか), 6日(むいか), 7日(なのか), 8日(ようか), 9日(ここのか), 10日(とおか), 14日(じゅうよっか), 20日(はつか), 24日(にじゅうよっか).",
+          "note_vi": "Ngày đặc biệt 1–10 và 14, 20, 24 đọc thuần Nhật (ついたち, ふつか... とおか, じゅうよっか, はつか, にじゅうよっか)."
+        },
+        {
+          "pos": "With action",
+          "rule": "Date + に + Verb",
+          "note_en": "Use に when an event or action happens on that date.",
+          "note_vi": "Thêm に khi có hành động/sự kiện diễn ra vào ngày đó."
+        }
+      ],
+      "explanation_en": "States calendar dates and pairs with に to schedule actions. Special months: 4月(しがつ), 7月(しちがつ), 9月(くがつ).",
+      "explanation_vi": "Nói ngày tháng trên lịch và gắn に khi đặt lịch cho hành động. Lưu ý tháng đặc biệt: 4月(しがつ), 7月(しちがつ), 9月(くがつ).",
+      "usage_conditions_en": "Use for birthdays, travel dates, deadlines, and appointments.",
+      "usage_conditions_vi": "Dùng khi nói sinh nhật, ngày đi lại, hạn chót hoặc lịch hẹn.",
+      "restrictions_en": "Omit に when merely stating today's date (今日は四月一日です). Use に with action verbs.",
+      "restrictions_vi": "Không dùng に khi chỉ giới thiệu ngày (今日は四月一日です); thêm に khi đi với động từ hành động.",
+      "register": "polite",
+      "related_grammar_ids": [
+        "oe-grm-018",
+        "oe-grm-020"
+      ],
+      "contrasting_grammar_ids": [],
+      "contrast_notes_en": "Same に rule as clock times (L04): specific calendar date takes に with a verb.",
+      "contrast_notes_vi": "Áp dụng cùng quy tắc に như giờ giấc (Bài 4): ngày cụ thể đi với động từ thì gắn に.",
+      "common_mistakes": [
+        {
+          "wrong_ja": "四月一日（しがついちにち）に来ます。",
+          "correct_ja": "四月一日（しがつついたち）に来ます。",
+          "note_en": "The 1st of the month is read ついたち.",
+          "note_vi": "Mùng 1 đọc là ついたち, không phải いちにち."
+        }
+      ],
+      "examples": [
+        {
+          "ja": "誕生日は八月十四日です。",
+          "en": "My birthday is August 14th.",
+          "vi": "Sinh nhật tôi là ngày 14 tháng 8.",
+          "audio": ""
+        },
+        {
+          "ja": "五月二十日に東京へ出発します。",
+          "en": "I depart for Tokyo on May 20th.",
+          "vi": "Tôi khởi hành đi Tokyo vào ngày 20 tháng 5.",
+          "audio": ""
+        }
+      ],
+      "source_evidence": [
+        {
+          "source_id": "LOCAL_MASTER_GRAMMAR_227",
+          "locator": "B05",
+          "role": "curriculum_mapping"
+        },
+        {
+          "source_id": "OCEAN_EMBER_ORIGINAL_V010",
+          "locator": "oe-grm-027",
+          "role": "original_authoring"
+        }
+      ],
+      "attribution": "Independently authored original content for Ocean & Ember JLPT Grammar v0.1.0.",
+      "editorial_status": "ai_authored_pending_human_qa",
+      "revision": {
+        "version": "0.1.0",
+        "updated_at": "2027-01-02",
+        "notes": "Initial v0.1.0 original authoring."
+      },
+      "future_card_slots": {
+        "cloze_prompt_ja": "六月十日＿＿会議があります。",
+        "production_prompt_en": "Say there is a meeting on June 10th.",
+        "production_prompt_vi": "Hãy nói có cuộc họp vào ngày 10 tháng 6."
+      }
+    }
+  ]
+}

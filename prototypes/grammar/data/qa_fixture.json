@@ -1,0 +1,527 @@
+{
+  "version": "0.1.0",
+  "scope": "Representative later N5/N4 QA fixture (separate from L01-L05 study pilot)",
+  "editorial_note": "Kept separate from accepted L01-L05 pilot decks until v0.2.0/v0.3.0 batch authoring and human QA.",
+  "count": 6,
+  "entries": [
+    {
+      "grammar_id": "oe-grm-072",
+      "guid": "2Bb[Te+$Vk",
+      "jlpt_estimate": "N5",
+      "minna_lesson": 15,
+      "secondary_lessons": [],
+      "pattern_ja": "〜てもいいですか",
+      "front_label_ja": "",
+      "reading_ja": "〜てもいいですか",
+      "meaning_en": "May I ...? / Is it okay to ...?",
+      "meaning_vi": "Tôi làm ... được không? (xin phép)",
+      "formations": [
+        {
+          "pos": "Verb て-form",
+          "rule": "Vて + もいいですか",
+          "note_en": "Ask permission politely.",
+          "note_vi": "Xin phép lịch sự."
+        },
+        {
+          "pos": "Permission reply",
+          "rule": "はい、〜てもいいです / いいですよ",
+          "note_en": "Grant permission.",
+          "note_vi": "Cho phép."
+        }
+      ],
+      "explanation_en": "Asks whether an action is permitted. Also works with な-adjectives/nouns (〜でもいい) in broader use.",
+      "explanation_vi": "Dùng để xin phép thực hiện một hành động một cách lịch sự.",
+      "usage_conditions_en": "Use in classrooms, offices, public spaces, or homes when checking if an action is allowed.",
+      "usage_conditions_vi": "Dùng ở lớp học, công sở, nơi công cộng hoặc ở nhà khi cần hỏi có được phép làm gì không.",
+      "restrictions_en": "To refuse permission politely, avoid a blunt 〜てはいけません to superiors — soften with 〜ちょっと (e.g., ここは少し困ります).",
+      "restrictions_vi": "Khi từ chối người trên, tránh nói thẳng 〜てはいけません; nên nói giảm nhẹ.",
+      "register": "polite",
+      "related_grammar_ids": [
+        "oe-grm-068",
+        "oe-grm-069"
+      ],
+      "contrasting_grammar_ids": [
+        "oe-grm-073"
+      ],
+      "contrast_notes_en": "〜てもいい asks/gives permission; 〜てはいけません (L15) states prohibition ('must not').",
+      "contrast_notes_vi": "〜てもいい xin/cho phép; 〜てはいけません (Bài 15) chỉ sự cấm đoán ('không được phép').",
+      "common_mistakes": [
+        {
+          "wrong_ja": "ここに座ってももいいですか。",
+          "correct_ja": "ここに座ってもいいですか。",
+          "note_en": "Do not double も.",
+          "note_vi": "Không lặp đôi も."
+        }
+      ],
+      "examples": [
+        {
+          "ja": "この資料を写真に撮ってもいいですか。",
+          "en": "May I take a photo of this document?",
+          "vi": "Tôi chụp ảnh tài liệu này được không?",
+          "audio": ""
+        },
+        {
+          "ja": "窓が少し暑いので、開けてもいいですか。",
+          "en": "It's a bit warm, so may I open the window?",
+          "vi": "Hơi nóng nên tôi mở cửa sổ được không?",
+          "audio": ""
+        }
+      ],
+      "source_evidence": [
+        {
+          "source_id": "LOCAL_MASTER_GRAMMAR_227",
+          "locator": "B15",
+          "role": "curriculum_mapping"
+        },
+        {
+          "source_id": "OCEAN_EMBER_ORIGINAL_V010",
+          "locator": "oe-grm-072",
+          "role": "original_authoring"
+        }
+      ],
+      "attribution": "Independently authored original content for Ocean & Ember JLPT Grammar v0.1.0.",
+      "editorial_status": "qa_fixture_pending_human_qa",
+      "revision": {
+        "version": "0.1.0",
+        "updated_at": "2027-01-02",
+        "notes": "Initial v0.1.0 original authoring."
+      },
+      "future_card_slots": {
+        "cloze_prompt_ja": "ここに名前を書い＿＿いいですか。",
+        "production_prompt_en": "Ask politely if you may write your name here.",
+        "production_prompt_vi": "Hãy hỏi lịch sự xem có thể viết tên ở đây không."
+      }
+    },
+    {
+      "grammar_id": "oe-grm-091",
+      "guid": "JPM9?1::ik",
+      "jlpt_estimate": "N5",
+      "minna_lesson": 19,
+      "secondary_lessons": [],
+      "pattern_ja": "〜たことがある",
+      "front_label_ja": "",
+      "reading_ja": "〜たことがある",
+      "meaning_en": "have done ... before (experience)",
+      "meaning_vi": "đã từng ... (kinh nghiệm)",
+      "formations": [
+        {
+          "pos": "Verb た-form",
+          "rule": "Vた + ことがある／あります",
+          "note_en": "Affirmative experience.",
+          "note_vi": "Từng có trải nghiệm."
+        },
+        {
+          "pos": "Negative experience",
+          "rule": "Vた + ことがない／ありません",
+          "note_en": "Never experienced.",
+          "note_vi": "Chưa từng có trải nghiệm."
+        }
+      ],
+      "explanation_en": "States whether someone has had a particular life experience at least once. Focuses on the fact of having experienced it, not on a specific date.",
+      "explanation_vi": "Nói ai đó đã từng trải qua một kinh nghiệm ít nhất một lần hay chưa. Nhấn vào sự trải nghiệm chứ không kể lại mốc thời gian cụ thể.",
+      "usage_conditions_en": "Use with 一度, 何回も, or まだ/一度も (with negative).",
+      "usage_conditions_vi": "Thường đi với 一度, 何回も, hoặc 一度も (khi phủ định).",
+      "restrictions_en": "Do NOT use for simple recent past events like yesterday's lunch (use Vました) and do NOT use V辞書形 + ことがある here (that means 'sometimes happens').",
+      "restrictions_vi": "Không dùng cho sự kiện mới hôm qua (dùng Vました). Không dùng thể từ điển với nghĩa trải nghiệm.",
+      "register": "polite_and_plain",
+      "related_grammar_ids": [
+        "oe-grm-090"
+      ],
+      "contrasting_grammar_ids": [
+        "oe-grm-022"
+      ],
+      "contrast_notes_en": "昨日すしを食べました (specific event) vs すしを食べたことがあります (life experience).",
+      "contrast_notes_vi": "昨日すしを食べました (sự việc cụ thể) khác với すしを食べたことがあります (kinh nghiệm từng trải).",
+      "common_mistakes": [
+        {
+          "wrong_ja": "昨日、図書館へ行ったことがあります。",
+          "correct_ja": "昨日、図書館へ行きました。",
+          "note_en": "Use past tense ました for a specific yesterday event.",
+          "note_vi": "Sự việc cụ thể hôm qua dùng ました."
+        }
+      ],
+      "examples": [
+        {
+          "ja": "北海道で雪祭りを見たことがあります。",
+          "en": "I have seen the snow festival in Hokkaido before.",
+          "vi": "Tôi đã từng xem lễ hội tuyết ở Hokkaido.",
+          "audio": ""
+        },
+        {
+          "ja": "まだ一人で海外旅行をしたことがありません。",
+          "en": "I have never traveled abroad alone yet.",
+          "vi": "Tôi vẫn chưa từng đi du lịch nước ngoài một mình.",
+          "audio": ""
+        }
+      ],
+      "source_evidence": [
+        {
+          "source_id": "LOCAL_MASTER_GRAMMAR_227",
+          "locator": "B19",
+          "role": "curriculum_mapping"
+        },
+        {
+          "source_id": "OCEAN_EMBER_ORIGINAL_V010",
+          "locator": "oe-grm-091",
+          "role": "original_authoring"
+        }
+      ],
+      "attribution": "Independently authored original content for Ocean & Ember JLPT Grammar v0.1.0.",
+      "editorial_status": "qa_fixture_pending_human_qa",
+      "revision": {
+        "version": "0.1.0",
+        "updated_at": "2027-01-02",
+        "notes": "Initial v0.1.0 original authoring."
+      },
+      "future_card_slots": {
+        "cloze_prompt_ja": "富士山に登っ＿＿ことがあります。",
+        "production_prompt_en": "Say you have climbed Mt. Fuji before.",
+        "production_prompt_vi": "Hãy nói bạn đã từng leo núi Phú Sĩ."
+      }
+    },
+    {
+      "grammar_id": "oe-grm-124",
+      "guid": "nUO7V[_>Us",
+      "jlpt_estimate": "N4",
+      "minna_lesson": 27,
+      "secondary_lessons": [],
+      "pattern_ja": "N が + 可能形",
+      "front_label_ja": "",
+      "reading_ja": "〜が + かのうけい",
+      "meaning_en": "can / be able to do (potential verb)",
+      "meaning_vi": "có thể làm N (thể khả năng)",
+      "formations": [
+        {
+          "pos": "Object particle",
+          "rule": "N + が + Potential Verb",
+          "note_en": "Object particle を typically shifts to が with potential verbs.",
+          "note_vi": "Trợ từ を thường chuyển thành が khi đi với động từ khả năng."
+        }
+      ],
+      "explanation_en": "Expresses personal ability or circumstantial possibility using the potential conjugation instead of 〜ことができる.",
+      "explanation_vi": "Diễn tả khả năng cá nhân hoặc khả năng theo hoàn cảnh bằng thể khả năng (ngắn gọn hơn 〜ことができる).",
+      "usage_conditions_en": "Use with skills (languages, instruments, sports) or situational availability (can buy, can enter).",
+      "usage_conditions_vi": "Dùng khi nói về năng lực (ngoại ngữ, nhạc cụ) hoặc điều kiện cho phép (mua được, vào được).",
+      "restrictions_en": "Group 2 verbs take 〜られる (食べる→食べられる; casual 食べれる exists). Group 1 shifts -u to -e + る (読む→読める). する→できる, 来る→こられる.",
+      "restrictions_vi": "Nhóm 2 thêm 〜られる (食べる→食べられる). Nhóm 1 đổi đuôi -u sang -e + る (読む→読める). する→できる, 来る→こられる.",
+      "register": "polite_and_plain",
+      "related_grammar_ids": [
+        "oe-grm-123",
+        "oe-grm-086"
+      ],
+      "contrasting_grammar_ids": [
+        "oe-grm-125"
+      ],
+      "contrast_notes_en": "Potential expresses ability/possibility (見られる = can see if circumstances allow); 見える (L27) means naturally visible in one's line of sight.",
+      "contrast_notes_vi": "見られる là có thể xem (có điều kiện); 見える là tự nhiên lọt vào tầm mắt.",
+      "common_mistakes": [
+        {
+          "wrong_ja": "私は日本語を話せます（common slip with を）。",
+          "correct_ja": "私は日本語が話せます。",
+          "note_en": "Prefer が over を with potential verbs in standard N4 usage.",
+          "note_vi": "Nên dùng が thay cho を với thể khả năng ở trình độ N4."
+        }
+      ],
+      "examples": [
+        {
+          "ja": "漢字が少し読めるようになりました。",
+          "en": "I have become able to read a little kanji.",
+          "vi": "Tôi đã bắt đầu đọc được một ít chữ Hán.",
+          "audio": ""
+        },
+        {
+          "ja": "ここではカードで支払いができます。",
+          "en": "You can pay by card here.",
+          "vi": "Ở đây có thể thanh toán bằng thẻ.",
+          "audio": ""
+        }
+      ],
+      "source_evidence": [
+        {
+          "source_id": "LOCAL_MASTER_GRAMMAR_227",
+          "locator": "B27",
+          "role": "curriculum_mapping"
+        },
+        {
+          "source_id": "OCEAN_EMBER_ORIGINAL_V010",
+          "locator": "oe-grm-124",
+          "role": "original_authoring"
+        }
+      ],
+      "attribution": "Independently authored original content for Ocean & Ember JLPT Grammar v0.1.0.",
+      "editorial_status": "qa_fixture_pending_human_qa",
+      "revision": {
+        "version": "0.1.0",
+        "updated_at": "2027-01-02",
+        "notes": "Initial v0.1.0 original authoring."
+      },
+      "future_card_slots": {
+        "cloze_prompt_ja": "私はピアノ＿＿弾けます。",
+        "production_prompt_en": "Say you can play the piano using the potential form.",
+        "production_prompt_vi": "Hãy nói bạn có thể chơi đàn piano bằng thể khả năng."
+      }
+    },
+    {
+      "grammar_id": "oe-grm-160",
+      "guid": ">e>r)vKVbj",
+      "jlpt_estimate": "N4",
+      "minna_lesson": 35,
+      "secondary_lessons": [],
+      "pattern_ja": "Vば",
+      "front_label_ja": "条件",
+      "reading_ja": "Vば",
+      "meaning_en": "if ... (provisional conditional)",
+      "meaning_vi": "nếu ... (điều kiện 〜ば)",
+      "formations": [
+        {
+          "pos": "Group 1",
+          "rule": "u-stem → e-stem + ば",
+          "note_en": "Example: 書く→書けば, 行く→行けば, 急ぐ→急げば.",
+          "note_vi": "Ví dụ: 書く→書けば, 行く→行けば, 急ぐ→急げば."
+        },
+        {
+          "pos": "Group 2 / Irr.",
+          "rule": "る → れば ／ する→すれば ／ 来る→くれば",
+          "note_en": "Example: 食べる→食べれば, 見る→見れば.",
+          "note_vi": "Ví dụ: 食べる→食べれば, 見る→見れば."
+        }
+      ],
+      "explanation_en": "States a condition whose outcome logically or naturally follows if the condition is met.",
+      "explanation_vi": "Nêu một điều kiện mà nếu thỏa mãn thì kết quả sẽ nảy sinh hợp lý hoặc tự nhiên.",
+      "usage_conditions_en": "Common in advice (〜ばいい), general rules, and hypothetical reasoning.",
+      "usage_conditions_vi": "Thường dùng trong lời khuyên (〜ばいい), quy tắc chung và suy luận giả định.",
+      "restrictions_en": "When the first clause expresses an action verb (not a state like ある/わかる/い-adjective), the second clause generally avoids commands, requests, or volition (〜ください, 〜ましょう). Use 〜たら for those.",
+      "restrictions_vi": "Khi vế trước là động từ hành động, vế sau thường KHÔNG dùng câu nhờ vả, mệnh lệnh hay rủ rê (dùng 〜たら thay thế).",
+      "register": "polite_and_plain",
+      "related_grammar_ids": [
+        "oe-grm-161",
+        "oe-grm-162",
+        "oe-grm-164"
+      ],
+      "contrasting_grammar_ids": [
+        "oe-grm-110",
+        "oe-grm-115",
+        "oe-grm-163"
+      ],
+      "contrast_notes_en": "〜と (natural automatic result), 〜ば (condition/general logic), 〜たら (broadest: one-time events + requests), 〜なら (topic-based advice).",
+      "contrast_notes_vi": "〜と (hệ quả tất yếu), 〜ば (logic điều kiện), 〜たら (linh hoạt nhất, dùng được với nhờ vả), 〜なら (bắt lấy chủ đề để khuyên).",
+      "common_mistakes": [
+        {
+          "wrong_ja": "駅に着けば電話してください。",
+          "correct_ja": "駅に着いたら電話してください。",
+          "note_en": "Avoid 〜ば + request after an action verb; use 〜たら.",
+          "note_vi": "Không dùng 〜ば với câu nhờ vả sau động từ hành động; dùng 〜たら."
+        }
+      ],
+      "examples": [
+        {
+          "ja": "もう少し早く出れば、電車に間に合います。",
+          "en": "If you leave a bit earlier, you will make the train.",
+          "vi": "Nếu bạn đi sớm hơn một chút thì sẽ kịp tàu.",
+          "audio": ""
+        },
+        {
+          "ja": "辞書を引けば、意味がすぐ分かります。",
+          "en": "If you look it up in a dictionary, you'll know the meaning right away.",
+          "vi": "Nếu tra từ điển thì sẽ hiểu nghĩa ngay.",
+          "audio": ""
+        }
+      ],
+      "source_evidence": [
+        {
+          "source_id": "LOCAL_MASTER_GRAMMAR_227",
+          "locator": "B35",
+          "role": "curriculum_mapping"
+        },
+        {
+          "source_id": "OCEAN_EMBER_ORIGINAL_V010",
+          "locator": "oe-grm-160",
+          "role": "original_authoring"
+        }
+      ],
+      "attribution": "Independently authored original content for Ocean & Ember JLPT Grammar v0.1.0.",
+      "editorial_status": "qa_fixture_pending_human_qa",
+      "revision": {
+        "version": "0.1.0",
+        "updated_at": "2027-01-02",
+        "notes": "Initial v0.1.0 original authoring."
+      },
+      "future_card_slots": {
+        "cloze_prompt_ja": "よく練習すれ＿＿、上手になります。",
+        "production_prompt_en": "Say 'if you practice well, you will improve'.",
+        "production_prompt_vi": "Hãy nói 'nếu luyện tập kỹ thì sẽ giỏi lên'."
+      }
+    },
+    {
+      "grammar_id": "oe-grm-171",
+      "guid": "a?OOd5RnaD",
+      "jlpt_estimate": "N4",
+      "minna_lesson": 37,
+      "secondary_lessons": [],
+      "pattern_ja": "人 に + 受身形",
+      "front_label_ja": "",
+      "reading_ja": "ひとに + うけみけい",
+      "meaning_en": "be ...-ed by someone (passive voice)",
+      "meaning_vi": "bị / được ai đó làm gì (thể bị động)",
+      "formations": [
+        {
+          "pos": "Passive agent",
+          "rule": "Subject (は／が) + Agent (に) + Passive Verb",
+          "note_en": "Marks the doer of the passive action with に.",
+          "note_vi": "Đánh dấu người thực hiện hành động bằng trợ từ に."
+        }
+      ],
+      "explanation_en": "Shifts the point of view to the person who receives an action. In Japanese, passive voice often carries a nuance of inconvenience or unexpected impact on the speaker.",
+      "explanation_vi": "Chuyển góc nhìn sang người chịu tác động. Thể bị động tiếng Nhật thường mang sắc thái bị ảnh hưởng, bất ngờ hoặc hơi phiền.",
+      "usage_conditions_en": "Use when recounting being praised, scolded, asked, or bumped into by someone.",
+      "usage_conditions_vi": "Dùng khi kể việc được khen, bị mắng, bị hỏi hoặc bị ai đó va phải.",
+      "restrictions_en": "Group 1: -u → -a + れる (呼ぶ→呼ばれる). Group 2: -る → -られる (褒める→褒められる). する→される, 来る→こられる.",
+      "restrictions_vi": "Nhóm 1: đổi -u sang -a + れる. Nhóm 2: đổi る thành られる. する→される, 来る→こられる.",
+      "register": "polite_and_plain",
+      "related_grammar_ids": [
+        "oe-grm-170",
+        "oe-grm-172"
+      ],
+      "contrasting_grammar_ids": [
+        "oe-grm-174"
+      ],
+      "contrast_notes_en": "Use に for personal agents in everyday passive sentences; use によって (L37) for creators/inventors/causes of notable works.",
+      "contrast_notes_vi": "Dùng に cho người tác động trong bị động thường ngày; dùng によって (Bài 37) cho tác giả, người phát minh.",
+      "common_mistakes": [
+        {
+          "wrong_ja": "私は先生を褒められました。",
+          "correct_ja": "私は先生に褒められました。",
+          "note_en": "The agent of passive takes に, not を.",
+          "note_vi": "Người thực hiện hành động bị động đi với に, không phải を."
+        }
+      ],
+      "examples": [
+        {
+          "ja": "部長に新しい仕事を任されました。",
+          "en": "I was entrusted with a new task by the manager.",
+          "vi": "Tôi được trưởng phòng giao một công việc mới.",
+          "audio": ""
+        },
+        {
+          "ja": "通勤電車で隣の人に足を踏まれました。",
+          "en": "My foot was stepped on by the person next to me on the commuter train.",
+          "vi": "Trên tàu đi làm tôi bị người bên cạnh dẫm vào chân.",
+          "audio": ""
+        }
+      ],
+      "source_evidence": [
+        {
+          "source_id": "LOCAL_MASTER_GRAMMAR_227",
+          "locator": "B37",
+          "role": "curriculum_mapping"
+        },
+        {
+          "source_id": "OCEAN_EMBER_ORIGINAL_V010",
+          "locator": "oe-grm-171",
+          "role": "original_authoring"
+        }
+      ],
+      "attribution": "Independently authored original content for Ocean & Ember JLPT Grammar v0.1.0.",
+      "editorial_status": "qa_fixture_pending_human_qa",
+      "revision": {
+        "version": "0.1.0",
+        "updated_at": "2027-01-02",
+        "notes": "Initial v0.1.0 original authoring."
+      },
+      "future_card_slots": {
+        "cloze_prompt_ja": "私は母＿＿叱られました。",
+        "production_prompt_en": "Say 'I was scolded by my mother'.",
+        "production_prompt_vi": "Hãy nói 'tôi bị mẹ mắng'."
+      }
+    },
+    {
+      "grammar_id": "oe-grm-183",
+      "guid": "O{R|)=g(3k",
+      "jlpt_estimate": "N4",
+      "minna_lesson": 39,
+      "secondary_lessons": [],
+      "pattern_ja": "〜ので",
+      "front_label_ja": "",
+      "reading_ja": "〜ので",
+      "meaning_en": "because / since (soft, objective reason)",
+      "meaning_vi": "vì / do (lý do khách quan, nhẹ nhàng)",
+      "formations": [
+        {
+          "pos": "Verb / い-adj (plain)",
+          "rule": "V/Aい (plain) + ので",
+          "note_en": "Attaches directly to plain forms.",
+          "note_vi": "Nối trực tiếp sau thể thường."
+        },
+        {
+          "pos": "Noun / な-adj",
+          "rule": "N/Aな + なので",
+          "note_en": "Requires な in non-past affirmative.",
+          "note_vi": "Bắt buộc thêm な ở khẳng định hiện tại."
+        }
+      ],
+      "explanation_en": "Gives a factual, objective, or softened reason. Preferred over 〜から when making excuses, explaining politely, or asking permission.",
+      "explanation_vi": "Nêu lý do khách quan, sự thật hiển nhiên hoặc diễn đạt nhẹ nhàng hơn. Được ưu tiên hơn 〜から khi giải thích lịch sự hoặc xin phép.",
+      "usage_conditions_en": "Use for polite requests, apologies, and factual explanations (e.g., illness, traffic, deadlines).",
+      "usage_conditions_vi": "Dùng khi nhờ vả, xin lỗi hoặc giải thích tình huống khách quan.",
+      "restrictions_en": "Do NOT attach ので directly after a bare noun/な-adjective without な (雨なので, not 雨ので). Avoid pairing ので with strong commands.",
+      "restrictions_vi": "Không bỏ な sau danh từ hoặc tính từ な (phải là 雨なので). Tránh dùng ので với câu mệnh lệnh gay gắt.",
+      "register": "polite_and_plain",
+      "related_grammar_ids": [
+        "oe-grm-180",
+        "oe-grm-181",
+        "oe-grm-182"
+      ],
+      "contrasting_grammar_ids": [
+        "oe-grm-049"
+      ],
+      "contrast_notes_en": "〜から (L09) is direct and subjective (fits opinions, commands, guesses). 〜ので (L39) is objective and softer (fits apologies and polite requests).",
+      "contrast_notes_vi": "〜から (Bài 9) trực tiếp, chủ quan hơn (hợp với ý kiến, mệnh lệnh). 〜ので (Bài 39) khách quan, mềm mỏng hơn (hợp với xin phép, giải thích).",
+      "common_mistakes": [
+        {
+          "wrong_ja": "今日は雨ので、行きません。",
+          "correct_ja": "今日は雨なので、行きません。",
+          "note_en": "Insert な between a noun and ので.",
+          "note_vi": "Phải chèn な giữa danh từ và ので."
+        }
+      ],
+      "examples": [
+        {
+          "ja": "頭が痛いので、今日は早退させてください。",
+          "en": "Since I have a headache, please let me leave early today.",
+          "vi": "Vì đau đầu nên hôm nay cho tôi xin về sớm.",
+          "audio": ""
+        },
+        {
+          "ja": "道が混んでいたので、バスが少し遅れました。",
+          "en": "Because the roads were congested, the bus was slightly late.",
+          "vi": "Vì đường kẹt nên xe buýt đến hơi trễ.",
+          "audio": ""
+        }
+      ],
+      "source_evidence": [
+        {
+          "source_id": "LOCAL_MASTER_GRAMMAR_227",
+          "locator": "B39",
+          "role": "curriculum_mapping"
+        },
+        {
+          "source_id": "OCEAN_EMBER_ORIGINAL_V010",
+          "locator": "oe-grm-183",
+          "role": "original_authoring"
+        }
+      ],
+      "attribution": "Independently authored original content for Ocean & Ember JLPT Grammar v0.1.0.",
+      "editorial_status": "qa_fixture_pending_human_qa",
+      "revision": {
+        "version": "0.1.0",
+        "updated_at": "2027-01-02",
+        "notes": "Initial v0.1.0 original authoring."
+      },
+      "future_card_slots": {
+        "cloze_prompt_ja": "時間がない＿＿、急ぎましょう。",
+        "production_prompt_en": "Say 'since we have no time, let's hurry' using ので.",
+        "production_prompt_vi": "Hãy nói 'vì không có thời gian nên mau lên nào' bằng ので."
+      }
+    }
+  ]
+}
