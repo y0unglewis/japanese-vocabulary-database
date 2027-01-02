@@ -1,13 +1,14 @@
 {
-  "version": "0.1.0",
+  "version": "0.2.0",
   "note": "Curriculum grouping mapped to Minna no Nihongo Lessons 1-25 (N5 estimate) and 26-50 (N4 estimate). Not an official exhaustive JLPT grammar list.",
   "counts": {
     "total": 227,
     "n5_l01_l25": 118,
     "n4_l26_l50": 109,
     "pilot_ready": 27,
+    "implemented_n5": 27,
     "qa_fixture": 6,
-    "planned": 194,
+    "planned": 167,
     "verified_curriculum_ref": 225,
     "provisional_meta_review": 2
   },
@@ -443,7 +444,7 @@
       "front_label_ja": "",
       "category": "particle",
       "mapping_status": "verified_curriculum_ref",
-      "implementation_status": "planned",
+      "implementation_status": "implemented_n5",
       "audit_flags": [],
       "source_ref_id": "GRM-028",
       "source_locator": "B06"
@@ -458,7 +459,7 @@
       "front_label_ja": "",
       "category": "particle",
       "mapping_status": "verified_curriculum_ref",
-      "implementation_status": "planned",
+      "implementation_status": "implemented_n5",
       "audit_flags": [],
       "source_ref_id": "GRM-029",
       "source_locator": "B06"
@@ -473,7 +474,7 @@
       "front_label_ja": "動作",
       "category": "particle",
       "mapping_status": "verified_curriculum_ref",
-      "implementation_status": "planned",
+      "implementation_status": "implemented_n5",
       "audit_flags": [
         "high_priority_contrast"
       ],
@@ -490,7 +491,7 @@
       "front_label_ja": "",
       "category": "modality",
       "mapping_status": "verified_curriculum_ref",
-      "implementation_status": "planned",
+      "implementation_status": "implemented_n5",
       "audit_flags": [],
       "source_ref_id": "GRM-031",
       "source_locator": "B06"
@@ -505,7 +506,7 @@
       "front_label_ja": "",
       "category": "modality",
       "mapping_status": "verified_curriculum_ref",
-      "implementation_status": "planned",
+      "implementation_status": "implemented_n5",
       "audit_flags": [],
       "source_ref_id": "GRM-032",
       "source_locator": "B06"
@@ -520,7 +521,7 @@
       "front_label_ja": "道具・言語",
       "category": "particle",
       "mapping_status": "verified_curriculum_ref",
-      "implementation_status": "planned",
+      "implementation_status": "implemented_n5",
       "audit_flags": [
         "high_priority_contrast"
       ],
@@ -537,7 +538,7 @@
       "front_label_ja": "",
       "category": "particle",
       "mapping_status": "verified_curriculum_ref",
-      "implementation_status": "planned",
+      "implementation_status": "implemented_n5",
       "audit_flags": [],
       "source_ref_id": "GRM-034",
       "source_locator": "B07"
@@ -552,7 +553,7 @@
       "front_label_ja": "",
       "category": "giving_receiving",
       "mapping_status": "verified_curriculum_ref",
-      "implementation_status": "planned",
+      "implementation_status": "implemented_n5",
       "audit_flags": [
         "high_priority_contrast"
       ],
@@ -569,7 +570,7 @@
       "front_label_ja": "",
       "category": "giving_receiving",
       "mapping_status": "verified_curriculum_ref",
-      "implementation_status": "planned",
+      "implementation_status": "implemented_n5",
       "audit_flags": [
         "high_priority_contrast"
       ],
@@ -586,7 +587,7 @@
       "front_label_ja": "",
       "category": "particle",
       "mapping_status": "verified_curriculum_ref",
-      "implementation_status": "planned",
+      "implementation_status": "implemented_n5",
       "audit_flags": [],
       "source_ref_id": "GRM-037",
       "source_locator": "B07"
@@ -601,7 +602,7 @@
       "front_label_ja": "",
       "category": "conjugation",
       "mapping_status": "verified_curriculum_ref",
-      "implementation_status": "planned",
+      "implementation_status": "implemented_n5",
       "audit_flags": [],
       "source_ref_id": "GRM-038",
       "source_locator": "B08"
@@ -616,7 +617,7 @@
       "front_label_ja": "",
       "category": "conjugation",
       "mapping_status": "verified_curriculum_ref",
-      "implementation_status": "planned",
+      "implementation_status": "implemented_n5",
       "audit_flags": [],
       "source_ref_id": "GRM-039",
       "source_locator": "B08"
@@ -631,7 +632,7 @@
       "front_label_ja": "",
       "category": "sentence_structure",
       "mapping_status": "verified_curriculum_ref",
-      "implementation_status": "planned",
+      "implementation_status": "implemented_n5",
       "audit_flags": [],
       "source_ref_id": "GRM-040",
       "source_locator": "B08"
@@ -646,7 +647,7 @@
       "front_label_ja": "",
       "category": "sentence_structure",
       "mapping_status": "verified_curriculum_ref",
-      "implementation_status": "planned",
+      "implementation_status": "implemented_n5",
       "audit_flags": [],
       "source_ref_id": "GRM-041",
       "source_locator": "B08"
@@ -661,7 +662,7 @@
       "front_label_ja": "",
       "category": "particle",
       "mapping_status": "verified_curriculum_ref",
-      "implementation_status": "planned",
+      "implementation_status": "implemented_n5",
       "audit_flags": [],
       "source_ref_id": "GRM-042",
       "source_locator": "B08"
@@ -676,7 +677,7 @@
       "front_label_ja": "",
       "category": "sentence_structure",
       "mapping_status": "verified_curriculum_ref",
-      "implementation_status": "planned",
+      "implementation_status": "implemented_n5",
       "audit_flags": [],
       "source_ref_id": "GRM-043",
       "source_locator": "B08"
@@ -691,7 +692,7 @@
       "front_label_ja": "",
       "category": "sentence_structure",
       "mapping_status": "verified_curriculum_ref",
-      "implementation_status": "planned",
+      "implementation_status": "implemented_n5",
       "audit_flags": [],
       "source_ref_id": "GRM-044",
       "source_locator": "B08"
@@ -706,7 +707,7 @@
       "front_label_ja": "",
       "category": "particle",
       "mapping_status": "verified_curriculum_ref",
-      "implementation_status": "planned",
+      "implementation_status": "implemented_n5",
       "audit_flags": [],
       "source_ref_id": "GRM-045",
       "source_locator": "B09"
@@ -721,7 +722,7 @@
       "front_label_ja": "",
       "category": "particle",
       "mapping_status": "verified_curriculum_ref",
-      "implementation_status": "planned",
+      "implementation_status": "implemented_n5",
       "audit_flags": [],
       "source_ref_id": "GRM-046",
       "source_locator": "B09"
@@ -736,7 +737,7 @@
       "front_label_ja": "",
       "category": "particle",
       "mapping_status": "verified_curriculum_ref",
-      "implementation_status": "planned",
+      "implementation_status": "implemented_n5",
       "audit_flags": [],
       "source_ref_id": "GRM-047",
       "source_locator": "B09"
@@ -751,7 +752,7 @@
       "front_label_ja": "所有",
       "category": "particle",
       "mapping_status": "verified_curriculum_ref",
-      "implementation_status": "planned",
+      "implementation_status": "implemented_n5",
       "audit_flags": [],
       "source_ref_id": "GRM-048",
       "source_locator": "B09"
@@ -766,7 +767,7 @@
       "front_label_ja": "理由",
       "category": "clause_connector",
       "mapping_status": "verified_curriculum_ref",
-      "implementation_status": "planned",
+      "implementation_status": "implemented_n5",
       "audit_flags": [
         "high_priority_contrast"
       ],
@@ -783,7 +784,7 @@
       "front_label_ja": "",
       "category": "particle",
       "mapping_status": "verified_curriculum_ref",
-      "implementation_status": "planned",
+      "implementation_status": "implemented_n5",
       "audit_flags": [
         "high_priority_contrast"
       ],
@@ -800,7 +801,7 @@
       "front_label_ja": "",
       "category": "particle",
       "mapping_status": "verified_curriculum_ref",
-      "implementation_status": "planned",
+      "implementation_status": "implemented_n5",
       "audit_flags": [
         "high_priority_contrast"
       ],
@@ -817,7 +818,7 @@
       "front_label_ja": "",
       "category": "particle",
       "mapping_status": "verified_curriculum_ref",
-      "implementation_status": "planned",
+      "implementation_status": "implemented_n5",
       "audit_flags": [
         "high_priority_contrast"
       ],
@@ -834,7 +835,7 @@
       "front_label_ja": "",
       "category": "particle",
       "mapping_status": "verified_curriculum_ref",
-      "implementation_status": "planned",
+      "implementation_status": "implemented_n5",
       "audit_flags": [],
       "source_ref_id": "GRM-053",
       "source_locator": "B10"
@@ -849,7 +850,7 @@
       "front_label_ja": "",
       "category": "particle",
       "mapping_status": "verified_curriculum_ref",
-      "implementation_status": "planned",
+      "implementation_status": "implemented_n5",
       "audit_flags": [],
       "source_ref_id": "GRM-054",
       "source_locator": "B10"
