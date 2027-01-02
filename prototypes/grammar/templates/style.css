@@ -1,0 +1,222 @@
+/* Ocean & Ember JLPT Grammar v0.1.0 — offline-only, no external fonts or JS. */
+.card {
+  margin: 0;
+  padding: clamp(10px, 3.5vw, 32px);
+  background: #071a2a;
+  color: #f1f7fb;
+  font: 16px/1.6 system-ui, -apple-system, "Yu Gothic", "Hiragino Kaku Gothic ProN", "Noto Sans CJK JP", sans-serif;
+  text-align: center;
+  user-select: text;
+  -webkit-user-select: text;
+}
+
+.card.nightMode,
+.card.night_mode {
+  background: #071a2a;
+  color: #f1f7fb;
+}
+
+.card-body {
+  box-sizing: border-box;
+  max-width: 42rem;
+  margin: 0 auto;
+  padding: clamp(18px, 4.5vw, 40px);
+  border: 1px solid #294857;
+  border-top: 4px solid #ff9a62;
+  border-radius: 13px;
+  background: #0f2a3e;
+  overflow-wrap: anywhere;
+}
+
+.grammar-front {
+  padding-top: clamp(42px, 10vw, 80px);
+  padding-bottom: clamp(42px, 10vw, 80px);
+}
+
+.section-label {
+  display: inline-block;
+  margin-bottom: .6rem;
+  padding: .15rem .65rem;
+  border: 1px solid #476577;
+  border-radius: 999px;
+  color: #ffd0b2;
+  font-size: .82rem;
+  letter-spacing: .04em;
+}
+
+.pattern {
+  color: #fff6ed;
+  font-size: clamp(1.65rem, 6vw, 2.75rem);
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.reading {
+  margin-top: .35rem;
+  color: #ffb788;
+  font-size: 1.05rem;
+}
+
+.meta-chips {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: .4rem;
+  margin-top: .75rem;
+}
+
+.chip {
+  padding: .1rem .5rem;
+  border-radius: 6px;
+  background: #173a53;
+  color: #bbcfda;
+  font-size: .78rem;
+}
+
+.meanings {
+  margin: 1.15rem 0 0;
+  padding-top: .95rem;
+  border-top: 1px solid #294857;
+}
+
+.meaning-en {
+  color: #f1f7fb;
+  font-size: 1.15rem;
+  font-weight: 600;
+}
+
+.meaning-vi {
+  margin-top: .25rem;
+  color: #ffd0b2;
+  font-size: 1.02rem;
+}
+
+.block {
+  margin-top: 1.2rem;
+  padding-top: .95rem;
+  border-top: 1px solid #2f4f63;
+  text-align: left;
+}
+
+.block-title {
+  margin: 0 0 .55rem;
+  color: #ffb788;
+  font-size: .8rem;
+  font-weight: 700;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+
+.formula-list,
+.mistake-list,
+.related-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.formula-item {
+  margin-bottom: .5rem;
+  padding: .5rem .7rem;
+  border-left: 3px solid #ff9a62;
+  border-radius: 4px;
+  background: #0b2233;
+}
+
+.formula-pos {
+  color: #ffd0b2;
+  font-size: .8rem;
+  font-weight: 600;
+}
+
+.formula-rule {
+  color: #fff6ed;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.formula-note,
+.note-en,
+.note-vi {
+  margin: .2rem 0 0;
+  font-size: .9rem;
+}
+
+.note-en { color: #dce8ef; }
+.note-vi { color: #bbcfda; }
+
+.usage-en { margin: 0 0 .5rem; color: #f1f7fb; }
+.usage-vi { margin: 0 0 .5rem; color: #dce8ef; }
+.cond-en, .cond-vi { margin: .35rem 0 0; color: #bbcfda; font-size: .92rem; }
+
+.restriction-box {
+  margin-bottom: .75rem;
+  padding: .55rem .75rem;
+  border-left: 3px solid #e08250;
+  background: #142f44;
+  border-radius: 4px;
+}
+
+.mistake-item {
+  margin-bottom: .65rem;
+  padding: .55rem .75rem;
+  border: 1px solid #355469;
+  border-radius: 6px;
+  background: #0b2233;
+}
+
+.wrong-ja { color: #ffb3a7; text-decoration: line-through; }
+.correct-ja { color: #9ee6c0; font-weight: 600; }
+
+.example-item {
+  margin-bottom: .85rem;
+  padding: .65rem .8rem;
+  border: 1px solid #2c4a5d;
+  border-radius: 8px;
+  background: #0c2335;
+}
+
+.example-ja {
+  color: #fff6ed;
+  font-size: 1.08rem;
+  line-height: 1.75;
+}
+
+.example-en { margin-top: .25rem; color: #dce8ef; font-size: .92rem; }
+.example-vi { margin-top: .15rem; color: #ffd0b2; font-size: .92rem; }
+
+.example-item audio {
+  display: block;
+  width: 100%;
+  margin-top: .45rem;
+}
+
+.related-item {
+  margin-bottom: .4rem;
+  font-size: .92rem;
+  color: #dce8ef;
+}
+
+.related-tag {
+  display: inline-block;
+  margin-right: .35rem;
+  padding: .05rem .4rem;
+  border-radius: 4px;
+  background: #1b435e;
+  color: #ffd0b2;
+  font-size: .75rem;
+  font-weight: 600;
+}
+
+ruby rt {
+  color: #ffb788;
+  font-size: .6em;
+}
+
+a:link, a:visited { color: #ffc399; }
+
+@media (max-width: 480px) {
+  .card { padding: 8px; font-size: 15px; }
+  .card-body { padding: 16px 14px; }
+  .pattern { font-size: 1.5rem; }
+}
